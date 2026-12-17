@@ -17,6 +17,7 @@
 // in Vendure, because plugins register them. This module owns only the markup.
 
 import { attrs, cls, esc, href, image, join, tagAttrs } from './html.mjs';
+import { staffPath } from './location-pages.mjs';
 import { renderForm } from './forms.mjs';
 
 /** Widgets that install behaviour and render nothing a buyer sees. */
@@ -28,6 +29,7 @@ function shell(widget, config, inner, opts = {}) {
     'data-bz-config': JSON.stringify(config || {}),
     'data-bz-hydrate': opts.hydrate === false ? null : true,
     'data-bz-region': 'widget',
+    ...(opts.attrs || {}),
   })}>${inner}</div>`;
 }
 
@@ -406,26 +408,69 @@ function locationsPinmap(config, snapshot, ctx) {
   );
 }
 
-function staff(config, snapshot) {
+/**
+ * The department a phone number belongs to, as the dealer's own department code
+ * (`departmentCode` on the row, from the department record). The analytics
+ * runtime reads it off the link for a click-to-call; a provider with its own
+ * department words maps the code through the dealer's mapping, never here.
+ * Absent when the row does not say: a guess would put a made-up department on
+ * the wire.
+ */
+function departmentAttr(row) {
+  const code = row && typeof row.departmentCode === 'string' ? row.departmentCode.trim() : '';
+  return code ? { 'data-bz-department': code } : {};
+}
+
+function staff(config, snapshot, ctx) {
   const people = (snapshot && snapshot.staff) || [];
-  const cards = people.map(
-    (p) =>
-      `<li class="bz-person"${SLIDE}>${image(p.photo, { width: 128, height: 128, placeholder: '' })}<span class="bz-person__n">${esc(
+
+  // One person's own page: a profile, not a card in a grid.
+  if (config.staffSlug) {
+    const p = people.find((x) => x.slug === config.staffSlug) || people[0];
+    if (!p) return shell('staff', config, '<p class="bz-widget__empty">Team member loads here.</p>');
+    return shell(
+      'staff',
+      config,
+      `<div class="bz-profile">${image(p.photo, { width: 320, height: 320, placeholder: '', class: 'bz-profile__img' })}<div class="bz-profile__body"><h1 class="bz-profile__n">${esc(
         p.name,
-      )}</span>${p.title ? `<span class="bz-person__t">${esc(p.title)}</span>` : ''}${
+      )}</h1>${p.title ? `<p class="bz-profile__t">${esc(p.title)}</p>` : ''}${
+        p.locations ? `<p class="bz-profile__l">${esc(p.locations)}</p>` : ''
+      }${p.bio ? `<p class="bz-profile__b">${esc(p.bio)}</p>` : ''}${
+        p.servingSinceYear ? `<p class="bz-profile__s">Serving since ${esc(String(p.servingSinceYear))}</p>` : ''
+      }${
         p.phone
-          ? `<a class="bz-person__p" href="tel:${esc(p.phone.replace(/[^+\d]/g, ''))}"${attrs(
-              tagAttrs('phone', 'call-staff'),
-            )}>${esc(p.phone)}</a>`
+          ? `<a class="bz-person__p" href="tel:${esc(p.phone.replace(/[^+\d]/g, ''))}"${attrs({
+              ...tagAttrs('phone', 'call-staff'),
+              ...departmentAttr(p),
+            })}>${esc(p.phone)}</a>`
           : ''
-      }</li>`,
-  );
+      }</div></div>`,
+    );
+  }
+
+  const pattern = ctx && ctx.staffPagePath;
+  const cards = people.map((p) => {
+    const link = pattern && p.slug ? staffPath(pattern, p.slug) : null;
+    const name = link
+      ? `<a class="bz-person__n" href="${esc(link)}">${esc(p.name)}</a>`
+      : `<span class="bz-person__n">${esc(p.name)}</span>`;
+    return `<li class="bz-person"${SLIDE}>${image(p.photo, { width: 128, height: 128, placeholder: '' })}${name}${
+      p.title ? `<span class="bz-person__t">${esc(p.title)}</span>` : ''
+    }${p.locations ? `<span class="bz-person__l">${esc(p.locations)}</span>` : ''}${
+      p.phone
+        ? `<a class="bz-person__p" href="tel:${esc(p.phone.replace(/[^+\d]/g, ''))}"${attrs({
+            ...tagAttrs('phone', 'call-staff'),
+            ...departmentAttr(p),
+          })}>${esc(p.phone)}</a>`
+        : ''
+    }</li>`;
+  });
   return shell(
     'staff',
     config,
     `${config.heading ? `<p class="bz-widget__h">${esc(config.heading)}</p>` : ''}${
       cards.length
-        ? `<ul class="bz-people bz-bare"${TRACK}>${join(cards, '')}</ul>`
+        ? `<ul class="bz-people bz-bare"${TRACK}${attrs({ 'data-bz-staff-path': pattern || null })}>${join(cards, '')}</ul>`
         : '<p class="bz-widget__empty">Team members load here.</p>'
     }`,
   );
@@ -474,7 +519,9 @@ function phoneNumbers(config, snapshot) {
             (n) =>
               `<li class="bz-phone"><span class="bz-phone__l">${esc(n.label)}</span><a href="tel:${esc(
                 String(n.number).replace(/[^+\d]/g, ''),
-              )}"${attrs(tagAttrs('phone', 'call-department'))}>${esc(n.number)}</a></li>`,
+              )}"${attrs({ ...tagAttrs('phone', 'call-department'), ...departmentAttr(n) })}>${esc(
+                n.number,
+              )}</a></li>`,
           ),
           '',
         )}</ul>`
@@ -530,7 +577,7 @@ function listingCard(prefix, listing) {
       ? `<dl class="bz-card__facts">${join(
           facts.map(
             (f) =>
-              `<div><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`,
+              `<div${String(f.value).length > 24 ? ' class="bz-fact--wide"' : ''}><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`,
           ),
           '',
         )}</dl>`
@@ -541,19 +588,27 @@ function listingCard(prefix, listing) {
 function inventoryCarousel(config, snapshot, ctx) {
   const prefix = (ctx && ctx.storefrontPrefix) || 'store';
   const items = (snapshot && snapshot.listings) || [];
+  // `layout` is a block setting: "grid" (the default) or "carousel". A carousel is the
+  // platform's own behaviour — the same arrows, dots and keyboard support as any other rail —
+  // so the list stays in flow, and a plain row of cards, until widgets.js binds it.
+  const rail = config.layout === 'carousel';
+  const controls = rail
+    ? `<div class="bz-rail-controls"><button type="button" class="bz-rail-btn" data-bz-part="prev" aria-label="Previous units">&#8592;</button><div data-bz-part="dots"></div><button type="button" class="bz-rail-btn" data-bz-part="next" aria-label="Next units">&#8594;</button></div>`
+    : '';
   return shell(
     'inventory-carousel',
     config,
     `${config.heading ? `<p class="bz-widget__h">${esc(config.heading)}</p>` : ''}${
       items.length
-        ? `<ul class="bz-grid bz-grid--4 bz-bare"${TRACK}>${join(
+        ? `<ul class="${rail ? 'bz-rail bz-bare' : 'bz-grid bz-grid--4 bz-bare'}"${TRACK}>${join(
             items.map((l) => listingCard(prefix, l)),
             '',
-          )}</ul>`
+          )}</ul>${controls}`
         : '<p class="bz-widget__empty">Live inventory loads here.</p>'
     }<p><a class="bz-btn bz-btn--secondary" href="/${esc(prefix)}"${attrs(
       tagAttrs('cta', 'browse-inventory'),
     )}>Browse all inventory</a></p>`,
+    rail ? { class: 'bz-widget--rail', attrs: { 'data-bz-behavior': 'carousel' } } : {},
   );
 }
 
@@ -591,6 +646,8 @@ function inventorySearch(config, snapshot, ctx) {
   );
 }
 
+const RETIRED = new Set(['post-feed', 'post-article']);
+
 const PLACEHOLDERS = {
   'locations-map': locationsMap,
   'locations-pinmap': locationsPinmap,
@@ -619,6 +676,11 @@ export function renderWidget(props, ctx, block) {
       hidden: true,
     })}></div>`;
   }
+
+  // Posts live in site/blog/posts and are built like pages. The live-post widgets that
+  // read them from the platform's database are retired; a page that still places one
+  // (a /blog page made while they existed) draws nothing rather than the widget's name.
+  if (RETIRED.has(widget)) return '';
 
   const config = props.config || {};
   const snapshot = props.snapshot || null;
