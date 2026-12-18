@@ -8,25 +8,33 @@
         "width": "boxed",
         "paddingY": 0,
         "backgroundVideo": {
-          "title": "etmack.mp4"
+          "src": "https://vendure.buzznerdrv.com/assets/source/c4/etmack.mp4",
+          "poster": "/images/hero-anthem.webp"
         }
       },
       "styles": {
         "base": {
           "display": "flex",
           "alignItems": "center",
-          "minHeight": 620,
+          "minHeight": 756,
           "background": "inkDark",
           "backgroundImage": "/images/hero-anthem.webp",
           "backgroundSize": "cover",
-          "backgroundPosition": "center"
+          "backgroundPosition": "center",
+          "marginTop": -136,
+          "paddingTop": 136
         },
         "tablet": {
-          "minHeight": 480,
-          "paddingTop": 40,
+          "minHeight": 588,
+          "marginTop": -108,
+          "paddingTop": 148,
           "paddingBottom": 40
         },
-        "mobile": {}
+        "mobile": {
+          "minHeight": 556,
+          "marginTop": -76,
+          "paddingTop": 116
+        }
       },
       "children": [
         {
