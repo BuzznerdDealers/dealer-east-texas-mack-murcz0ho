@@ -391,7 +391,138 @@
             "behaviour": "carousel",
             "behaviourOptions": "{\"label\":\"Featured inventory\",\"perMove\":1}",
             "snapshot": {
-              "listings": []
+              "listings": [
+                {
+                  "slug": "21-2025-mack-granite-64fr",
+                  "href": "products/21-2025-mack-granite-64fr",
+                  "title": "2025 MACK GRANITE 64FR",
+                  "price": "$165,000",
+                  "facts": [
+                    {
+                      "label": "Make",
+                      "value": "MACK"
+                    },
+                    {
+                      "label": "Driver Position",
+                      "value": "Left Hand Drive"
+                    },
+                    {
+                      "label": "Model",
+                      "value": "GRANITE 64FR"
+                    }
+                  ],
+                  "image": {
+                    "src": "https://vendure.buzznerdrv.com/assets/preview/3e/dms-9026276147__05__preview.webp",
+                    "alt": "2025 MACK GRANITE 64FR",
+                    "width": 600,
+                    "height": 400
+                  }
+                },
+                {
+                  "slug": "21-2022-mack-terrapro-64r",
+                  "href": "products/21-2022-mack-terrapro-64r",
+                  "title": "2022 MACK TERRAPRO 64R",
+                  "price": "$205,000",
+                  "facts": [
+                    {
+                      "label": "Make",
+                      "value": "MACK"
+                    },
+                    {
+                      "label": "Driver Position",
+                      "value": "Left Hand Drive"
+                    },
+                    {
+                      "label": "Transmission",
+                      "value": "Automatic"
+                    }
+                  ],
+                  "image": {
+                    "src": "https://vendure.buzznerdrv.com/assets/preview/27/dms-11001430115__preview.jpg",
+                    "alt": "2022 MACK TERRAPRO 64R",
+                    "width": 600,
+                    "height": 400
+                  }
+                },
+                {
+                  "slug": "21-2024-mack-pinnacle-64t-2",
+                  "href": "products/21-2024-mack-pinnacle-64t-2",
+                  "title": "2024 MACK PINNACLE 64T",
+                  "price": "$99,500",
+                  "facts": [
+                    {
+                      "label": "Make",
+                      "value": "MACK"
+                    },
+                    {
+                      "label": "Driver Position",
+                      "value": "Left Hand Drive"
+                    },
+                    {
+                      "label": "Axle",
+                      "value": "Tandem"
+                    }
+                  ],
+                  "image": {
+                    "src": "https://vendure.buzznerdrv.com/assets/preview/e1/dms-11067245055__preview.jpg",
+                    "alt": "2024 MACK PINNACLE 64T",
+                    "width": 600,
+                    "height": 400
+                  }
+                },
+                {
+                  "slug": "21-2026-mack-md7",
+                  "href": "products/21-2026-mack-md7",
+                  "title": "2026 MACK MD7",
+                  "price": "$158,500",
+                  "facts": [
+                    {
+                      "label": "Make",
+                      "value": "MACK"
+                    },
+                    {
+                      "label": "Model",
+                      "value": "MD7"
+                    },
+                    {
+                      "label": "Condition",
+                      "value": "New"
+                    }
+                  ],
+                  "image": {
+                    "src": "https://vendure.buzznerdrv.com/assets/preview/2e/dms-11049492413__preview.jpg",
+                    "alt": "2026 MACK MD7",
+                    "width": 600,
+                    "height": 400
+                  }
+                },
+                {
+                  "slug": "21-2026-mack-granite-64fr-5",
+                  "href": "products/21-2026-mack-granite-64fr-5",
+                  "title": "2026 MACK GRANITE 64FR",
+                  "price": "$179,500",
+                  "facts": [
+                    {
+                      "label": "Make",
+                      "value": "MACK"
+                    },
+                    {
+                      "label": "Driver Position",
+                      "value": "Left Hand Drive"
+                    },
+                    {
+                      "label": "Model",
+                      "value": "GRANITE 64FR"
+                    }
+                  ],
+                  "image": {
+                    "src": "https://vendure.buzznerdrv.com/assets/preview/25/dms-9026276147__04__preview.webp",
+                    "alt": "2026 MACK GRANITE 64FR",
+                    "width": 600,
+                    "height": 400
+                  }
+                }
+              ]
             }
           }
         }
