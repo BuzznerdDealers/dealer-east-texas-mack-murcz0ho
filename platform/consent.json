@@ -1,6 +1,8 @@
 {
   "mode": "opt-out",
   "version": 2,
+  "layout": "banner",
+  "position": "bottom",
   "cookies": [
     {
       "id": "ck_bz_consent",
