@@ -3,6 +3,7 @@
   "version": 2,
   "layout": "banner",
   "position": "bottom",
+  "buttonTextColor": "#fff",
   "cookies": [
     {
       "id": "ck_bz_consent",
