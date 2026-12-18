@@ -6,7 +6,11 @@
       "type": "section",
       "props": {
         "width": "boxed",
-        "paddingY": 0
+        "paddingY": 0,
+        "backgroundVideo": {
+          "src": "https://vendure.buzznerdrv.com/assets/source/c4/etmack.mp4",
+          "title": "etmack.mp4"
+        }
       },
       "styles": {
         "base": {
@@ -279,7 +283,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "featured-band",
@@ -438,7 +443,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "mack-banner",
@@ -658,7 +664,8 @@
           ]
         },
         "snapshots": {}
-      }
+      },
+      "children": []
     }
   ]
 }
