@@ -118,11 +118,11 @@
       "styles": {
         "base": {
           "paddingTop": 90,
-          "paddingBottom": 90
+          "paddingBottom": 48
         },
         "mobile": {
           "paddingTop": 56,
-          "paddingBottom": 56
+          "paddingBottom": 40
         }
       },
       "children": [
@@ -198,7 +198,7 @@
           },
           "styles": {
             "base": {
-              "marginTop": 32
+              "marginTop": 16
             }
           },
           "children": [
