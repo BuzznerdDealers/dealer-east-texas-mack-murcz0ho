@@ -102,7 +102,7 @@
   },
   {
     "id": "call-us",
-    "label": "Call 903-758-9994",
+    "label": "Call Us",
     "url": "tel:+19037589994",
     "style": "secondary",
     "intent": "call-dealer",
