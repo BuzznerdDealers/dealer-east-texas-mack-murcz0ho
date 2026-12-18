@@ -27,7 +27,7 @@
         "values": {
           "eyebrow": "Parts",
           "subhead": "OEM & Aftermarket Parts. Fast Availability. Built for Fleet Uptime.",
-          "body": "At East Texas Mack, we supply high-quality commercial truck parts for fleets, owner-operators, and vocational operations across East Texas. Our focus is simple: get you the right part fast and keep your trucks moving. To support high-demand regional operations, we maintain over $3 million in on-the-ground local inventory, achieving a consistent 95% parts fill rate. For urgent repair needs, we offer same-day regional delivery for orders placed before noon.",
+          "body": "At East Texas Mack, we supply high-quality commercial truck parts for fleets, owner-operators, and vocational operations across East Texas. Our focus is simple: get you the right part fast and keep your trucks moving. To support high-demand regional operations, we maintain over $3 million in on-the-ground local inventory, achieving a consistent 95% parts fill rate. For urgent repair needs, we offer same-day regional delivery for orders placed before noon. \n\n\nProper diagnostics, preventative maintenance, and parts planning all play a major role in reducing downtime and improving long-term fleet performance.",
           "image": {
             "src": "/images/pages/hero-trucks.webp",
             "alt": "Two Mack trucks parked outside a distribution warehouse",
@@ -35,9 +35,7 @@
             "height": 500
           },
           "copy": [
-            {
-              "text": "Proper diagnostics, preventative maintenance, and parts planning all play a major role in reducing downtime and improving long-term fleet performance."
-            }
+            {}
           ],
           "links": [
             {
@@ -353,59 +351,7 @@
             }
           ]
         },
-        "snapshots": {},
-        "data": {
-          "addressLine": [
-            {
-              "id": "62",
-              "name": "Longview",
-              "subtitle": "",
-              "slug": "main",
-              "num": "01",
-              "href": null,
-              "streetAddress": "2934 State Highway 31 N",
-              "city": "Longview",
-              "region": null,
-              "postalCode": null,
-              "country": null,
-              "latitude": null,
-              "longitude": null,
-              "phone": null,
-              "phoneUrl": null,
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2934%20State%20Highway%2031%20N%2C%20Longview",
-              "email": null,
-              "brands": "",
-              "services": "",
-              "perks": "",
-              "brandKeys": "",
-              "perkKeys": "",
-              "perk1": null,
-              "perk2": null,
-              "perk3": null,
-              "departments": "",
-              "hours": "",
-              "phone2": null,
-              "phone2Url": null,
-              "phone3": null,
-              "phone3Url": null,
-              "group": null,
-              "groupKey": null,
-              "photo": {
-                "src": "",
-                "alt": ""
-              },
-              "banner": {
-                "src": "",
-                "alt": ""
-              },
-              "brandRows": [],
-              "serviceRows": [],
-              "perkRows": [],
-              "departmentRows": [],
-              "hoursRows": []
-            }
-          ]
-        }
+        "snapshots": {}
       },
       "children": []
     },
@@ -438,59 +384,7 @@
           "ctaUrl": "/parts-request",
           "ctaLook": "primary"
         },
-        "snapshots": {},
-        "data": {
-          "phoneLine": [
-            {
-              "id": "62",
-              "name": "Longview",
-              "subtitle": "",
-              "slug": "main",
-              "num": "01",
-              "href": null,
-              "streetAddress": "2934 State Highway 31 N",
-              "city": "Longview",
-              "region": null,
-              "postalCode": null,
-              "country": null,
-              "latitude": null,
-              "longitude": null,
-              "phone": null,
-              "phoneUrl": null,
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2934%20State%20Highway%2031%20N%2C%20Longview",
-              "email": null,
-              "brands": "",
-              "services": "",
-              "perks": "",
-              "brandKeys": "",
-              "perkKeys": "",
-              "perk1": null,
-              "perk2": null,
-              "perk3": null,
-              "departments": "",
-              "hours": "",
-              "phone2": null,
-              "phone2Url": null,
-              "phone3": null,
-              "phone3Url": null,
-              "group": null,
-              "groupKey": null,
-              "photo": {
-                "src": "",
-                "alt": ""
-              },
-              "banner": {
-                "src": "",
-                "alt": ""
-              },
-              "brandRows": [],
-              "serviceRows": [],
-              "perkRows": [],
-              "departmentRows": [],
-              "hoursRows": []
-            }
-          ]
-        }
+        "snapshots": {}
       },
       "children": []
     },
