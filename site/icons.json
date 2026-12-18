@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "stylesheets": [],
+  "slots": {
+    "search": {
+      "src": "https://vendure.buzznerdrv.com/assets/source/cc/search-icon__02.svg"
+    }
+  }
+}
