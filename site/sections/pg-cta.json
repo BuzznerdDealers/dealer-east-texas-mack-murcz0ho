@@ -82,26 +82,18 @@
       "id": "pcta",
       "type": "section",
       "props": {
-        "width": "full",
+        "width": "boxed",
         "background": "accent",
         "paddingY": 0
       },
       "styles": {
         "base": {
           "paddingTop": 80,
-          "paddingBottom": 80,
-          "paddingLeft": 40,
-          "paddingRight": 40
-        },
-        "tablet": {
-          "paddingLeft": 24,
-          "paddingRight": 24
+          "paddingBottom": 80
         },
         "mobile": {
           "paddingTop": 46,
-          "paddingBottom": 46,
-          "paddingLeft": 20,
-          "paddingRight": 20
+          "paddingBottom": 46
         }
       },
       "children": [
@@ -111,13 +103,6 @@
           "props": {
             "gap": 0,
             "stackOn": "never"
-          },
-          "styles": {
-            "base": {
-              "maxWidth": 1360,
-              "marginLeft": "auto",
-              "marginRight": "auto"
-            }
           },
           "children": [
             {

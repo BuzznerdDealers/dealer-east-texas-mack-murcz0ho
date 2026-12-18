@@ -17,26 +17,18 @@
       "id": "form-band",
       "type": "section",
       "props": {
-        "width": "full",
+        "width": "boxed",
         "background": "card",
         "paddingY": 0
       },
       "styles": {
         "base": {
           "paddingTop": 90,
-          "paddingBottom": 160,
-          "paddingLeft": 40,
-          "paddingRight": 40
-        },
-        "tablet": {
-          "paddingLeft": 24,
-          "paddingRight": 24
+          "paddingBottom": 160
         },
         "mobile": {
           "paddingTop": 48,
-          "paddingBottom": 56,
-          "paddingLeft": 16,
-          "paddingRight": 16
+          "paddingBottom": 56
         }
       },
       "children": [

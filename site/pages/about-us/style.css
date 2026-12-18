@@ -13,7 +13,7 @@
 .bz-sharedsection[data-bz-node="facility"] .bz-section { padding-bottom: 40px; }
 .bz-sharedsection[data-bz-node="stats"] .bz-section { padding-top: 0; padding-bottom: 40px; }
 .bz-sharedsection[data-bz-node="expertise"] .bz-section { padding-top: 0; }
-.bz-sharedsection[data-bz-node="expertise"] .bz-row[data-bz-node="pt-row"] { max-width: 1200px; }
+.bz-sharedsection[data-bz-node="expertise"] .bz-row[data-bz-node="pt-row"] { max-width: none; }
 .bz-sharedsection[data-bz-node="stats"] .bz-col[data-bz-node^="pc-body"] { padding: 22px 16px; text-align: center; }
 .bz-sharedsection[data-bz-node="stats"] .bz-block[data-bz-node^="pc-num"] p { font-size: 36px; line-height: normal; margin: 0; }
 .bz-sharedsection[data-bz-node="stats"] .bz-block[data-bz-node^="pc-title"] h3 { font: 400 14px / normal var(--font-body); text-transform: none; color: var(--muted); margin: 6px 0 0; }
@@ -27,7 +27,7 @@
 /* The award sits straight under Recognized Industry Leadership as one dark band. */
 .bz-sharedsection[data-bz-node="recognition"] .bz-section { padding-bottom: 40px; }
 .bz-sharedsection[data-bz-node="award"] .bz-section { padding-top: 0; }
-.bz-sharedsection[data-bz-node="award"] .bz-row[data-bz-node="pt-row"] { max-width: 1200px; }
+.bz-sharedsection[data-bz-node="award"] .bz-row[data-bz-node="pt-row"] { max-width: none; }
 .bz-sharedsection[data-bz-node="award"] .bz-col[data-bz-node^="pt-box"] { border-top: 4px solid var(--bad); border-radius: var(--radius-card); padding: 32px 40px; }
 .bz-sharedsection[data-bz-node="award"] .bz-block[data-bz-node^="pt-box-h"] h3 { font-size: 20px; font-weight: 600; text-transform: none; color: var(--card); }
 .bz-sharedsection[data-bz-node="award"] .bz-block[data-bz-node^="pt-box-p"] p { font-size: 15px; color: var(--copy-on-dark); }

@@ -41,7 +41,7 @@
       "id": "pb",
       "type": "section",
       "props": {
-        "width": "full",
+        "width": "boxed",
         "background": "ink",
         "paddingY": 0
       },
@@ -53,18 +53,10 @@
           "alignItems": "center",
           "minHeight": 460,
           "paddingTop": 32,
-          "paddingBottom": 32,
-          "paddingLeft": 40,
-          "paddingRight": 40
-        },
-        "tablet": {
-          "paddingLeft": 24,
-          "paddingRight": 24
+          "paddingBottom": 32
         },
         "mobile": {
-          "minHeight": 380,
-          "paddingLeft": 20,
-          "paddingRight": 20
+          "minHeight": 380
         }
       },
       "children": [
@@ -81,13 +73,6 @@
           "props": {
             "gap": 0,
             "stackOn": "never"
-          },
-          "styles": {
-            "base": {
-              "maxWidth": 1200,
-              "marginLeft": "auto",
-              "marginRight": "auto"
-            }
           },
           "children": [
             {
