@@ -34,13 +34,6 @@
             "align": "start",
             "stackOn": "tablet"
           },
-          "styles": {
-            "base": {
-              "maxWidth": 820,
-              "marginLeft": "auto",
-              "marginRight": "auto"
-            }
-          },
           "children": [
             {
               "id": "post-text",

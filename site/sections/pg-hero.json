@@ -47,12 +47,18 @@
       },
       "styles": {
         "base": {
-          "paddingTop": 32,
-          "paddingBottom": 60
+          "paddingTop": 168,
+          "paddingBottom": 60,
+          "marginTop": -136
         },
         "mobile": {
-          "paddingTop": 40,
-          "paddingBottom": 40
+          "paddingTop": 116,
+          "paddingBottom": 40,
+          "marginTop": -76
+        },
+        "tablet": {
+          "paddingTop": 140,
+          "marginTop": -108
         }
       },
       "children": [
