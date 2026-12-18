@@ -149,7 +149,7 @@
                   "id": "pcta-line",
                   "type": "text",
                   "props": {
-                    "text": "{{city}}, {{region}} — Phone: {{phone}}",
+                    "text": "{{city}}, {{region}}",
                     "width": "full",
                     "align": "center",
                     "repeat": "phoneLine"
