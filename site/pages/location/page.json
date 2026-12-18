@@ -8,8 +8,18 @@
         "sectionId": "pg-hero",
         "values": {
           "crumb": "<a href=\"/about-us\">About Us</a> / Locations",
+          "headline": "Your Mack Truck Dealer Serving East Texas & Surrounding Regions"
+        }
+      },
+      "children": []
+    },
+    {
+      "id": "hero-intro",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "pg-intro",
+        "values": {
           "eyebrow": "Location",
-          "headline": "Your Mack Truck Dealer Serving East Texas & Surrounding Regions",
           "subhead": "",
           "body": "East Texas Mack is a premier full-service commercial truck dealership located in Longview, Texas. We provide comprehensive truck sales, certified service, high-capacity parts delivery, and tailored commercial financing for commercial trucking operations across the region. Strategically positioned between Dallas and the Louisiana border with direct access to major trucking corridors like I-20, our location serves as a vital operational hub.",
           "image": {

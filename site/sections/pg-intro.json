@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "id": "pg-intro",
+  "name": "Page intro (text beside photo)",
+  "description": "The introduction under a page banner: label, sub-heading and intro paragraph, with an optional photo beside them.",
+  "css": "[data-bz-section=\"pg-intro\"] .bz-block { padding-block: 0; }\n[data-bz-section=\"pg-intro\"] .bz-block p { margin: 0; }\n[data-bz-section=\"pg-intro\"] .bz-eyebrow { color: var(--accent-soft); margin-bottom: 14px; }\n[data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-sub\"] h2 { font-size: 20px; font-weight: 600; line-height: normal; margin: 0 0 20px; color: var(--accent-soft); }\n[data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-body\"] p { font-size: 17px; line-height: 1.6; color: #c9cbd0; max-width: 960px; }\n[data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-img\"] img { width: 100%; height: 320px; object-fit: cover; border-radius: 0; }\n/* No photo: the copy takes the whole row. */\n[data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-row\"]:has([data-bz-node=\"pi-media\"]:not(:has(img))) { grid-template-columns: 1fr; }\n[data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-media\"]:not(:has(img)) { display: none; }\n@media (max-width: 640px) { [data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-sub\"] h2 { font-size: 18px; } [data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-img\"] img { height: 220px; } }",
+  "props": [
+    {
+      "key": "eyebrow",
+      "type": "text",
+      "label": "Label above the heading"
+    },
+    {
+      "key": "subhead",
+      "type": "text",
+      "label": "Sub-heading"
+    },
+    {
+      "key": "body",
+      "type": "textarea",
+      "label": "Intro paragraph"
+    },
+    {
+      "key": "image",
+      "type": "image",
+      "label": "Photo (optional)"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "pi",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "background": "ink",
+        "paddingY": 0
+      },
+      "styles": {
+        "base": {
+          "paddingTop": 48,
+          "paddingBottom": 56
+        },
+        "mobile": {
+          "paddingTop": 40,
+          "paddingBottom": 40
+        }
+      },
+      "children": [
+        {
+          "id": "pi-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "align": "center",
+            "stackOn": "never"
+          },
+          "styles": {
+            "base": {
+              "gridColumns": "1.2fr 1fr",
+              "gap": 40,
+              "alignItems": "center"
+            },
+            "tablet": {
+              "gridColumns": "1fr"
+            }
+          },
+          "children": [
+            {
+              "id": "pi-copy",
+              "type": "column",
+              "props": {
+                "span": 1
+              },
+              "children": [
+                {
+                  "id": "pi-sub",
+                  "type": "heading",
+                  "props": {
+                    "eyebrow": "{{eyebrow}}",
+                    "text": "{{subhead}}",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pi-body",
+                  "type": "text",
+                  "props": {
+                    "text": "{{body}}",
+                    "width": "full"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pi-media",
+              "type": "column",
+              "props": {
+                "span": 1
+              },
+              "children": [
+                {
+                  "id": "pi-img",
+                  "type": "image",
+                  "props": {
+                    "image": "{{image}}"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

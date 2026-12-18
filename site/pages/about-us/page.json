@@ -8,10 +8,7 @@
         "sectionId": "pg-banner",
         "values": {
           "crumb": "About Us",
-          "eyebrow": "About Us",
           "headline": "About East Texas Mack",
-          "subhead": "Serving East Texas Since 1976",
-          "tagline": "East Texas Mack has been a trusted provider of Mack trucks, certified service, and high-volume parts logistics for businesses across Longview and the broader East Texas region for nearly five decades.",
           "image": {
             "src": "/images/pages/hero-trucks.webp",
             "alt": "Two Mack trucks parked outside a distribution warehouse",
@@ -20,6 +17,19 @@
           }
         }
       }
+    },
+    {
+      "id": "hero-intro",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "pg-intro",
+        "values": {
+          "eyebrow": "About Us",
+          "subhead": "Serving East Texas Since 1976",
+          "body": "East Texas Mack has been a trusted provider of Mack trucks, certified service, and high-volume parts logistics for businesses across Longview and the broader East Texas region for nearly five decades."
+        }
+      },
+      "children": []
     },
     {
       "id": "intro",

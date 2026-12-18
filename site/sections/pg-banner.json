@@ -2,7 +2,7 @@
   "version": 2,
   "id": "pg-banner",
   "name": "Page banner (photo behind)",
-  "description": "Page header with a full-width photo behind the heading, under a dark scrim.",
+  "description": "Page header with a full-width photo behind the breadcrumb and H1, under a dark scrim. The introduction sits in the Page intro component directly below.",
   "css": "[data-bz-section=\"pg-banner\"] .bz-block { padding-block: 0; }\n[data-bz-section=\"pg-banner\"] .bz-block p { margin: 0; }\n[data-bz-section=\"pg-banner\"] .bz-section::before { content: \"\"; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(10, 11, 14, 0.6) 0, rgba(10, 11, 14, 0) 200px), linear-gradient(100deg, rgba(10, 11, 14, 0.92) 30%, rgba(10, 11, 14, 0.5) 75%); pointer-events: none; }\n[data-bz-section=\"pg-banner\"] .bz-block--image { position: absolute; inset: 0; z-index: 0; }\n[data-bz-section=\"pg-banner\"] .bz-block--image :is(.bz-container, .bz-figure, img) { display: block; width: 100%; height: 100%; }\n[data-bz-section=\"pg-banner\"] .bz-block--image img { object-fit: cover; border-radius: 0; }\n[data-bz-section=\"pg-banner\"] .bz-row { position: relative; z-index: 2; width: 100%; }\n[data-bz-section=\"pg-banner\"] [data-bz-node=\"pb-crumb\"] p { font-size: 13px; line-height: normal; color: #c9cbd0; margin-bottom: 16px; }\n[data-bz-section=\"pg-banner\"] [data-bz-node=\"pb-crumb\"] a { color: inherit; text-decoration: none; }\n[data-bz-section=\"pg-banner\"] [data-bz-node=\"pb-crumb\"] strong { font-weight: 400; color: var(--card); }\n[data-bz-section=\"pg-banner\"] .bz-eyebrow { color: var(--accent-soft); margin-bottom: 14px; }\n[data-bz-section=\"pg-banner\"] [data-bz-node=\"pb-h\"] h1 { font-size: 36px; line-height: normal; margin: 0; color: var(--card); }\n[data-bz-section=\"pg-banner\"] [data-bz-node=\"pb-sub\"] h2 { font-size: 20px; font-weight: 600; line-height: normal; margin: 0 0 20px; color: var(--accent-soft); }\n[data-bz-section=\"pg-banner\"] [data-bz-node=\"pb-tag\"] p { font-size: 17px; line-height: 1.6; color: #c9cbd0; max-width: 620px; }\n@media (max-width: 640px) { [data-bz-section=\"pg-banner\"] [data-bz-node=\"pb-h\"] h1 { font-size: 30px; } }",
   "props": [
     {
@@ -11,24 +11,9 @@
       "label": "Breadcrumb (current page)"
     },
     {
-      "key": "eyebrow",
-      "type": "text",
-      "label": "Label above the heading"
-    },
-    {
       "key": "headline",
       "type": "text",
       "label": "Heading (H1)"
-    },
-    {
-      "key": "subhead",
-      "type": "text",
-      "label": "Sub-heading under the heading"
-    },
-    {
-      "key": "tagline",
-      "type": "text",
-      "label": "Tagline"
     },
     {
       "key": "image",
