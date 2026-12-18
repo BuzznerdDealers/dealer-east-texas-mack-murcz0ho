@@ -349,7 +349,59 @@
             }
           ]
         },
-        "snapshots": {}
+        "snapshots": {},
+        "data": {
+          "addressLine": [
+            {
+              "id": "62",
+              "name": "Longview",
+              "subtitle": "",
+              "slug": "main",
+              "num": "01",
+              "href": null,
+              "streetAddress": "2934 State Highway 31 N",
+              "city": "Longview",
+              "region": null,
+              "postalCode": null,
+              "country": null,
+              "latitude": null,
+              "longitude": null,
+              "phone": null,
+              "phoneUrl": null,
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2934%20State%20Highway%2031%20N%2C%20Longview",
+              "email": null,
+              "brands": "",
+              "services": "",
+              "perks": "",
+              "brandKeys": "",
+              "perkKeys": "",
+              "perk1": null,
+              "perk2": null,
+              "perk3": null,
+              "departments": "",
+              "hours": "",
+              "phone2": null,
+              "phone2Url": null,
+              "phone3": null,
+              "phone3Url": null,
+              "group": null,
+              "groupKey": null,
+              "photo": {
+                "src": "",
+                "alt": ""
+              },
+              "banner": {
+                "src": "",
+                "alt": ""
+              },
+              "brandRows": [],
+              "serviceRows": [],
+              "perkRows": [],
+              "departmentRows": [],
+              "hoursRows": []
+            }
+          ]
+        }
       },
       "children": []
     },
@@ -382,7 +434,59 @@
           "ctaUrl": "/parts-request",
           "ctaLook": "primary"
         },
-        "snapshots": {}
+        "snapshots": {},
+        "data": {
+          "phoneLine": [
+            {
+              "id": "62",
+              "name": "Longview",
+              "subtitle": "",
+              "slug": "main",
+              "num": "01",
+              "href": null,
+              "streetAddress": "2934 State Highway 31 N",
+              "city": "Longview",
+              "region": null,
+              "postalCode": null,
+              "country": null,
+              "latitude": null,
+              "longitude": null,
+              "phone": null,
+              "phoneUrl": null,
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2934%20State%20Highway%2031%20N%2C%20Longview",
+              "email": null,
+              "brands": "",
+              "services": "",
+              "perks": "",
+              "brandKeys": "",
+              "perkKeys": "",
+              "perk1": null,
+              "perk2": null,
+              "perk3": null,
+              "departments": "",
+              "hours": "",
+              "phone2": null,
+              "phone2Url": null,
+              "phone3": null,
+              "phone3Url": null,
+              "group": null,
+              "groupKey": null,
+              "photo": {
+                "src": "",
+                "alt": ""
+              },
+              "banner": {
+                "src": "",
+                "alt": ""
+              },
+              "brandRows": [],
+              "serviceRows": [],
+              "perkRows": [],
+              "departmentRows": [],
+              "hoursRows": []
+            }
+          ]
+        }
       },
       "children": []
     },
