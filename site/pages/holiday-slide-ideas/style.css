@@ -1,5 +1,5 @@
-/* Holiday Slide Ideas: header on the 1200px container; the last band leaves room above the footer. */
-.bz-sharedsection[data-bz-section="pg-form-head"] .bz-row[data-bz-node="pfh-row"] { max-width: 1200px; }
+/* Holiday Slide Ideas: header on the site container; the last band leaves room above the footer. */
+.bz-sharedsection[data-bz-section="pg-form-head"] .bz-row[data-bz-node="pfh-row"] { max-width: none; }
 .bz-sharedsection[data-bz-section="pg-form-head"] .bz-block[data-bz-node="pfh-h"] h1 { margin-bottom: 0px; }
 .bz-sharedsection[data-bz-node="christmas"] .bz-section { padding-bottom: 160px; }
 @media (max-width: 640px) { .bz-sharedsection[data-bz-node="christmas"] .bz-section { padding-bottom: 56px; } }

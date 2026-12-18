@@ -1,5 +1,5 @@
-/* News & Specials: header on the 1200px container; article cards are links with a soft shadow. */
-.bz-sharedsection[data-bz-section="pg-form-head"] .bz-row[data-bz-node="pfh-row"] { max-width: 1200px; }
+/* News & Specials: header on the site container; article cards are links with a soft shadow. */
+.bz-sharedsection[data-bz-section="pg-form-head"] .bz-row[data-bz-node="pfh-row"] { max-width: none; }
 .bz-sharedsection[data-bz-section="pg-form-head"] .bz-block[data-bz-node="pfh-h"] h1 { margin-bottom: 0; }
 .bz-sharedsection[data-bz-node="articles"] .bz-section { padding-top: 70px; padding-bottom: 160px; }
 .bz-sharedsection[data-bz-node="articles"] .bz-col[data-bz-node^="pc-card"] { border-color: #eee; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06); }

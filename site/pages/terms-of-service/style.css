@@ -1,4 +1,4 @@
-/* Terms of Service: header on the 1200px container. */
-.bz-sharedsection[data-bz-section="pg-form-head"] .bz-row[data-bz-node="pfh-row"] { max-width: 1200px; }
+/* Terms of Service: header on the site container. */
+.bz-sharedsection[data-bz-section="pg-form-head"] .bz-row[data-bz-node="pfh-row"] { max-width: none; }
 .bz-sharedsection[data-bz-section="pg-form-head"] .bz-block[data-bz-node="pfh-h"] h1 { margin-bottom: 10px; }
 .bz-sharedsection[data-bz-section="pg-form-head"] .bz-block[data-bz-node="pfh-note"] p { font-size: 14px; color: var(--copy-on-dark); }

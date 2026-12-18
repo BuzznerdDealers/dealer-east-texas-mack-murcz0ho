@@ -12,25 +12,17 @@
       "id": "post-band",
       "type": "section",
       "props": {
-        "width": "full",
+        "width": "boxed",
         "background": "card",
         "paddingY": 0
       },
       "styles": {
         "base": {
           "paddingTop": 0,
-          "paddingBottom": 80,
-          "paddingLeft": 40,
-          "paddingRight": 40
-        },
-        "tablet": {
-          "paddingLeft": 24,
-          "paddingRight": 24
+          "paddingBottom": 80
         },
         "mobile": {
-          "paddingBottom": 48,
-          "paddingLeft": 16,
-          "paddingRight": 16
+          "paddingBottom": 48
         }
       },
       "children": [

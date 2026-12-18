@@ -18,26 +18,18 @@
       "id": "info",
       "type": "section",
       "props": {
-        "width": "full",
+        "width": "boxed",
         "background": "card",
         "paddingY": 0
       },
       "styles": {
         "base": {
           "paddingTop": 70,
-          "paddingBottom": 70,
-          "paddingLeft": 40,
-          "paddingRight": 40
-        },
-        "tablet": {
-          "paddingLeft": 24,
-          "paddingRight": 24
+          "paddingBottom": 70
         },
         "mobile": {
           "paddingTop": 40,
-          "paddingBottom": 40,
-          "paddingLeft": 16,
-          "paddingRight": 16
+          "paddingBottom": 40
         }
       },
       "children": [
@@ -48,13 +40,6 @@
             "gap": 6,
             "align": "stretch",
             "stackOn": "tablet"
-          },
-          "styles": {
-            "base": {
-              "maxWidth": 1200,
-              "marginLeft": "auto",
-              "marginRight": "auto"
-            }
           },
           "children": [
             {
@@ -209,26 +194,18 @@
       "id": "form-band",
       "type": "section",
       "props": {
-        "width": "full",
+        "width": "boxed",
         "background": "paper",
         "paddingY": 0
       },
       "styles": {
         "base": {
           "paddingTop": 80,
-          "paddingBottom": 80,
-          "paddingLeft": 40,
-          "paddingRight": 40
-        },
-        "tablet": {
-          "paddingLeft": 24,
-          "paddingRight": 24
+          "paddingBottom": 80
         },
         "mobile": {
           "paddingTop": 40,
-          "paddingBottom": 40,
-          "paddingLeft": 16,
-          "paddingRight": 16
+          "paddingBottom": 40
         }
       },
       "children": [
@@ -238,13 +215,6 @@
           "props": {
             "gap": 0,
             "stackOn": "never"
-          },
-          "styles": {
-            "base": {
-              "maxWidth": 1200,
-              "marginLeft": "auto",
-              "marginRight": "auto"
-            }
           },
           "children": [
             {

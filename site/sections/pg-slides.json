@@ -70,26 +70,18 @@
       "id": "pls",
       "type": "section",
       "props": {
-        "width": "full",
+        "width": "boxed",
         "background": "{{bg}}",
         "paddingY": 0
       },
       "styles": {
         "base": {
           "paddingTop": 70,
-          "paddingBottom": 70,
-          "paddingLeft": 40,
-          "paddingRight": 40
-        },
-        "tablet": {
-          "paddingLeft": 24,
-          "paddingRight": 24
+          "paddingBottom": 70
         },
         "mobile": {
           "paddingTop": 44,
-          "paddingBottom": 44,
-          "paddingLeft": 16,
-          "paddingRight": 16
+          "paddingBottom": 44
         }
       },
       "children": [
@@ -99,13 +91,6 @@
           "props": {
             "gap": 0,
             "stackOn": "never"
-          },
-          "styles": {
-            "base": {
-              "maxWidth": 1200,
-              "marginLeft": "auto",
-              "marginRight": "auto"
-            }
           },
           "children": [
             {
@@ -133,13 +118,6 @@
           "props": {
             "gap": 5,
             "stackOn": "mobile"
-          },
-          "styles": {
-            "base": {
-              "maxWidth": 1200,
-              "marginLeft": "auto",
-              "marginRight": "auto"
-            }
           },
           "children": [
             {

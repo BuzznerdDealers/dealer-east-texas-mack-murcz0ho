@@ -1,5 +1,5 @@
 /* Contact Us. The form band is styled site-wide (custom code); here it is a white card on a sand band. */
-.bz-sharedsection[data-bz-section="pg-form-head"] .bz-row[data-bz-node="pfh-row"] { max-width: 1200px; }
+.bz-sharedsection[data-bz-section="pg-form-head"] .bz-row[data-bz-node="pfh-row"] { max-width: none; }
 .bz-sharedsection[data-bz-section="pg-form-head"] .bz-block[data-bz-node="pfh-h"] h1 { margin-bottom: 0; }
 .bz-section[data-bz-node="info"] .bz-block { padding-block: 0; }
 .bz-section[data-bz-node="info"] .bz-headingblock h2 { font-size: 30px; margin: 0 0 24px; }
@@ -9,6 +9,9 @@
 .bz-section[data-bz-node="info"] .bz-block[data-bz-node="info-hours-h"] h3 { font-size: 18px; font-weight: 600; margin: 0 0 16px; }
 .bz-section[data-bz-node="info"] .bz-col[data-bz-node="info-map"] { min-height: 380px; }
 .bz-section[data-bz-node="form-band"] .bz-form { background: var(--card); box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06); }
-.bz-section[data-bz-node="form-band"] .bz-row[data-bz-node="form-row"] { max-width: 1200px; }
+.bz-section[data-bz-node="form-band"] .bz-row[data-bz-node="form-row"] { max-width: none; }
 .bz-section[data-bz-node="form-band"] .bz-btn[type="submit"] { text-transform: uppercase; letter-spacing: 0.5px; }
 .bz-section[data-bz-node="form-band"] .bz-form__t { display: block; margin: 0 0 8px; font: 700 24px / 1.2 var(--font-heading); text-transform: uppercase; color: var(--ink); }
+
+/* Stacked, the 12 grid tracks plus their 32px gaps need 352px, wider than a 360px phone's container. */
+@media (max-width: 640px) { .bz-section[data-bz-node="info"] .bz-row[data-bz-node="info-row"] { column-gap: 0; } }
