@@ -6,8 +6,19 @@
   "coverImage": "/images/pages/news-mp-engine.png",
   "status": "published",
   "version": 2,
-  "css": ".bz-sharedsection[data-bz-node=\"faq\"] .bz-section { padding-top: 0 !important; }",
+  "css": "",
   "nodes": [
+    {
+      "id": "crumb",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "post-crumb",
+        "values": {
+          "title": "Mack MP Engine Maintenance & Failure Prevention Guide"
+        }
+      },
+      "children": []
+    },
     {
       "id": "article",
       "type": "sharedSection",
@@ -160,7 +171,13 @@
             }
           ],
           "ctaLabel": "Schedule Mack Service",
-          "ctaUrl": "/service-appointments"
+          "ctaUrl": "/service-appointments",
+          "image": {
+            "src": "/images/pages/news-mp-engine.png",
+            "alt": "Mack cab-and-chassis truck photographed from the front left",
+            "width": 800,
+            "height": 500
+          }
         }
       }
     },

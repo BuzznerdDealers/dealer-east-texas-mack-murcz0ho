@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "id": "post-crumb",
+  "name": "Post breadcrumb (above the title)",
+  "description": "Home / Blog / post title, in the dark band at the top of a blog post. The post template draws the date and title directly under it.",
+  "css": "[data-bz-section=\"post-crumb\"] .bz-block { padding-block: 0; }\n[data-bz-section=\"post-crumb\"] .bz-block p { margin: 0; font-size: 13px; line-height: normal; color: #c9cbd0; }\n[data-bz-section=\"post-crumb\"] a { color: inherit; text-decoration: none; }\n[data-bz-section=\"post-crumb\"] a:hover { color: var(--card); text-decoration: underline; }\n[data-bz-section=\"post-crumb\"] strong { font-weight: 400; color: var(--card); }",
+  "props": [
+    {
+      "key": "title",
+      "type": "text",
+      "label": "Post title (current page)"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "pc",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "background": "ink",
+        "paddingY": 0
+      },
+      "styles": {
+        "base": {
+          "paddingTop": 32,
+          "paddingBottom": 0
+        },
+        "mobile": {
+          "paddingTop": 28
+        }
+      },
+      "children": [
+        {
+          "id": "pc-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "pc-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "pc-crumb",
+                  "type": "text",
+                  "props": {
+                    "text": "<a href=\"/\">Home</a> / <a href=\"/blog\">Blog</a> / <strong>{{title}}</strong>",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

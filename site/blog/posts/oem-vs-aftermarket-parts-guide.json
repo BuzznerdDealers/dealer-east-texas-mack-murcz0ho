@@ -6,8 +6,19 @@
   "coverImage": "/images/pages/news-parts-warehouse.webp",
   "status": "published",
   "version": 2,
-  "css": ".bz-sharedsection[data-bz-node=\"faq\"] .bz-section { padding-top: 0 !important; }",
+  "css": "",
   "nodes": [
+    {
+      "id": "crumb",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "post-crumb",
+        "values": {
+          "title": "OEM vs Aftermarket Parts for Mack Trucks: A Practical Guide"
+        }
+      },
+      "children": []
+    },
     {
       "id": "article",
       "type": "sharedSection",
@@ -163,7 +174,13 @@
             }
           ],
           "ctaLabel": "View Truck Parts Department",
-          "ctaUrl": "/parts"
+          "ctaUrl": "/parts",
+          "image": {
+            "src": "/images/pages/news-parts-warehouse.webp",
+            "alt": "Rows of drivetrain components stored on warehouse shelving in a truck parts department",
+            "width": 1280,
+            "height": 853
+          }
         }
       }
     },
