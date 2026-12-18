@@ -10,3 +10,7 @@
 .bz-sharedsection[data-bz-node="articles"] .copy__p { font-size: 14px; line-height: 1.6; color: var(--muted); margin-bottom: 16px; }
 .bz-sharedsection[data-bz-node="articles"] .bz-btn--link { font-size: 14px; font-weight: 600; color: var(--accent-dark); }
 @media (max-width: 640px) { .bz-sharedsection[data-bz-node="articles"] .bz-section { padding-bottom: 56px; } }
+
+/* The cards need an h2 above their h3 titles for a correct heading outline (h1 > h2 > h3).
+   The design has no visible heading there, so it is available to screen readers only. */
+[data-bz-node="articles"] [data-bz-node="pc-h"] { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }

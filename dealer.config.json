@@ -18,7 +18,7 @@
     "type": "AutoDealer",
     "legalName": "East Texas Mack Sales",
     "phone": "+1-903-758-9994",
-    "email": "sales@example.com",
+    "email": "easttexasmack2024@gmail.com",
     "streetAddress": "2934 Hwy 31 N.",
     "addressLocality": "Longview",
     "addressRegion": "TX",
@@ -30,9 +30,9 @@
     ]
   },
   "seo": {
-    "defaultTitle": "East Texas Mack | New & Pre-Owned Mack Trucks in Longview, TX",
+    "defaultTitle": "East Texas Mack | New & Pre-Owned Trucks in Longview, TX",
     "titleTemplate": "%s | East Texas Mack",
-    "defaultDescription": "Three-time Mack Trucks National Dealer of the Year. New and pre-owned Mack trucks, factory-certified service, 120,000+ parts in stock, and leasing & rental in Longview, TX.",
+    "defaultDescription": "Three-time Mack Trucks National Dealer of the Year: new and pre-owned trucks, factory-certified service, 120,000+ parts and leasing in Longview, TX.",
     "ogImage": "/og-default.jpg",
     "locale": "en_US",
     "themeColor": "#14151a"

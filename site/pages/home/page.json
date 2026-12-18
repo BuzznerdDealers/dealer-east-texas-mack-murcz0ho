@@ -75,6 +75,9 @@
                   "styles": {
                     "base": {
                       "textColor": "#c9cbd0"
+                    },
+                    "mobile": {
+                      "textColor": "#ffffff"
                     }
                   }
                 },
