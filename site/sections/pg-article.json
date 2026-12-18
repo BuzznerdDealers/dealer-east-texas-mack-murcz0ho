@@ -2,9 +2,14 @@
   "version": 2,
   "id": "pg-article",
   "name": "Article body",
-  "description": "The body of a long-form blog post: a subtitle, then headings, sub-headings, paragraphs and bullet lists in order, a key-takeaways box and a dark call-to-action box.",
-  "css": "[data-bz-section=\"pg-article\"] .bz-block { padding-block: 0; }\n[data-bz-section=\"pg-article\"] [data-bz-node=\"pa-lead\"] p { margin: 0 0 32px; font-size: 20px; line-height: 1.5; font-weight: 600; color: var(--ink); }\n[data-bz-section=\"pg-article\"] [data-bz-node=\"pa-lead\"]:not(:has(p)) { display: none; }\n[data-bz-section=\"pg-article\"] .bz-headingblock h2 { margin: 44px 0 18px; font: 700 28px / 1.25 var(--font-heading); text-transform: none; color: var(--ink); }\n[data-bz-section=\"pg-article\"] .bz-headingblock h3 { margin: 28px 0 12px; font: 600 22px / 1.3 var(--font-heading); text-transform: none; color: var(--ink); }\n[data-bz-section=\"pg-article\"] .bz-block .copy__p { margin: 0 0 22px; font-size: 18px; line-height: 1.75; color: #2a2b2f; }\n[data-bz-section=\"pg-article\"] .bz-block .copy__ul { margin: 0 0 22px; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; font-size: 18px; line-height: 1.6; color: #2a2b2f; }\n[data-bz-section=\"pg-article\"] .bz-block .copy__p a { color: var(--accent); text-decoration: underline; }\n[data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-take\"] { margin: 44px 0 32px; padding: 32px; border-radius: 10px; background: var(--paper); }\n[data-bz-section=\"pg-article\"] [data-bz-node=\"pa-take-h\"] h3 { margin: 0 0 16px; font: 700 20px / 1.3 var(--font-heading); text-transform: none; }\n[data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-take\"] .copy__ul { margin: 0; font-size: 16px; }\n[data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-cta\"] { margin: 0 0 56px; padding: 36px; border-radius: 10px; background: var(--ink); }\n[data-bz-section=\"pg-article\"] [data-bz-node=\"pa-cta-h\"] h3 { margin: 0 0 14px; font: 700 22px / 1.3 var(--font-heading); text-transform: none; color: var(--card); }\n[data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-cta\"] .copy__p { margin: 0 0 20px; font-size: 16px; line-height: 1.6; color: #cfd2d6; }\n[data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-cta\"] .bz-btns { margin: 4px 0 0; }\n[data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-cta\"] .bz-btn--primary { background: var(--accent); color: var(--card); font: 600 14px / 1 var(--font-body); padding: 14px 28px; border-radius: 4px; text-transform: none; letter-spacing: 0; }\n@media (max-width: 640px) { [data-bz-section=\"pg-article\"] .bz-headingblock h2 { font-size: 24px; } [data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-take\"], [data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-cta\"] { padding: 24px; } }\n/* Reading measure: copy keeps a comfortable line length, left-aligned to the shared container edge. */\n[data-bz-section=\"pg-article\"] .bz-block p, [data-bz-section=\"pg-article\"] .bz-block ul { max-width: 960px; }",
+  "description": "The body of a blog post: featured image, lead line, headed sections, key takeaways and a closing call to action, with a sticky \"On this page\" list and call-to-action card beside it.",
+  "css": "[data-bz-section=\"pg-article\"] .bz-block { padding-block: 0; }\n[data-bz-section=\"pg-article\"] [data-bz-node=\"pa-lead\"] p { margin: 0 0 32px; font-size: 20px; line-height: 1.5; font-weight: 600; color: var(--ink); }\n[data-bz-section=\"pg-article\"] [data-bz-node=\"pa-lead\"]:not(:has(p)) { display: none; }\n[data-bz-section=\"pg-article\"] .bz-headingblock h2 { margin: 44px 0 18px; font: 700 28px / 1.25 var(--font-heading); text-transform: none; color: var(--ink); }\n[data-bz-section=\"pg-article\"] .bz-headingblock h3 { margin: 28px 0 12px; font: 600 22px / 1.3 var(--font-heading); text-transform: none; color: var(--ink); }\n[data-bz-section=\"pg-article\"] .bz-block .copy__p { margin: 0 0 22px; font-size: 18px; line-height: 1.75; color: #2a2b2f; }\n[data-bz-section=\"pg-article\"] .bz-block .copy__ul { margin: 0 0 22px; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; font-size: 18px; line-height: 1.6; color: #2a2b2f; }\n[data-bz-section=\"pg-article\"] .bz-block .copy__p a { color: var(--accent); text-decoration: underline; }\n[data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-take\"] { margin: 44px 0 32px; padding: 32px; border-radius: 10px; background: var(--paper); }\n[data-bz-section=\"pg-article\"] [data-bz-node=\"pa-take-h\"] h3 { margin: 0 0 16px; font: 700 20px / 1.3 var(--font-heading); text-transform: none; }\n[data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-take\"] .copy__ul { margin: 0; font-size: 16px; }\n/* Reading measure: copy keeps a comfortable line length, left-aligned to the shared container edge. */\n[data-bz-section=\"pg-article\"] .bz-block p, [data-bz-section=\"pg-article\"] .bz-block ul { max-width: 960px; }\n@media (max-width: 640px) { [data-bz-section=\"pg-article\"] .bz-headingblock h2 { font-size: 24px; } [data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-take\"] { padding: 24px; } }\n/* Featured image at the head of the article column. */\n[data-bz-section=\"pg-article\"] [data-bz-node=\"pa-img\"] { margin-bottom: 32px; }\n[data-bz-section=\"pg-article\"] [data-bz-node=\"pa-img\"] img { display: block; width: 100%; height: auto; max-height: 460px; object-fit: cover; border-radius: 10px; }\n/* The reading column and the side rail. The rail sits first on screen (it is second in the source, so the article comes first for readers of the code and assistive technology); it is sticky on wide screens. */\n[data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-aside\"] { order: -1; align-self: start; position: sticky; top: 24px; }\n@media (max-width: 1100px) { [data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-aside\"] { position: static; } [data-bz-section=\"pg-article\"] .bz-row[data-bz-node=\"pa-side-row\"] { display: none; } }\n/* \"On this page\" list, built by the component script from the article's own headings. */\n[data-bz-section=\"pg-article\"] .etm-toc { margin: 0 0 28px; }\n[data-bz-section=\"pg-article\"] .etm-toc__title { margin: 0 0 12px; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; font: 700 12px / 1.4 var(--font-body); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }\n[data-bz-section=\"pg-article\"] .etm-toc ol { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }\n[data-bz-section=\"pg-article\"] .etm-toc li { border-bottom: 1px solid var(--line); }\n[data-bz-section=\"pg-article\"] .etm-toc a { display: block; padding: 12px 0 12px 12px; border-left: 2px solid transparent; font: 500 14px / 1.4 var(--font-body); color: #2a2b2f; text-decoration: none; }\n[data-bz-section=\"pg-article\"] .etm-toc a:hover { color: var(--accent); }\n[data-bz-section=\"pg-article\"] .etm-toc a[aria-current=\"true\"] { border-left-color: var(--accent); color: var(--accent); font-weight: 700; }\n/* Side call to action. */\n[data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-side-card\"] { padding: 24px; border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--card); }\n[data-bz-section=\"pg-article\"] [data-bz-node=\"pa-side-t\"] p { margin: 0 0 16px; font-size: 16px; line-height: 1.4; color: var(--ink); }\n[data-bz-section=\"pg-article\"] [data-bz-node=\"pa-side-btn\"] .bz-btns { margin: 0; }\n[data-bz-section=\"pg-article\"] [data-bz-node=\"pa-side-btn\"] .bz-btn--primary { font: 600 14px / 1 var(--font-body); padding: 14px 22px; border-radius: 4px; text-transform: none; letter-spacing: 0; }\n/* Closing call to action: a full-width dark band under the article. */\n[data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-cta\"] { max-width: 760px; margin-inline: auto; text-align: center; }\n[data-bz-section=\"pg-article\"] [data-bz-node=\"pa-cta-h\"] h3 { margin: 0 0 14px; font: 700 28px / 1.25 var(--font-heading); text-transform: none; color: var(--card); max-width: none; }\n[data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-cta\"] .copy__p { margin: 0 auto 20px; font-size: 17px; line-height: 1.6; color: #cfd2d6; }\n[data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-cta\"] .bz-btns { margin: 4px 0 0; justify-content: center; }\n[data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-cta\"] .bz-btn--primary { font: 600 14px / 1 var(--font-body); padding: 14px 28px; border-radius: 4px; text-transform: none; letter-spacing: 0; }\n@media (max-width: 640px) { [data-bz-section=\"pg-article\"] [data-bz-node=\"pa-cta-h\"] h3 { font-size: 24px; } }\n[data-bz-section=\"pg-article\"] .bz-row[data-bz-node=\"pa-row\"] > .bz-col { min-width: 0; }\n[data-bz-section=\"pg-article\"] .bz-col[data-bz-node=\"pa-col\"] { max-width: 960px; }\n[data-bz-section=\"pg-article\"] .etm-toc__title::-webkit-details-marker { display: none; }\n[data-bz-section=\"pg-article\"] .etm-toc__title::after { content: \"+\"; font-size: 18px; line-height: 1; }\n[data-bz-section=\"pg-article\"] .etm-toc details[open] > .etm-toc__title::after { content: \"\\2212\"; }\n[data-bz-section=\"pg-article\"] .etm-toc details:not([open]) > .etm-toc__title { margin-bottom: 0; padding-bottom: 12px; border-bottom: 1px solid var(--line); }\n",
   "props": [
+    {
+      "key": "image",
+      "type": "image",
+      "label": "Featured image"
+    },
     {
       "key": "lead",
       "type": "text",
@@ -100,10 +105,11 @@
       },
       "styles": {
         "base": {
-          "paddingTop": 8,
-          "paddingBottom": 80
+          "paddingTop": 56,
+          "paddingBottom": 72
         },
         "mobile": {
+          "paddingTop": 40,
           "paddingBottom": 48
         }
       },
@@ -112,17 +118,24 @@
           "id": "pa-row",
           "type": "row",
           "props": {
-            "gap": 0,
-            "stackOn": "never"
+            "gap": 6,
+            "stackOn": "tablet"
           },
           "children": [
             {
               "id": "pa-col",
               "type": "column",
               "props": {
-                "span": 12
+                "span": 1
               },
               "children": [
+                {
+                  "id": "pa-img",
+                  "type": "image",
+                  "props": {
+                    "image": "{{image}}"
+                  }
+                },
                 {
                   "id": "pa-lead",
                   "type": "text",
@@ -208,9 +221,18 @@
                       ]
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "pa-aside",
+              "type": "column",
+              "props": {
+                "span": 1
+              },
+              "children": [
                 {
-                  "id": "pa-cta-row",
+                  "id": "pa-side-row",
                   "type": "row",
                   "props": {
                     "gap": 0,
@@ -218,30 +240,22 @@
                   },
                   "children": [
                     {
-                      "id": "pa-cta",
+                      "id": "pa-side-card",
                       "type": "column",
                       "props": {
                         "span": 12
                       },
                       "children": [
                         {
-                          "id": "pa-cta-h",
-                          "type": "heading",
+                          "id": "pa-side-t",
+                          "type": "text",
                           "props": {
-                            "text": "{{ctaTitle}}",
-                            "headingLevel": 3
+                            "text": "<strong>{{ctaTitle}}</strong>",
+                            "width": "full"
                           }
                         },
                         {
-                          "id": "pa-cta-copy",
-                          "type": "copy-block",
-                          "props": {
-                            "text": "{{text}}",
-                            "repeat": "ctaCopy"
-                          }
-                        },
-                        {
-                          "id": "pa-cta-btn",
+                          "id": "pa-side-btn",
                           "type": "buttons",
                           "props": {
                             "items": [
@@ -259,9 +273,90 @@
                 }
               ]
             }
+          ],
+          "styles": {
+            "base": {
+              "gridColumns": "260px 1fr",
+              "gap": 56,
+              "alignItems": "start"
+            },
+            "tablet": {
+              "gridColumns": "1fr",
+              "gap": 32
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa-band",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "background": "ink",
+        "paddingY": 0
+      },
+      "styles": {
+        "base": {
+          "paddingTop": 72,
+          "paddingBottom": 72
+        },
+        "mobile": {
+          "paddingTop": 48,
+          "paddingBottom": 48
+        }
+      },
+      "children": [
+        {
+          "id": "pa-cta-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "pa-cta",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "pa-cta-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "{{ctaTitle}}",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "pa-cta-copy",
+                  "type": "copy-block",
+                  "props": {
+                    "text": "{{text}}",
+                    "repeat": "ctaCopy"
+                  }
+                },
+                {
+                  "id": "pa-cta-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "label": "{{ctaLabel}}",
+                        "url": "{{ctaUrl}}",
+                        "style": "primary"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
           ]
         }
       ]
     }
-  ]
+  ],
+  "js": "/* \"On this page\" for a post: lists the article's section headings (h2), gives each an id so the links work, and marks the one being read.\n   Built here rather than typed so it can never drift from the article. With no script, or fewer than two headings, nothing is shown. */\n(function () {\n  var items = document.querySelector('[data-bz-section=\"pg-article\"] [data-bz-node=\"pa-items\"]');\n  var aside = document.querySelector('[data-bz-section=\"pg-article\"] [data-bz-node=\"pa-aside\"]');\n  if (!items || !aside) return;\n  var heads = Array.prototype.slice.call(items.querySelectorAll('h2'));\n  if (heads.length < 2) return;\n  var used = {};\n  var nav = document.createElement('nav');\n  nav.className = 'etm-toc';\n  nav.setAttribute('aria-label', 'On this page');\n  nav.innerHTML = '<details><summary class=\"etm-toc__title\">On this page</summary><ol></ol></details>';\n  /* Open beside the article on wide screens; folded away above it on tablet and phone, where nine links would push the article off screen. */\n  if (window.innerWidth > 1100) nav.firstChild.open = true;\n  var list = nav.querySelector('ol');\n  var links = [];\n  heads.forEach(function (h) {\n    var id = h.id || h.textContent.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'section';\n    while (used[id] || (document.getElementById(id) && document.getElementById(id) !== h)) id += '-2';\n    used[id] = true;\n    h.id = id;\n    h.style.scrollMarginTop = '24px';\n    var li = document.createElement('li');\n    var a = document.createElement('a');\n    a.href = '#' + id;\n    a.textContent = h.textContent;\n    li.appendChild(a);\n    list.appendChild(li);\n    links.push({ a: a, h: h });\n  });\n  aside.insertBefore(nav, aside.firstChild);\n  var current = null;\n  function mark(a) {\n    if (current === a) return;\n    if (current) current.removeAttribute('aria-current');\n    current = a;\n    if (a) a.setAttribute('aria-current', 'true');\n  }\n  function update() {\n    var best = null;\n    links.forEach(function (l) { if (l.h.getBoundingClientRect().top <= window.innerHeight * 0.35) best = l.a; });\n    mark(best);\n  }\n  window.addEventListener('scroll', update, { passive: true });\n  update();\n})();\n"
 }

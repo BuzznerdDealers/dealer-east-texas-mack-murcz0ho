@@ -6,8 +6,19 @@
   "coverImage": "/images/pages/news-engine-repair.png",
   "status": "published",
   "version": 2,
-  "css": ".bz-sharedsection[data-bz-node=\"faq\"] .bz-section { padding-top: 0 !important; }",
+  "css": "",
   "nodes": [
+    {
+      "id": "crumb",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "post-crumb",
+        "values": {
+          "title": "Mack Engine Repair & Performance Optimization Guide"
+        }
+      },
+      "children": []
+    },
     {
       "id": "article",
       "type": "sharedSection",
@@ -231,7 +242,13 @@
             }
           ],
           "ctaLabel": "Schedule Mack Service",
-          "ctaUrl": "/service-appointments"
+          "ctaUrl": "/service-appointments",
+          "image": {
+            "src": "/images/pages/news-engine-repair.png",
+            "alt": "Blue Mack sleeper tractor with a chrome grille",
+            "width": 1024,
+            "height": 751
+          }
         }
       }
     },

@@ -6,8 +6,19 @@
   "coverImage": "/images/pages/post-welcome.jpg",
   "status": "published",
   "version": 2,
-  "css": "[data-bz-node=\"post-h\"] h3 { font-size: 22px; margin: 0 0 16px; }\n[data-bz-node^=\"post-p\"] p { font-size: 18px; line-height: 1.75; color: #2a2b2f; margin: 0 0 24px; }\n[data-bz-node=\"post-logos\"] { margin-top: 24px; }\n[data-bz-node=\"post-logos\"] img { object-fit: contain; }",
+  "css": "[data-bz-node=\"post-h\"] h3 { font-size: 22px; margin: 0 0 16px; }\n[data-bz-node^=\"post-p\"] p { font-size: 18px; line-height: 1.75; color: #2a2b2f; margin: 0 0 24px; }\n[data-bz-node=\"post-logos\"] { margin-top: 24px; }\n[data-bz-node=\"post-logos\"] img { object-fit: contain; }\n[data-bz-node=\"post-img\"] { margin-bottom: 32px; }\n[data-bz-node=\"post-img\"] img { display: block; width: 100%; height: auto; max-height: 460px; object-fit: cover; border-radius: 10px; }",
   "nodes": [
+    {
+      "id": "crumb",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "post-crumb",
+        "values": {
+          "title": "Welcome to Our New Website Powered by Buzznerd Trucks"
+        }
+      },
+      "children": []
+    },
     {
       "id": "post-band",
       "type": "section",
@@ -18,11 +29,12 @@
       },
       "styles": {
         "base": {
-          "paddingTop": 0,
+          "paddingTop": 56,
           "paddingBottom": 80
         },
         "mobile": {
-          "paddingBottom": 48
+          "paddingBottom": 48,
+          "paddingTop": 40
         }
       },
       "children": [
@@ -42,6 +54,18 @@
                 "span": 12
               },
               "children": [
+                {
+                  "id": "post-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/images/pages/post-welcome.jpg",
+                      "alt": "Mack truck chassis in front of a wall of glowing orange lights",
+                      "width": 1024,
+                      "height": 545
+                    }
+                  }
+                },
                 {
                   "id": "post-h",
                   "type": "heading",
