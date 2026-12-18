@@ -32,18 +32,7 @@
             "alt": "Two Mack trucks parked outside a distribution warehouse",
             "width": 1000,
             "height": 500
-          }
-        }
-      },
-      "children": []
-    },
-    {
-      "id": "intro",
-      "type": "sharedSection",
-      "props": {
-        "sectionId": "pg-text",
-        "values": {
-          "bg": "card",
+          },
           "copy": [
             {
               "text": "Founded in 1975, with current ownership assuming leadership in 1976, our dealership has built its standing on long-term client relationships, operational reliability, and deep commercial trucking expertise. Today, we continue to power the businesses that keep East Texas moving, delivering dedicated commercial solutions for regional fleets, municipalities, and independent owner-operators."
@@ -68,7 +57,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "offer",

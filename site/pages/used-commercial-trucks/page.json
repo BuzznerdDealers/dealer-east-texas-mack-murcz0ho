@@ -32,18 +32,7 @@
             "alt": "Two Mack trucks parked outside a distribution warehouse",
             "width": 1000,
             "height": 500
-          }
-        }
-      },
-      "children": []
-    },
-    {
-      "id": "intro",
-      "type": "sharedSection",
-      "props": {
-        "sectionId": "pg-text",
-        "values": {
-          "bg": "card",
+          },
           "copy": [
             {
               "text": "Acquiring pre-owned commercial equipment allows smart operators to preserve working capital while securing dependable haul capacity. We back our used truck inventory with tailored commercial financing options, flexible leasing structures, and full post-sale support through our master-certified service department and $3M+ parts warehouse."
@@ -62,7 +51,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "selection",

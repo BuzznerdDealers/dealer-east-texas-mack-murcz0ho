@@ -32,18 +32,7 @@
             "alt": "Mack truck hauling logs",
             "width": 1024,
             "height": 576
-          }
-        }
-      },
-      "children": []
-    },
-    {
-      "id": "intro",
-      "type": "sharedSection",
-      "props": {
-        "sectionId": "pg-text",
-        "values": {
-          "bg": "card",
+          },
           "copy": [
             {
               "text": "At East Texas Mack, we offer a selection of high-quality pre-owned commercial trucks designed for fleets and owner-operators across East Texas."
@@ -87,7 +76,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "sourcing",
