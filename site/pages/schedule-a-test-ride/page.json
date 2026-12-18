@@ -39,13 +39,6 @@
             "gap": 0,
             "stackOn": "never"
           },
-          "styles": {
-            "base": {
-              "maxWidth": 760,
-              "marginLeft": "auto",
-              "marginRight": "auto"
-            }
-          },
           "children": [
             {
               "id": "form-col",

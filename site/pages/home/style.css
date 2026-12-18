@@ -29,7 +29,6 @@
 /* Header over the hero video. The hero is pulled up behind the header by exactly the header's height
    (136px desktop, 108px tablet, 76px phone, as set in the template) and given the same amount of top
    padding, so the hero's own content does not move and there is no gap or separate band. */
-.bz-section[data-bz-node="header"] { background: transparent; position: relative; z-index: 5; }
 
 /* Pause / play control for the background video (added by script.js). */
 .etm-hero-toggle {

@@ -3,7 +3,7 @@
   "id": "pg-hero",
   "name": "Page hero (with photo)",
   "description": "Dark page header: breadcrumb, label, H1, tagline, intro paragraph and a photo on the right.",
-  "css": "[data-bz-section=\"pg-hero\"] .bz-block { padding-block: 0; }\n[data-bz-section=\"pg-hero\"] .bz-block p { margin: 0; }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-crumb\"] p { font-size: 13px; line-height: normal; color: var(--copy-on-dark); margin-bottom: 20px; }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-crumb\"] a { color: inherit; text-decoration: none; }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-crumb\"] a:hover { color: var(--card); }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-crumb\"] strong { font-weight: 400; color: var(--card); }\n[data-bz-section=\"pg-hero\"] .bz-eyebrow { color: var(--accent-soft); margin-bottom: 14px; }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-h\"] h1 { font-size: 36px; line-height: normal; margin: 0 0 12px; color: var(--card); }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-sub\"] h2 { font-size: 18px; font-weight: 600; line-height: normal; margin: 0 0 20px; color: var(--accent-soft); }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-body\"] p { font-size: 16px; line-height: 1.7; color: #c9cbd0; }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-img\"] img { width: 100%; height: 320px; object-fit: cover; border-radius: 0; }\n@media (max-width: 640px) { [data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-h\"] h1 { font-size: 30px; } [data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-img\"] img { height: 220px; } }",
+  "css": "[data-bz-section=\"pg-hero\"] .bz-block { padding-block: 0; }\n[data-bz-section=\"pg-hero\"] .bz-block p { margin: 0; }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-crumb\"] p { font-size: 13px; line-height: normal; color: var(--copy-on-dark); margin-bottom: 20px; }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-crumb\"] a { color: inherit; text-decoration: none; }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-crumb\"] a:hover { color: var(--card); }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-crumb\"] strong { font-weight: 400; color: var(--card); }\n[data-bz-section=\"pg-hero\"] .bz-eyebrow { color: var(--accent-soft); margin-bottom: 14px; }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-h\"] h1 { font-size: 36px; line-height: normal; margin: 0; color: var(--card); }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-sub\"] h2 { font-size: 18px; font-weight: 600; line-height: normal; margin: 0 0 20px; color: var(--accent-soft); }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-body\"] p { font-size: 16px; line-height: 1.7; color: #c9cbd0; }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-img\"] img { width: 100%; height: 320px; object-fit: cover; border-radius: 0; }\n@media (max-width: 640px) { [data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-h\"] h1 { font-size: 30px; } [data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-img\"] img { height: 220px; } }",
   "props": [
     {
       "key": "crumb",
@@ -47,12 +47,18 @@
       },
       "styles": {
         "base": {
-          "paddingTop": 32,
-          "paddingBottom": 60
+          "paddingTop": 168,
+          "paddingBottom": 48,
+          "marginTop": -136
         },
         "mobile": {
-          "paddingTop": 40,
-          "paddingBottom": 40
+          "paddingTop": 116,
+          "paddingBottom": 40,
+          "marginTop": -76
+        },
+        "tablet": {
+          "paddingTop": 140,
+          "marginTop": -108
         }
       },
       "children": [
@@ -66,11 +72,6 @@
           },
           "styles": {
             "base": {
-              "gridColumns": "1.2fr 1fr",
-              "gap": 40,
-              "alignItems": "center"
-            },
-            "tablet": {
               "gridColumns": "1fr"
             }
           },
@@ -94,41 +95,9 @@
                   "id": "ph-h",
                   "type": "heading",
                   "props": {
-                    "eyebrow": "{{eyebrow}}",
+                    "eyebrow": "",
                     "text": "{{headline}}",
                     "headingLevel": 1
-                  }
-                },
-                {
-                  "id": "ph-sub",
-                  "type": "heading",
-                  "props": {
-                    "text": "{{subhead}}",
-                    "headingLevel": 2
-                  }
-                },
-                {
-                  "id": "ph-body",
-                  "type": "text",
-                  "props": {
-                    "text": "{{body}}",
-                    "width": "full"
-                  }
-                }
-              ]
-            },
-            {
-              "id": "ph-media",
-              "type": "column",
-              "props": {
-                "span": 1
-              },
-              "children": [
-                {
-                  "id": "ph-img",
-                  "type": "image",
-                  "props": {
-                    "image": "{{image}}"
                   }
                 }
               ]
