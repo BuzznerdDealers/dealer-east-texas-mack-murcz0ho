@@ -17,10 +17,47 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(100deg, rgba(10, 11, 14, 0.94) 30%, rgba(10, 11, 14, 0.55) 65%, rgba(10, 11, 14, 0.25) 100%);
+  z-index: 1;
+  background:
+    linear-gradient(180deg, rgba(10, 11, 14, 0.6) 0, rgba(10, 11, 14, 0) 200px),
+    linear-gradient(100deg, rgba(10, 11, 14, 0.94) 30%, rgba(10, 11, 14, 0.55) 65%, rgba(10, 11, 14, 0.25) 100%);
   pointer-events: none;
 }
-[data-bz-node="hero"] > * { position: relative; z-index: 1; }
+/* Everything but the background clip sits above the scrim. */
+[data-bz-node="hero"] > *:not(.bz-section__bgvideo):not(.etm-hero-toggle) { position: relative; z-index: 2; }
+
+/* Header over the hero video. The hero is pulled up behind the header by exactly the header's height
+   (136px desktop, 108px tablet, 76px phone, as set in the template) and given the same amount of top
+   padding, so the hero's own content does not move and there is no gap or separate band. */
+.bz-section[data-bz-node="header"] { background: transparent; position: relative; z-index: 5; }
+
+/* Pause / play control for the background video (added by script.js). */
+.etm-hero-toggle {
+  position: absolute;
+  top: 184px;
+  right: 24px;
+  z-index: 3;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+  background: rgba(10, 11, 14, 0.55);
+  color: #fff;
+  cursor: pointer;
+}
+.etm-hero-toggle:hover { background: rgba(10, 11, 14, 0.8); }
+.etm-hero-toggle svg { width: 18px; height: 18px; display: block; fill: currentColor; }
+.etm-hero-toggle .etm-icon-play { display: none; }
+.etm-hero-toggle[data-state="paused"] .etm-icon-pause { display: none; }
+.etm-hero-toggle[data-state="paused"] .etm-icon-play { display: block; }
+@media (max-width: 1100px) { .etm-hero-toggle { top: 156px; right: 16px; } }
+@media (max-width: 640px) { .etm-hero-toggle { top: auto; bottom: 16px; right: 12px; } }
+/* Under reduced motion the renderer already hides the clip and shows the still photo, so no control is needed. */
+@media (prefers-reduced-motion: reduce) { .etm-hero-toggle { display: none; } }
 [data-bz-node="hero-h"] .bz-eyebrow {
   display: inline-block;
   background: var(--bad);
