@@ -27,18 +27,7 @@
             "alt": "Mack trucks at a construction site",
             "width": 1024,
             "height": 576
-          }
-        }
-      },
-      "children": []
-    },
-    {
-      "id": "intro",
-      "type": "sharedSection",
-      "props": {
-        "sectionId": "pg-text",
-        "values": {
-          "bg": "card",
+          },
           "copy": [
             {
               "text": "Our dealership is engineered to keep your assets moving by combining deep on-lot inventory, rapid service bay turnarounds, regional mobile service dispatch, and dedicated fleet management support. We support a wide spectrum of commercial haulers, including owner-operators, municipal fleets, heavy construction contractors, oilfield logistics, refuse operations, and regional freight carriers."

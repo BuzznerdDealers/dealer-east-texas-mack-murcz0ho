@@ -32,25 +32,15 @@
             "alt": "Two Mack trucks parked outside a distribution warehouse",
             "width": 1000,
             "height": 500
-          }
-        }
-      },
-      "children": []
-    },
-    {
-      "id": "intro",
-      "type": "sharedSection",
-      "props": {
-        "sectionId": "pg-text",
-        "values": {
-          "bg": "card",
+          },
           "copy": [
             {
               "text": "We foster a supportive, family-oriented work environment grounded in stability, professional growth, and mutual respect. Our exceptional culture speaks for itself: approximately 40% of our team has been with us for over 10 years, demonstrating our commitment to long-term leadership and employee retention. Working here means gaining daily, hands-on experience with cutting-edge heavy equipment and next-generation powertrain systems alongside industry veterans."
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "benefits",

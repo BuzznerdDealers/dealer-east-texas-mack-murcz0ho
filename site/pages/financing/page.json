@@ -32,18 +32,7 @@
             "alt": "Two Mack trucks parked outside a distribution warehouse",
             "width": 1000,
             "height": 500
-          }
-        }
-      },
-      "children": []
-    },
-    {
-      "id": "intro",
-      "type": "sharedSection",
-      "props": {
-        "sectionId": "pg-text",
-        "values": {
-          "bg": "card",
+          },
           "copy": [
             {
               "text": "We streamline the acquisition process by offering same-day approvals for qualified buyers and equipment delivery in as little as 24 to 48 hours following approval. Through direct relationships with Mack Financial Services and an extensive network of specialized commercial lenders, we deliver flexible commercial financing and leasing programs tailored to a broad range of credit profiles."
@@ -65,7 +54,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "options",

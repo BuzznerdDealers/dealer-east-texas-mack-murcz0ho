@@ -32,18 +32,7 @@
             "alt": "Two Mack trucks parked outside a distribution warehouse",
             "width": 1000,
             "height": 500
-          }
-        }
-      },
-      "children": []
-    },
-    {
-      "id": "intro",
-      "type": "sharedSection",
-      "props": {
-        "sectionId": "pg-text",
-        "values": {
-          "bg": "card",
+          },
           "copy": [
             {
               "text": "We streamline your asset acquisition from end to end. By combining deep on-lot inventory for same-day delivery with an accelerated custom factory ordering process delivered in as little as 90 days, we keep your acquisition timelines tight. Furthermore, our tailored fleet financing including in-house leasing programs and custom Mack Financial Services structures works alongside our certified heavy-duty mechanics and high-volume OEM parts replacement network to ensure long-term asset protection and maximum uptime."
@@ -65,7 +54,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "inventory",

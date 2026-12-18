@@ -2,8 +2,8 @@
   "version": 2,
   "id": "pg-intro",
   "name": "Page intro (text beside photo)",
-  "description": "The introduction under a page banner, on white like the sections that follow: label, sub-heading and intro paragraph, with an optional photo beside them.",
-  "css": "[data-bz-section=\"pg-intro\"] .bz-block { padding-block: 0; }\n[data-bz-section=\"pg-intro\"] .bz-block p { margin: 0; }\n[data-bz-section=\"pg-intro\"] .bz-eyebrow { margin-bottom: 14px; }\n[data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-sub\"] h2 { font-size: 20px; font-weight: 600; line-height: normal; margin: 0 0 20px; color: var(--accent); }\n[data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-body\"] p { font-size: 16px; line-height: 1.7; color: var(--copy); max-width: 960px; }\n[data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-img\"] img { width: 100%; height: 320px; object-fit: cover; border-radius: 0; }\n/* No photo: the copy takes the whole row. */\n[data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-row\"]:has([data-bz-node=\"pi-media\"]:not(:has(img))) { grid-template-columns: 1fr; }\n[data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-media\"]:not(:has(img)) { display: none; }\n@media (max-width: 640px) { [data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-sub\"] h2 { font-size: 18px; } [data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-img\"] img { height: 220px; } }\n/* The band right under the intro (white, so no change of background to separate them) continues the same content: it sits close under the intro instead of adding its own full top padding. */\n.bz-sharedsection[data-bz-section=\"pg-intro\"] + .bz-sharedsection .bz-section.bz-section--bg-card { padding-top: 0; }",
+  "description": "The introduction under a page banner, on white: label, sub-heading and intro paragraph with an optional photo beside them, then further paragraphs, bullets and links/buttons below, all in one section.",
+  "css": "[data-bz-section=\"pg-intro\"] .bz-block { padding-block: 0; }\n[data-bz-section=\"pg-intro\"] .bz-block p { margin: 0; }\n[data-bz-section=\"pg-intro\"] .bz-eyebrow { margin-bottom: 14px; }\n.bz-sharedsection[data-bz-section=\"pg-intro\"] .bz-block[data-bz-node=\"pi-sub\"] h2 { font-size: 20px; font-weight: 600; line-height: normal; margin: 0 0 20px; color: var(--accent); }\n[data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-body\"] p { font-size: 16px; line-height: 1.7; color: var(--copy); max-width: 960px; }\n[data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-img\"] img { width: 100%; height: 320px; object-fit: cover; border-radius: 0; }\n/* No photo: the copy takes the whole row. */\n[data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-row\"]:has([data-bz-node=\"pi-media\"]:not(:has(img))) { grid-template-columns: 1fr; }\n[data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-media\"]:not(:has(img)) { display: none; }\n@media (max-width: 640px) { .bz-sharedsection[data-bz-section=\"pg-intro\"] .bz-block[data-bz-node=\"pi-sub\"] h2 { font-size: 18px; } [data-bz-section=\"pg-intro\"] [data-bz-node=\"pi-img\"] img { height: 220px; } }\n[data-bz-section=\"pg-intro\"] .bz-row[data-bz-node=\"pi-more-row\"]:not(:has(.copy__p, .copy__list, .copy__box)) { display: none; }\n[data-bz-section=\"pg-intro\"] .bz-row[data-bz-node=\"pi-links-row\"]:not(:has(.bz-btn)) { display: none; }\n[data-bz-section=\"pg-intro\"] .bz-block p, [data-bz-section=\"pg-intro\"] .bz-block ul { max-width: 960px; }",
   "props": [
     {
       "key": "eyebrow",
@@ -24,6 +24,86 @@
       "key": "image",
       "type": "image",
       "label": "Photo (optional)"
+    },
+    {
+      "key": "copy",
+      "type": "list",
+      "label": "Body copy (paragraph, then optional bullets)",
+      "fields": [
+        {
+          "key": "text",
+          "type": "textarea",
+          "label": "Paragraph"
+        },
+        {
+          "key": "label",
+          "type": "boolean",
+          "label": "Show as a small bold lead-in (e.g. \"We provide:\")"
+        },
+        {
+          "key": "note",
+          "type": "boolean",
+          "label": "Show as a bold highlighted note (e.g. \"Timeline: …\")"
+        },
+        {
+          "key": "bars",
+          "type": "boolean",
+          "label": "Bullets use a line on the left instead of dots"
+        },
+        {
+          "key": "bullets",
+          "type": "list",
+          "label": "Bullets",
+          "fields": [
+            {
+              "key": "item",
+              "type": "text",
+              "label": "Bullet"
+            }
+          ]
+        },
+        {
+          "key": "box",
+          "type": "boolean",
+          "label": "Show in a sand box (first line bold)"
+        }
+      ]
+    },
+    {
+      "key": "links",
+      "type": "list",
+      "label": "Links and buttons",
+      "fields": [
+        {
+          "key": "label",
+          "type": "text",
+          "label": "Link text"
+        },
+        {
+          "key": "url",
+          "type": "url",
+          "label": "Goes to"
+        },
+        {
+          "key": "style",
+          "type": "select",
+          "label": "Look",
+          "options": [
+            {
+              "value": "link",
+              "label": "Text link"
+            },
+            {
+              "value": "primary",
+              "label": "Red button"
+            },
+            {
+              "value": "secondary",
+              "label": "Outlined button"
+            }
+          ]
+        }
+      ]
     }
   ],
   "nodes": [
@@ -38,11 +118,11 @@
       "styles": {
         "base": {
           "paddingTop": 90,
-          "paddingBottom": 40
+          "paddingBottom": 90
         },
         "mobile": {
           "paddingTop": 56,
-          "paddingBottom": 32
+          "paddingBottom": 56
         }
       },
       "children": [
@@ -103,6 +183,90 @@
                   "type": "image",
                   "props": {
                     "image": "{{image}}"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pi-more-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "styles": {
+            "base": {
+              "marginTop": 32
+            }
+          },
+          "children": [
+            {
+              "id": "pi-more-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "pi-copy-more",
+                  "type": "copy-block",
+                  "props": {
+                    "text": "{{text}}",
+                    "label": "{{label}}",
+                    "note": "{{note}}",
+                    "bars": "{{bars}}",
+                    "bullets": "{{bullets}}",
+                    "repeat": "copy",
+                    "box": "{{box}}"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pi-links-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "styles": {
+            "base": {
+              "marginTop": 16
+            }
+          },
+          "children": [
+            {
+              "id": "pi-links-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "styles": {
+                "base": {
+                  "display": "flex",
+                  "flexWrap": "wrap",
+                  "alignItems": "center",
+                  "columnGap": 16,
+                  "rowGap": 12
+                }
+              },
+              "children": [
+                {
+                  "id": "pi-links",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "label": "{{label}}",
+                        "url": "{{url}}",
+                        "style": "{{style}}"
+                      }
+                    ],
+                    "repeat": "links"
                   }
                 }
               ]
