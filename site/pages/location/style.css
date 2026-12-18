@@ -18,7 +18,3 @@
 .bz-sharedsection[data-bz-node="visit"] [data-bz-node="pcta-body"] p { max-width: 620px; margin-bottom: 24px; }
 .bz-sharedsection[data-bz-node="faq"] .bz-row[data-bz-node="pf-row"] { max-width: 820px; }
 @media (max-width: 1100px) { .bz-sharedsection[data-bz-section="pg-split"] .bz-row[data-bz-node="ps-row"] { column-gap: 0; row-gap: 32px; } }
-
-/* The location introduction keeps the sizes it had when it was part of the page header. */
-[data-bz-node="hero-intro"] [data-bz-node="pi-sub"] h2 { font-size: 18px; }
-[data-bz-node="hero-intro"] [data-bz-node="pi-body"] p { font-size: 16px; line-height: 1.7; }
