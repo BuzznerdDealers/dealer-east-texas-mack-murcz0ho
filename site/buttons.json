@@ -102,7 +102,7 @@
   },
   {
     "id": "call-us",
-    "label": "Call 903-758-9994",
+    "label": "Call Us",
     "url": "tel:+19037589994",
     "style": "secondary",
     "intent": "call-dealer",
@@ -117,5 +117,15 @@
     "intent": "about",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "apply-for-financing",
+    "label": "Apply For Financing",
+    "url": "https://app.trnsact.com/oca/?vendorGUID=c71dd600-0a5d-f111-8173-066ef92796c9&description={description}&price={price}&pictureUrl={pictureUrl}&condition={condition}&make={make|manufacturer}&manufacturer={manufacturer}&VIN={vin}&year={bznrd-year}&model={model}&postalCode={postalCode}&state={state}&SN={sku}",
+    "style": "primary",
+    "intent": "apply-for-financing",
+    "active": true,
+    "newTab": true,
+    "showIcon": true
   }
 ]
