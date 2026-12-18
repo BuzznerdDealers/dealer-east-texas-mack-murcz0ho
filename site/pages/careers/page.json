@@ -8,10 +8,7 @@
         "sectionId": "pg-banner",
         "values": {
           "crumb": "Careers",
-          "eyebrow": "Careers",
           "headline": "Careers at East Texas Mack",
-          "subhead": "Build a Long-Term Career in the Heavy-Duty Truck Industry",
-          "tagline": "At East Texas Mack, we are far more than a commercial dealership — we are a dedicated team supporting the essential transportation networks that keep East Texas moving. We continuously recruit motivated, driven professionals who want to establish a stable, lifelong career in the heavy-duty trucking industry. Whether your expertise lies in precision diesel diagnostics, parts warehousing logistics, commercial fleet sales, or dealership administration, we offer the culture and tools for your long-term success.",
           "image": {
             "src": "/images/pages/hero-trucks.webp",
             "alt": "Two Mack trucks parked outside a distribution warehouse",
@@ -20,6 +17,25 @@
           }
         }
       }
+    },
+    {
+      "id": "hero-intro",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "pg-intro",
+        "values": {
+          "eyebrow": "Careers",
+          "subhead": "Build a Long-Term Career in the Heavy-Duty Truck Industry",
+          "body": "At East Texas Mack, we are far more than a commercial dealership — we are a dedicated team supporting the essential transportation networks that keep East Texas moving. We continuously recruit motivated, driven professionals who want to establish a stable, lifelong career in the heavy-duty trucking industry. Whether your expertise lies in precision diesel diagnostics, parts warehousing logistics, commercial fleet sales, or dealership administration, we offer the culture and tools for your long-term success.",
+          "image": {
+            "src": "/images/pages/hero-trucks.webp",
+            "alt": "Two Mack trucks parked outside a distribution warehouse",
+            "width": 1000,
+            "height": 500
+          }
+        }
+      },
+      "children": []
     },
     {
       "id": "intro",

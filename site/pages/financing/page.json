@@ -8,10 +8,7 @@
         "sectionId": "pg-banner",
         "values": {
           "crumb": "Finance",
-          "eyebrow": "Finance",
           "headline": "Truck Financing in Longview, TX",
-          "subhead": "Fast Approvals. Flexible Options. Built for Commercial Truck Buyers.",
-          "tagline": "At East Texas Mack, we provide comprehensive financing and leasing solutions for new and used commercial trucks across East Texas. Whether you are an independent owner-operator purchasing your first rig or a fleet manager acquiring multiple Class 8 tractors, our experienced finance specialists secure customized capital structures that align with your cash flow, tax strategy, and operational goals.",
           "image": {
             "src": "/images/pages/hero-trucks.webp",
             "alt": "Two Mack trucks parked outside a distribution warehouse",
@@ -20,6 +17,25 @@
           }
         }
       }
+    },
+    {
+      "id": "hero-intro",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "pg-intro",
+        "values": {
+          "eyebrow": "Finance",
+          "subhead": "Fast Approvals. Flexible Options. Built for Commercial Truck Buyers.",
+          "body": "At East Texas Mack, we provide comprehensive financing and leasing solutions for new and used commercial trucks across East Texas. Whether you are an independent owner-operator purchasing your first rig or a fleet manager acquiring multiple Class 8 tractors, our experienced finance specialists secure customized capital structures that align with your cash flow, tax strategy, and operational goals.",
+          "image": {
+            "src": "/images/pages/hero-trucks.webp",
+            "alt": "Two Mack trucks parked outside a distribution warehouse",
+            "width": 1000,
+            "height": 500
+          }
+        }
+      },
+      "children": []
     },
     {
       "id": "intro",

@@ -8,9 +8,7 @@
         "sectionId": "pg-banner",
         "values": {
           "crumb": "Used Trucks for Sale in Longview, TX",
-          "eyebrow": "Pre-Owned Inventory",
           "headline": "Used Trucks for Sale in Longview, TX",
-          "tagline": "Mack Certified Inventory. Inspected. Ready for Work.",
           "image": {
             "src": "/images/pages/used-banner.jpg",
             "alt": "Mack truck hauling logs",
@@ -19,6 +17,25 @@
           }
         }
       }
+    },
+    {
+      "id": "hero-intro",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "pg-intro",
+        "values": {
+          "eyebrow": "Pre-Owned Inventory",
+          "subhead": "",
+          "body": "Mack Certified Inventory. Inspected. Ready for Work.",
+          "image": {
+            "src": "/images/pages/used-banner.jpg",
+            "alt": "Mack truck hauling logs",
+            "width": 1024,
+            "height": 576
+          }
+        }
+      },
+      "children": []
     },
     {
       "id": "intro",

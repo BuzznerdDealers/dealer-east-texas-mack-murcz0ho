@@ -2,7 +2,7 @@
   "version": 2,
   "id": "pg-hero",
   "name": "Page hero (with photo)",
-  "description": "Dark page header: breadcrumb, label, H1, tagline, intro paragraph and a photo on the right.",
+  "description": "Dark page header: breadcrumb and H1. The introduction sits in the Page intro component directly below.",
   "css": "[data-bz-section=\"pg-hero\"] .bz-block { padding-block: 0; }\n[data-bz-section=\"pg-hero\"] .bz-block p { margin: 0; }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-crumb\"] p { font-size: 13px; line-height: normal; color: var(--copy-on-dark); margin-bottom: 20px; }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-crumb\"] a { color: inherit; text-decoration: none; }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-crumb\"] a:hover { color: var(--card); }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-crumb\"] strong { font-weight: 400; color: var(--card); }\n[data-bz-section=\"pg-hero\"] .bz-eyebrow { color: var(--accent-soft); margin-bottom: 14px; }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-h\"] h1 { font-size: 36px; line-height: normal; margin: 0; color: var(--card); }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-sub\"] h2 { font-size: 18px; font-weight: 600; line-height: normal; margin: 0 0 20px; color: var(--accent-soft); }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-body\"] p { font-size: 16px; line-height: 1.7; color: #c9cbd0; }\n[data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-img\"] img { width: 100%; height: 320px; object-fit: cover; border-radius: 0; }\n@media (max-width: 640px) { [data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-h\"] h1 { font-size: 30px; } [data-bz-section=\"pg-hero\"] [data-bz-node=\"ph-img\"] img { height: 220px; } }",
   "props": [
     {
@@ -11,29 +11,9 @@
       "label": "Breadcrumb (current page)"
     },
     {
-      "key": "eyebrow",
-      "type": "text",
-      "label": "Label above the heading"
-    },
-    {
       "key": "headline",
       "type": "text",
       "label": "Heading (H1)"
-    },
-    {
-      "key": "subhead",
-      "type": "text",
-      "label": "Tagline under the heading"
-    },
-    {
-      "key": "body",
-      "type": "textarea",
-      "label": "Intro paragraph"
-    },
-    {
-      "key": "image",
-      "type": "image",
-      "label": "Photo"
     }
   ],
   "nodes": [
