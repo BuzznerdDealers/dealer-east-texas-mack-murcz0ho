@@ -2,7 +2,7 @@
   {
     "slug": "home",
     "title": "Home",
-    "description": "Three-time Mack Trucks National Dealer of the Year. New and pre-owned Mack trucks, factory-certified service, 120,000+ parts in stock, and leasing & rental in Longview, TX.",
+    "description": "Three-time Mack Trucks National Dealer of the Year: new and pre-owned trucks, factory-certified service, 120,000+ parts and leasing in Longview, TX.",
     "path": "/",
     "out": "index.html",
     "dir": "home",
@@ -21,7 +21,7 @@
   {
     "slug": "contact",
     "title": "Contact Us",
-    "description": "Contact East Texas Mack in Longview, TX — request a quote, schedule service, or ask about leasing and rental.",
+    "description": "Contact East Texas Mack at 2934 State Highway 31 N in Longview, TX. Request a quote, schedule service, order parts, or ask about leasing and rental.",
     "path": "/contact",
     "out": "contact/index.html",
     "dir": "contact",
@@ -39,7 +39,7 @@
   {
     "slug": "new-trucks",
     "title": "Mack Truck Dealer in Longview, TX",
-    "description": "East Texas Mack stocks one of the region's largest selections of new Mack commercial trucks — Keystone, Anthem, Granite, LR and TerraPro — with custom factory ordering, fleet financing and full service support in Longview, TX.",
+    "description": "East Texas Mack stocks one of the region's largest selections of new Mack trucks: Keystone, Anthem, Granite, LR and TerraPro, with custom factory ordering.",
     "path": "/new-trucks",
     "out": "new-trucks/index.html",
     "dir": "new-trucks",
@@ -57,7 +57,7 @@
   {
     "slug": "used-trucks",
     "title": "Used Trucks for Sale in Longview, TX",
-    "description": "Mack Certified pre-owned trucks in Longview, TX: 150-point inspections, fleet-maintained inventory, warranty options and expert application matching from East Texas Mack.",
+    "description": "Mack Certified pre-owned trucks in Longview, TX: 150-point inspections, fleet-maintained inventory, warranty options and expert application matching.",
     "path": "/used-trucks",
     "out": "used-trucks/index.html",
     "dir": "used-trucks",
@@ -75,14 +75,15 @@
   {
     "slug": "used-commercial-trucks",
     "title": "Quality Pre-Owned Commercial Trucks in Longview, TX",
-    "description": "Thoroughly inspected pre-owned commercial trucks in Longview, TX — day cabs, sleepers and vocational trucks backed by factory-certified mechanics, financing and full post-sale support.",
+    "description": "Thoroughly inspected pre-owned commercial trucks in Longview, TX: day cabs, sleepers and vocational trucks backed by factory-certified mechanics.",
     "path": "/used-commercial-trucks",
     "out": "used-commercial-trucks/index.html",
     "dir": "used-commercial-trucks",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Used Commercial Trucks in Longview, TX"
     },
     "templates": {
       "header": null,
@@ -93,7 +94,7 @@
   {
     "slug": "financing",
     "title": "Truck Financing in Longview, TX",
-    "description": "Commercial truck loans and leasing for new and used trucks in Longview, TX — same-day approvals for qualified buyers, all credit tiers, and delivery in as little as 24 to 48 hours.",
+    "description": "Commercial truck loans and leasing for new and used trucks in Longview, TX: same-day approvals for qualified buyers and all credit tiers considered.",
     "path": "/financing",
     "out": "financing/index.html",
     "dir": "financing",
@@ -111,14 +112,15 @@
   {
     "slug": "service",
     "title": "Heavy-Duty Truck Service & Repair in Longview, TX",
-    "description": "Certified heavy-duty truck service and repair in Longview, TX — same-day preventative maintenance and diagnostics, 22 service bays, mobile repair trucks, fabrication and body shop.",
+    "description": "Certified heavy-duty truck service and repair in Longview, TX: same-day preventative maintenance and diagnostics, 22 service bays and mobile repair trucks.",
     "path": "/service",
     "out": "service/index.html",
     "dir": "service",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Heavy-Duty Truck Service in Longview, TX"
     },
     "templates": {
       "header": null,
@@ -129,7 +131,7 @@
   {
     "slug": "parts",
     "title": "Heavy-Duty Truck Parts in Longview, TX",
-    "description": "OEM and aftermarket heavy-duty truck parts in Longview, TX — over $3 million in local inventory, a 95% fill rate and same-day regional delivery for orders placed before noon.",
+    "description": "OEM and aftermarket heavy-duty truck parts in Longview, TX: over $3 million in local inventory, a 95% fill rate and same-day delivery on orders before noon.",
     "path": "/parts",
     "out": "parts/index.html",
     "dir": "parts",
@@ -187,7 +189,7 @@
     "out": "about-us/index.html",
     "dir": "about-us",
     "status": "published",
-    "description": "East Texas Mack — a full-service Mack truck dealership in Longview, TX serving East Texas fleets since 1976: sales, certified service, parts and financing, with 22 service bays and a 75-member team.",
+    "description": "East Texas Mack is a full-service Mack truck dealership in Longview, TX serving East Texas fleets since 1976, with sales, service, parts and financing.",
     "seo": {
       "ogImage": null,
       "noindex": false
@@ -219,7 +221,7 @@
   {
     "slug": "bc-body",
     "title": "B&C Body Company",
-    "description": "B&C Body Company, one of the largest Galbreath Hoist dealers in the nation, at East Texas Mack in Longview, TX.",
+    "description": "B&C Body Company, one of the largest Galbreath Hoist dealers in the nation, operates at East Texas Mack in Longview, TX. Call or visit us for a quote.",
     "path": "/bc-body",
     "out": "bc-body/index.html",
     "dir": "bc-body",
@@ -255,7 +257,7 @@
   {
     "slug": "leasing-rentals-request",
     "title": "Leasing & Rentals Request",
-    "description": "Request commercial truck leasing or rental from East Texas Mack in Longview, TX.",
+    "description": "Request commercial truck leasing or rental from East Texas Mack in Longview, TX. Tell us what you need and send your request online.",
     "path": "/leasing-rentals-request",
     "out": "leasing-rentals-request/index.html",
     "dir": "leasing-rentals-request",
@@ -273,7 +275,7 @@
   {
     "slug": "meet-our-staff",
     "title": "Meet Our Staff",
-    "description": "Meet the East Texas Mack team in Longview, TX: leadership, truck sales, parts and service.",
+    "description": "Meet the East Texas Mack team in Longview, TX: leadership, truck sales, parts and service professionals ready to help your operation.",
     "path": "/meet-our-staff",
     "out": "meet-our-staff/index.html",
     "dir": "meet-our-staff",
@@ -309,7 +311,7 @@
   {
     "slug": "get-a-quote",
     "title": "Get a Quote",
-    "description": "Request a commercial truck quote from East Texas Mack in Longview, TX.",
+    "description": "Request a commercial truck quote from East Texas Mack in Longview, TX. Tell us which truck you are interested in and send your request online.",
     "path": "/get-a-quote",
     "out": "get-a-quote/index.html",
     "dir": "get-a-quote",
@@ -345,7 +347,7 @@
   {
     "slug": "newsletter-signup",
     "title": "Newsletter Signup",
-    "description": "Sign up for East Texas Mack news: new trucks, special deals and updates delivered to your inbox.",
+    "description": "Sign up for East Texas Mack news: new trucks, special deals and updates from our Longview, TX dealership delivered to your inbox.",
     "path": "/newsletter-signup",
     "out": "newsletter-signup/index.html",
     "dir": "newsletter-signup",
@@ -363,7 +365,7 @@
   {
     "slug": "how-was-your-experience",
     "title": "How Was Your Experience",
-    "description": "Tell East Texas Mack how we did: rate your experience and leave feedback.",
+    "description": "Tell East Texas Mack how we did. Rate your experience with our Longview, TX dealership and leave feedback to help us improve.",
     "path": "/how-was-your-experience",
     "out": "how-was-your-experience/index.html",
     "dir": "how-was-your-experience",
@@ -381,7 +383,7 @@
   {
     "slug": "news-specials",
     "title": "News & Specials",
-    "description": "News, specials and updates from East Texas Mack in Longview, TX.",
+    "description": "News, specials and updates from East Texas Mack in Longview, TX: maintenance guides, parts advice and tips for fleet operators.",
     "path": "/news-specials",
     "out": "news-specials/index.html",
     "dir": "news-specials",
@@ -417,7 +419,7 @@
   {
     "slug": "terms-of-service",
     "title": "Terms of Service",
-    "description": "The terms that govern your use of the East Texas Mack website.",
+    "description": "Read the terms that govern your use of the East Texas Mack website, including acceptable use, content and how to contact us with questions.",
     "path": "/terms-of-service",
     "out": "terms-of-service/index.html",
     "dir": "terms-of-service",
@@ -435,7 +437,7 @@
   {
     "slug": "privacy-policy",
     "title": "Privacy Policy",
-    "description": "How East Texas Mack collects, uses and shares personal information on its website.",
+    "description": "How East Texas Mack collects, uses and shares personal information on its website, your privacy rights, and how to contact us with questions.",
     "path": "/privacy-policy",
     "out": "privacy-policy/index.html",
     "dir": "privacy-policy",
@@ -453,7 +455,7 @@
   {
     "slug": "accessibility",
     "title": "Accessibility",
-    "description": "East Texas Mack's commitment to website accessibility, and how to report an accessibility issue.",
+    "description": "East Texas Mack's commitment to website accessibility, and how to report an accessibility issue or request help using our site.",
     "path": "/accessibility",
     "out": "accessibility/index.html",
     "dir": "accessibility",
@@ -471,7 +473,7 @@
   {
     "slug": "value-your-trade",
     "title": "Value Your Trade",
-    "description": "Get a trade-in value for your truck from East Texas Mack in Longview, TX.",
+    "description": "Get a trade-in value for your truck from East Texas Mack in Longview, TX. Tell us about your truck and send your request online.",
     "path": "/value-your-trade",
     "out": "value-your-trade/index.html",
     "dir": "value-your-trade",
@@ -489,7 +491,7 @@
   {
     "slug": "schedule-a-test-ride",
     "title": "Schedule a Test Ride",
-    "description": "Schedule a test ride in a Mack truck at East Texas Mack in Longview, TX.",
+    "description": "Schedule a test ride in a Mack truck at East Texas Mack in Longview, TX. Pick a truck and a date, then send your request online.",
     "path": "/schedule-a-test-ride",
     "out": "schedule-a-test-ride/index.html",
     "dir": "schedule-a-test-ride",

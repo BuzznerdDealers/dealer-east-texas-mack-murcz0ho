@@ -62,7 +62,12 @@
                   "type": "heading",
                   "props": {
                     "text": "Welcome To Our New Website",
-                    "headingLevel": 3
+                    "headingLevel": 2
+                  },
+                  "styles": {
+                    "base": {
+                      "fontSize": 22
+                    }
                   }
                 },
                 {
@@ -148,5 +153,9 @@
         }
       ]
     }
-  ]
+  ],
+  "seo": {
+    "title": "Welcome to Our New Website",
+    "description": "East Texas Mack is a Mack Truck dealership in Longview, Texas with a factory-trained service department, a parts department and flexible financing."
+  }
 }

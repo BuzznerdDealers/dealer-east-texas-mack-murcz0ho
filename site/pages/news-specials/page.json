@@ -19,6 +19,7 @@
       "props": {
         "sectionId": "pg-cards",
         "values": {
+          "heading": "Latest articles",
           "bg": "card",
           "look": "end",
           "span": 4,
