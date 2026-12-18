@@ -1,7 +1,7 @@
 {
   "id": "financing",
   "name": "Financing",
-  "status": "live",
+  "status": "draft",
   "system": true,
   "pdpContext": true,
   "surfaces": [
@@ -138,5 +138,5 @@
       "scopeMode": "dynamic"
     }
   ],
-  "updatedAt": "2026-11-13T13:38:19.053Z"
+  "updatedAt": "2026-12-18T18:28:23.414Z"
 }
