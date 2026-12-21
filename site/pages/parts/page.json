@@ -34,7 +34,14 @@
             "width": 1000,
             "height": 500
           },
-          "copy": [],
+          "copy": [
+            {
+              "text": "Learn how preventative maintenance planning improves uptime and reduces unexpected failures in our <strong>Fleet Maintenance Strategy Guide</strong>."
+            },
+            {
+              "text": "Explore how engine diagnostics influence replacement part accuracy and long-term reliability in our <strong>Mack MP Engine Maintenance & Failure Prevention Guide</strong>."
+            }
+          ],
           "links": [
             {
               "label": "Explore Fleet Maintenance Strategies",
@@ -66,9 +73,28 @@
             },
             {
               "text": "Many parts-related failures are actually maintenance-related failures. Proper diagnostics, preventative maintenance, and routine inspections help identify worn components before they cause breakdowns, reducing downtime and lowering long-term operating costs."
+            },
+            {
+              "text": "Learn more in our <strong>Mack MP Engine Maintenance & Failure Prevention Guide</strong>."
+            },
+            {
+              "text": "Accurate diagnostics and preventative maintenance planning help fleets reduce unnecessary part replacement and improve long-term reliability. Learn how truck diagnostics support accurate repairs and parts selection in our <strong>Mack MP Engine Maintenance & Failure Prevention Guide</strong>."
+            },
+            {
+              "text": "Explore heavy-duty truck repair and maintenance capabilities through our Service Department."
             }
           ],
           "links": [
+            {
+              "label": "Learn About Engine Failure Prevention",
+              "url": "/blog/mack-mp-engine-maintenance",
+              "style": "link"
+            },
+            {
+              "label": "Explore Engine Diagnostics & Maintenance",
+              "url": "/blog/mack-mp-engine-maintenance",
+              "style": "link"
+            },
             {
               "label": "View Truck Service Department",
               "url": "/service",
@@ -96,6 +122,9 @@
               "copy": [
                 {
                   "text": "Engine components operate under intense heat and pressure, making high-spec replacement parts vital for vehicle longevity. We stock and source critical performance items including high-pressure fuel injectors, fuel pumps, turbocharger assemblies, position sensors, and electronic control units."
+                },
+                {
+                  "text": "Learn how diagnostics, preventative maintenance, and proper component replacement improve Mack engine reliability and uptime in our <strong>Mack MP Engine Maintenance & Failure Prevention Guide</strong>."
                 }
               ],
               "link1Label": "Explore Mack MP Engine Guide",
@@ -105,31 +134,55 @@
               "title": "Emissions System Parts (DPF & SCR)",
               "copy": [
                 {
-                  "text": "For modern diesel trucks, aftertreatment networks are tightly integrated with engine management and fuel economy. We support complete emissions systems with stocked Diesel Particulate Filters (DPF), Diesel Exhaust Fluid (DEF) system pumps and dosers, NOx sensors, and electronic emissions controls."
+                  "text": "For modern diesel trucks, aftertreatment networks are tightly integrated with engine management and fuel economy. We support complete emissions systems with stocked Diesel Particulate Filters (DPF), Diesel Exhaust Fluid (DEF) system pumps and dosers, NOx sensors, and electronic emissions controls. Proper emissions maintenance and quality replacement components help prevent severe engine derates and costly operational delays."
+                },
+                {
+                  "text": "Learn more about emissions system performance and maintenance in our <strong>DPF & Emissions Systems Guide</strong>."
+                },
+                {
+                  "text": "Learn how preventative maintenance planning improves emissions system reliability in our <strong>Fleet Maintenance Strategy Guide</strong>."
                 }
               ],
               "link1Label": "Explore DPF & Emissions Guide",
-              "link1Url": "/dpf-emissions-guide"
+              "link1Url": "/dpf-emissions-guide",
+              "link2Label": "View Fleet Maintenance Strategies",
+              "link2Url": "/blog/fleet-maintenance-strategies"
             },
             {
               "title": "Maintenance & Wear Parts",
               "copy": [
                 {
-                  "text": "Routine component replacement is one of the most effective strategies for preventing major roadside breakdowns and extending asset life. We provide a full inventory of essential wear items, including high-efficiency oil, air, and fuel filters, brake shoes, drums, pads, drive belts, coolant hoses, and approved engine fluids."
+                  "text": "Routine component replacement is one of the most effective strategies for preventing major roadside breakdowns and extending asset life. We provide a full inventory of essential wear items, including high-efficiency oil, air, and fuel filters, brake shoes, drums, pads, drive belts, coolant hoses, and approved engine fluids. Establishing a proactive maintenance schedule helps fleet managers minimize emergency repairs and flatten long-term operating expenses."
+                },
+                {
+                  "text": "See how maintenance planning impacts uptime and reliability in our <strong>Fleet Maintenance Strategy Guide</strong>."
+                },
+                {
+                  "text": "Learn how preventative service reduces catastrophic engine failures in our <strong>Mack MP Engine Maintenance & Failure Prevention Guide</strong>."
                 }
               ],
               "link1Label": "Explore Preventative Maintenance Planning",
-              "link1Url": "/preventative-maintenance-planning"
+              "link1Url": "/preventative-maintenance-planning",
+              "link2Label": "Learn About Engine Failure Prevention",
+              "link2Url": "/blog/mack-mp-engine-maintenance"
             },
             {
               "title": "OEM & Aftermarket Parts Options",
               "copy": [
                 {
-                  "text": "To give our customers total flexibility, we offer both genuine OEM Mack parts for exact factory fit and warranty preservation, alongside premium aftermarket solutions for cost-effective lifecycle management. Our specialists help you choose based on application, workload, equipment age, and long-term performance expectations."
+                  "text": "To give our customers total flexibility, we offer both genuine OEM Mack parts for exact factory fit and warranty preservation, alongside premium aftermarket solutions for cost-effective lifecycle management. Our specialists help you choose based on application, workload, equipment age, and long-term performance expectations. Choosing the correct replacement strategy directly impacts long-term reliability, uptime, warranty coverage, and maintenance frequency."
+                },
+                {
+                  "text": "Learn more about choosing the right replacement strategy in our <strong>OEM vs Aftermarket Parts Guide</strong>."
+                },
+                {
+                  "text": "Explore how diagnostics influence replacement part decisions in our <strong>Mack MP Engine Maintenance & Failure Prevention Guide</strong>."
                 }
               ],
               "link1Label": "Compare OEM vs Aftermarket Parts",
-              "link1Url": "/blog/oem-vs-aftermarket-parts-guide"
+              "link1Url": "/blog/oem-vs-aftermarket-parts-guide",
+              "link2Label": "View Engine Diagnostics Guide",
+              "link2Url": "/blog/mack-mp-engine-maintenance"
             }
           ]
         }
@@ -150,6 +203,9 @@
               "copy": [
                 {
                   "text": "Speed and technical precision define our parts operation. Backed by a 95% inventory fill rate, our dedicated delivery network features outside sales representatives and delivery drivers serving a 150-mile radius across East Texas. Orders placed before noon qualify for same-day delivery, ensuring rapid access to critical components so your fleet can resolve repairs quickly and return to revenue-generating operation."
+                },
+                {
+                  "text": "Learn how uptime planning and preventative maintenance reduce unexpected repair delays in our <strong>Fleet Maintenance Strategy Guide</strong>."
                 }
               ],
               "links": [
@@ -186,6 +242,12 @@
           "copy": [
             {
               "text": "We partner closely with commercial fleets to streamline procurement and reduce maintenance headaches. Qualified fleets can access preferred Mack fleet pricing programs, high credit limits, flexible purchasing terms, and dedicated account management. By coordinating maintenance schedules, diagnostic inputs, and replacement parts staging, we help fleet managers simplify ordering and optimize vehicle uptime."
+            },
+            {
+              "text": "Learn how preventative maintenance planning supports fleet uptime in our <strong>Fleet Maintenance Strategy Guide</strong>."
+            },
+            {
+              "text": "Explore commercial truck repair and preventative maintenance support through our <strong>Service Department</strong>."
             }
           ],
           "links": [
@@ -193,11 +255,72 @@
               "label": "View Fleet Maintenance Guide",
               "url": "/blog/fleet-maintenance-strategies",
               "style": "link"
+            },
+            {
+              "label": "View Truck Service Department",
+              "url": "/service",
+              "style": "link"
             }
           ]
         }
       },
       "children": []
+    },
+    {
+      "id": "resources",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "pg-cards",
+        "values": {
+          "bg": "paper",
+          "look": "end",
+          "span": 6,
+          "heading": "Explore Our Truck Parts & Maintenance Resource",
+          "intro": "Choosing the right replacement components is only one part of maintaining reliable fleet performance. Understanding diagnostics, preventative maintenance, emissions systems, and repair planning helps reduce downtime and improve long-term operating efficiency.",
+          "cards": [
+            {
+              "title": "Mack MP Engine Maintenance & Failure Prevention Guide",
+              "copy": [
+                {
+                  "text": "Learn how preventative maintenance, diagnostics, and proactive repair planning help reduce engine failures and improve fleet reliability."
+                }
+              ],
+              "link1Label": "Explore Mack MP Engine Guide",
+              "link1Url": "/blog/mack-mp-engine-maintenance"
+            },
+            {
+              "title": "Fleet Maintenance Strategy Guide",
+              "copy": [
+                {
+                  "text": "Discover proven strategies for fleet maintenance scheduling, uptime management, and reducing unexpected breakdowns."
+                }
+              ],
+              "link1Label": "Explore Fleet Maintenance Strategies",
+              "link1Url": "/blog/fleet-maintenance-strategies"
+            },
+            {
+              "title": "OEM vs Aftermarket Parts Guide",
+              "copy": [
+                {
+                  "text": "Understand the differences between OEM and aftermarket components and how parts selection impacts long-term performance and operating costs."
+                }
+              ],
+              "link1Label": "Compare OEM vs Aftermarket Parts",
+              "link1Url": "/blog/oem-vs-aftermarket-parts-guide"
+            },
+            {
+              "title": "Heavy-Duty Truck Repair Services",
+              "copy": [
+                {
+                  "text": "Explore certified diagnostics, truck repair, mobile service support, and maintenance solutions designed to keep fleets operating efficiently."
+                }
+              ],
+              "link1Label": "View Truck Service Department",
+              "link1Url": "/service"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "why",
@@ -215,7 +338,7 @@
               "title": "Inventory Built for Demand",
               "copy": [
                 {
-                  "text": "Local inventory specifically stocked for high-demand commercial applications, ensuring high availability for critical repair and maintenance parts."
+                  "text": "We maintain over $3 million in local inventory specifically stocked for high-demand commercial applications. This massive stocking commitment ensures high availability for critical repair components and routine maintenance supplies."
                 }
               ],
               "number": "$3M+"
@@ -224,7 +347,7 @@
               "title": "Experience You Can Rely On",
               "copy": [
                 {
-                  "text": "Our parts desk is staffed by technical experts with over 150 years of combined experience across heavy-duty systems."
+                  "text": "Our parts desk is staffed by technical experts boasting over 150 years of combined parts experience. Possessing deep knowledge across heavy-duty systems, our team delivers fleet-focused advice and accurate component identification every time."
                 }
               ],
               "number": "150+ yrs"
@@ -233,7 +356,7 @@
               "title": "Fastest Delivery in the Region",
               "copy": [
                 {
-                  "text": "4 outside sales representatives and 5 dedicated delivery drivers covering a 150-mile radius across East Texas."
+                  "text": "Our regional logistics team utilizes <strong>4 outside sales representatives</strong> and <strong>5 dedicated delivery drivers</strong> covering East Texas across a 150-mile radius, designed specifically to deliver fast parts access directly to your shop."
                 }
               ],
               "number": "4 + 5"
@@ -277,6 +400,9 @@
               "copy": [
                 {
                   "text": "Select same-day counter pickup at our Longview facility or same-day delivery for orders placed before noon."
+                },
+                {
+                  "text": "Contact our team for truck parts availability and support."
                 }
               ],
               "number": "3"
@@ -339,6 +465,9 @@
           "copyAfter": [
             {
               "text": "Our delivery network supports customers across a 150-mile radius."
+            },
+            {
+              "text": "Explore our East Texas truck service and parts coverage areas."
             }
           ],
           "links": [
@@ -412,7 +541,7 @@
         "sectionId": "pg-cta",
         "values": {
           "heading": "Order Truck Parts Today",
-          "body": "If you need heavy-duty truck parts delivered quickly and accurately, our team is standing by to assist.",
+          "body": "If you need heavy-duty truck parts delivered quickly and accurately, our team is standing by to assist.<br/><br/>Contact our parts department for inventory availability, pricing, or delivery support.",
           "phoneLine": {
             "source": "locations"
           },
