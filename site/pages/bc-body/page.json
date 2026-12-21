@@ -11,7 +11,8 @@
           "crumb": "B&C Body",
           "headline": "B&C Body"
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "intro",
@@ -26,14 +27,21 @@
               "heading": "B & C Body Company",
               "copy": [
                 {
-                  "text": "<em>\"Come Visit Us and See Why We are one of the largest Galbreath Hoist Dealers in the Nation\"</em>"
+                  "text": "For over 30 years, B&C Body Company has kept the waste and recycling industry moving across the Ark-La-Tex and the Metroplex. As a full-service seller and installer of Galbreath hoists and the complete line of Wastequip products, we deliver the equipment your operation depends on, and the expertise to keep it working. From roll-off hoists and containers to compactors and beyond, our team handles every step: helping you select the right equipment, installing it with precision, and standing behind it long after it leaves our shop. And when repairs are needed, our eight trained body technicians are dedicated to servicing Wastequip products, so your equipment is in the hands of people who know it inside and out. When your trucks are working, your business is working. Whatever you haul, B&C Body Company has you covered."
+                },
+                {
+                  "text": "JIm Lewis<br/>\nSales Representative",
+                  "label": true,
+                  "note": false,
+                  "bars": true,
+                  "bullets": []
                 }
               ],
               "links": [
                 {
-                  "label": "Contact Us →",
-                  "url": "/contact",
-                  "style": "primary"
+                  "label": "501 454 1007",
+                  "url": "tel:501 454 1007",
+                  "style": "link"
                 }
               ]
             },
@@ -48,7 +56,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     }
   ]
 }
