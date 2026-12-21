@@ -18,7 +18,7 @@
           "alignItems": "center",
           "minHeight": 756,
           "background": "inkDark",
-          "backgroundImage": "/images/hero-anthem.webp",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/c4/cropped-mack-lineup.jpeg",
           "backgroundSize": "cover",
           "backgroundPosition": "center",
           "marginTop": -136,
