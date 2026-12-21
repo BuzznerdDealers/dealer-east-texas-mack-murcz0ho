@@ -393,32 +393,6 @@
             "snapshot": {
               "listings": [
                 {
-                  "slug": "21-2025-mack-granite-64fr",
-                  "href": "products/21-2025-mack-granite-64fr",
-                  "title": "2025 MACK GRANITE 64FR",
-                  "price": "$165,000",
-                  "facts": [
-                    {
-                      "label": "Make",
-                      "value": "MACK"
-                    },
-                    {
-                      "label": "Driver Position",
-                      "value": "Left Hand Drive"
-                    },
-                    {
-                      "label": "Model",
-                      "value": "GRANITE 64FR"
-                    }
-                  ],
-                  "image": {
-                    "src": "https://vendure.buzznerdrv.com/assets/preview/3e/dms-9026276147__05__preview.webp",
-                    "alt": "2025 MACK GRANITE 64FR",
-                    "width": 600,
-                    "height": 400
-                  }
-                },
-                {
                   "slug": "21-2022-mack-terrapro-64r",
                   "href": "products/21-2022-mack-terrapro-64r",
                   "title": "2022 MACK TERRAPRO 64R",
@@ -471,36 +445,10 @@
                   }
                 },
                 {
-                  "slug": "21-2026-mack-md7",
-                  "href": "products/21-2026-mack-md7",
-                  "title": "2026 MACK MD7",
-                  "price": "$158,500",
-                  "facts": [
-                    {
-                      "label": "Make",
-                      "value": "MACK"
-                    },
-                    {
-                      "label": "Model",
-                      "value": "MD7"
-                    },
-                    {
-                      "label": "Condition",
-                      "value": "New"
-                    }
-                  ],
-                  "image": {
-                    "src": "https://vendure.buzznerdrv.com/assets/preview/2e/dms-11049492413__preview.jpg",
-                    "alt": "2026 MACK MD7",
-                    "width": 600,
-                    "height": 400
-                  }
-                },
-                {
-                  "slug": "21-2026-mack-granite-64fr-5",
-                  "href": "products/21-2026-mack-granite-64fr-5",
-                  "title": "2026 MACK GRANITE 64FR",
-                  "price": "$179,500",
+                  "slug": "21-2025-mack-granite-64fr",
+                  "href": "products/21-2025-mack-granite-64fr",
+                  "title": "2025 MACK GRANITE 64FR",
+                  "price": "$165,000",
                   "facts": [
                     {
                       "label": "Make",
@@ -516,8 +464,8 @@
                     }
                   ],
                   "image": {
-                    "src": "https://vendure.buzznerdrv.com/assets/preview/25/dms-9026276147__04__preview.webp",
-                    "alt": "2026 MACK GRANITE 64FR",
+                    "src": "https://vendure.buzznerdrv.com/assets/preview/3e/dms-9026276147__05__preview.webp",
+                    "alt": "2025 MACK GRANITE 64FR",
                     "width": 600,
                     "height": 400
                   }
