@@ -3,9 +3,15 @@
 .bz-sharedsection[data-bz-section="pg-form-head"] .bz-block[data-bz-node="pfh-h"] h1 { margin-bottom: 0; }
 /* The truck photo sits on the left of the introduction. */
 .bz-sharedsection[data-bz-node="intro"] .bz-col[data-bz-node="pm-media"] { order: -1; }
-/* Resource cards: centred, with the link drawn as a button. */
+/* Resource cards: centred, with the site's standard link style. */
 .bz-sharedsection[data-bz-node="resources"] .bz-col[data-bz-node="pc-head-col"], .bz-sharedsection[data-bz-node="resources"] .bz-col[data-bz-node^="pc-body"] { text-align: center; }
 .bz-sharedsection[data-bz-node="resources"] [data-bz-node="pc-intro"] p { margin-inline: auto; }
-.bz-sharedsection[data-bz-node="resources"] .bz-col[data-bz-node="pc-links-col"] { justify-content: center; }
-.bz-sharedsection[data-bz-node="resources"] .bz-btn--link { background: var(--bad); color: var(--card); padding: 12px 22px; border-radius: var(--radius-input); font: 600 14px / normal var(--font-body); }
-.bz-sharedsection[data-bz-node="resources"] .bz-btn--link:hover { filter: brightness(0.9); opacity: 1; }
+.bz-sharedsection[data-bz-node="resources"] .bz-col[data-bz-node^="pc-links-col"] { justify-content: center; }
+
+.bz-sharedsection[data-bz-node="resources"] .bz-btns { display: flex; justify-content: center; }
+.bz-sharedsection[data-bz-node="resources"] .bz-block--buttons .bz-container { padding-inline: 0; }
+/* Five cards: three on the first line, the remaining two centred beneath. */
+@media (min-width: 1101px) {
+  .bz-sharedsection[data-bz-node="resources"] .bz-row[data-bz-node="pc-grid"] { display: flex; flex-wrap: wrap; justify-content: center; }
+  .bz-sharedsection[data-bz-node="resources"] .bz-row[data-bz-node="pc-grid"] > .bz-col { flex: 0 0 calc((100% - 48px) / 3); max-width: calc((100% - 48px) / 3); }
+}
