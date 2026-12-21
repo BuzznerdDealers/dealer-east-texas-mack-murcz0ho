@@ -16,7 +16,8 @@
             "height": 500
           }
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "hero-intro",
@@ -85,7 +86,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "services",
@@ -171,7 +173,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "fabrication",
@@ -201,7 +204,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "mobile",
@@ -238,7 +242,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "why",
@@ -263,10 +268,10 @@
               "title": "Largest Service Capacity in the Region",
               "copy": [
                 {
-                  "text": "22 dedicated service bays and 6 specialized fabrication bays — one of the largest single-location commercial service operations in East Texas."
+                  "text": "22 dedicated service bays and 8 specialized fabrication bays — one of the largest single-location commercial service operations in East Texas."
                 }
               ],
-              "number": "22 + 6"
+              "number": "22 + 8"
             },
             {
               "title": "Built for Commercial Fleets",
@@ -279,7 +284,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "process",
@@ -339,7 +345,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "resources",
@@ -394,7 +401,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "coverage",
@@ -452,60 +460,9 @@
             }
           ]
         },
-        "data": {
-          "addressLine": [
-            {
-              "id": "62",
-              "name": "Longview",
-              "subtitle": "",
-              "slug": "main",
-              "num": "01",
-              "href": null,
-              "streetAddress": "2934 State Highway 31 N",
-              "city": "Longview",
-              "region": "",
-              "postalCode": "",
-              "country": null,
-              "latitude": 32.4593674,
-              "longitude": -94.795299,
-              "phone": "",
-              "phoneUrl": null,
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=32.4593674,-94.795299",
-              "email": null,
-              "brands": "",
-              "services": "",
-              "perks": "",
-              "brandKeys": "",
-              "perkKeys": "",
-              "perk1": null,
-              "perk2": null,
-              "perk3": null,
-              "departments": "",
-              "hours": "",
-              "phone2": null,
-              "phone2Url": null,
-              "phone3": null,
-              "phone3Url": null,
-              "group": null,
-              "groupKey": null,
-              "photo": {
-                "src": "",
-                "alt": ""
-              },
-              "banner": {
-                "src": "",
-                "alt": ""
-              },
-              "brandRows": [],
-              "serviceRows": [],
-              "perkRows": [],
-              "departmentRows": [],
-              "hoursRows": []
-            }
-          ]
-        },
         "snapshots": {}
-      }
+      },
+      "children": []
     },
     {
       "id": "cta",
@@ -538,60 +495,9 @@
           "ctaLabel": "Schedule Truck Service →",
           "ctaUrl": "/service-appointments"
         },
-        "data": {
-          "phoneLine": [
-            {
-              "id": "62",
-              "name": "Longview",
-              "subtitle": "",
-              "slug": "main",
-              "num": "01",
-              "href": null,
-              "streetAddress": "2934 State Highway 31 N",
-              "city": "Longview",
-              "region": "",
-              "postalCode": "",
-              "country": null,
-              "latitude": 32.4593674,
-              "longitude": -94.795299,
-              "phone": "",
-              "phoneUrl": null,
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=32.4593674,-94.795299",
-              "email": null,
-              "brands": "",
-              "services": "",
-              "perks": "",
-              "brandKeys": "",
-              "perkKeys": "",
-              "perk1": null,
-              "perk2": null,
-              "perk3": null,
-              "departments": "",
-              "hours": "",
-              "phone2": null,
-              "phone2Url": null,
-              "phone3": null,
-              "phone3Url": null,
-              "group": null,
-              "groupKey": null,
-              "photo": {
-                "src": "",
-                "alt": ""
-              },
-              "banner": {
-                "src": "",
-                "alt": ""
-              },
-              "brandRows": [],
-              "serviceRows": [],
-              "perkRows": [],
-              "departmentRows": [],
-              "hoursRows": []
-            }
-          ]
-        },
         "snapshots": {}
-      }
+      },
+      "children": []
     },
     {
       "id": "faq",
@@ -627,7 +533,8 @@
             "items": []
           }
         }
-      }
+      },
+      "children": []
     }
   ]
 }
