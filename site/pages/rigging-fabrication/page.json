@@ -11,7 +11,8 @@
           "crumb": "Rigging & Fabrication",
           "headline": "Rigging & Fabrication"
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "intro",
@@ -26,22 +27,41 @@
               "heading": "Rigging Shop",
               "copy": [
                 {
-                  "text": "Some of the applications we rig/fabricate are:",
+                  "text": "Some of the applications weAt East Texas Mack, our rigging and fabrication shop turns a chassis into a truck that's ready to earn its keep. Our team builds and outfits working trucks for the toughest jobs in the oilfield, on the construction site, on the highway, and everywhere in between, with the craftsmanship and attention to detail that hard-working equipment demands. We mount all of our own equipment in-house, and we mount on all makes, so no matter what you drive, the same team is accountable for your truck from start to finish. Whether you need a single truck rigged up or a whole fleet built to spec, we do the job right the first time, so your truck leaves our shop ready for the field. If it works for a living, we can build it. rig/fabricate are:",
+                  "bullets": []
+                },
+                {
+                  "text": "\nOur rigging and fabrication services include:",
                   "bullets": [
                     {
-                      "item": "Vacuum Trucks"
+                      "item": "Dump trucks "
                     },
                     {
-                      "item": "Heavy Haul Winch Trucks"
+                      "item": "Water trucks "
                     },
                     {
-                      "item": "Gin Pole Trucks"
+                      "item": "Vacuum trucks "
                     },
                     {
-                      "item": "Wet-Line Kits"
+                      "item": "Heavy haul winch trucks "
                     },
                     {
-                      "item": "Roll-Off Mounting"
+                      "item": "Gin pole trucks "
+                    },
+                    {
+                      "item": "Hook lifts"
+                    },
+                    {
+                      "item": " Container carriers "
+                    },
+                    {
+                      "item": "Roll-off mounting "
+                    },
+                    {
+                      "item": "Lift axles "
+                    },
+                    {
+                      "item": "Wet-line kits"
                     }
                   ]
                 }
@@ -58,7 +78,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "work-head",
@@ -70,7 +91,8 @@
           "eyebrow": "Our Work",
           "heading": "Recent Rigging & Fabrication"
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "work",
@@ -110,7 +132,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "cta",
@@ -123,7 +146,8 @@
           "ctaLabel": "Contact Us",
           "ctaUrl": "/contact"
         }
-      }
+      },
+      "children": []
     }
   ]
 }
