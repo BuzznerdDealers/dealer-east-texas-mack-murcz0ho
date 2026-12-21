@@ -15,227 +15,462 @@
       "children": []
     },
     {
-      "id": "info",
-      "type": "section",
+      "id": "intro",
+      "type": "sharedSection",
       "props": {
-        "width": "boxed",
-        "background": "card",
-        "paddingY": 0
-      },
-      "styles": {
-        "base": {
-          "paddingTop": 70,
-          "paddingBottom": 70
-        },
-        "mobile": {
-          "paddingTop": 40,
-          "paddingBottom": 40
+        "sectionId": "pg-media",
+        "values": {
+          "bg": "card",
+          "eyebrow": "Contact Us",
+          "heading": "Sales, Service, Parts & Financing Support In Longview, TX",
+          "copy": [
+            {
+              "text": "Whether you need to acquire a new Class 8 rig, schedule shop service, order critical replacement components, or structure commercial fleet financing, the team at East Texas Mack is standing by to assist you. We proudly support commercial fleets, regional carriers, municipalities, and independent owner-operators across East Texas with rapid response times, knowledgeable technical support, and comprehensive heavy-duty truck expertise. Our full-service Longview dealership delivers complete commercial solutions under one roof, encompassing new and pre-owned sales, certified heavy-duty repairs, genuine OEM and aftermarket parts logistics, flexible capital options, and proactive fleet maintenance planning."
+            }
+          ],
+          "actions": [
+            {
+              "text": "Explore available truck inventory through our <a href=\"/new-trucks\">New Trucks Page</a>",
+              "label": "Browse New Mack Trucks",
+              "url": "/new-trucks"
+            },
+            {
+              "text": "Learn more about commercial truck repair and preventative maintenance support in our <a href=\"/service\">Truck Service & Diagnostics Guide</a>",
+              "label": "Explore Truck Service & Repair",
+              "url": "/service"
+            }
+          ],
+          "image": {
+            "src": "/images/pages/news-engine-repair.png",
+            "alt": "Blue Mack sleeper tractor with a chrome grille",
+            "width": 1024,
+            "height": 751
+          }
         }
       },
-      "children": [
-        {
-          "id": "info-row",
-          "type": "row",
-          "props": {
-            "gap": 6,
-            "align": "stretch",
-            "stackOn": "tablet"
-          },
-          "children": [
+      "children": []
+    },
+    {
+      "id": "visit",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "pg-panels",
+        "values": {
+          "bg": "paper",
+          "span": 6,
+          "titleLevel": "2",
+          "panels": [
             {
-              "id": "info-copy",
-              "type": "column",
-              "props": {
-                "span": 6
-              },
-              "children": [
+              "panel": "card",
+              "title": "Visit Our Location",
+              "lines": [
                 {
-                  "id": "info-h",
-                  "type": "heading",
-                  "props": {
-                    "eyebrow": "Get in Touch",
-                    "text": "East Texas Mack",
-                    "headingLevel": 2
-                  }
+                  "text": "2934 State Highway 31 N, Longview, TX",
+                  "url": "https://www.google.com/maps/search/?api=1&query=2934+State+Highway+31+N%2C+Longview%2C+TX"
                 },
                 {
-                  "id": "info-address",
-                  "type": "text",
-                  "props": {
-                    "text": "2934 Hwy 31 N. Longview, TX 75603",
-                    "width": "full"
-                  }
-                },
+                  "text": "(903) 758-9994",
+                  "url": "tel:+19037589994"
+                }
+              ],
+              "text": "Our flagship facility is centrally located to support truck sales, shop service, parts warehousing, financing, and regional fleet support across East Texas.",
+              "blocks": [
                 {
-                  "id": "info-phone",
-                  "type": "text",
-                  "props": {
-                    "text": "Phone: <a href=\"tel:+19037589994\">903-758-9994</a>",
-                    "width": "full"
-                  }
-                },
-                {
-                  "id": "info-toll",
-                  "type": "text",
-                  "props": {
-                    "text": "Toll Free: <a href=\"tel:+18004418505\">800-441-8505</a>",
-                    "width": "full"
-                  }
-                },
-                {
-                  "id": "info-fax",
-                  "type": "text",
-                  "props": {
-                    "text": "Fax: 903-758-0275",
-                    "width": "full"
-                  }
-                },
-                {
-                  "id": "info-hours-h",
-                  "type": "heading",
-                  "props": {
-                    "text": "Store Hours",
-                    "headingLevel": 3
-                  }
-                },
-                {
-                  "id": "info-hours",
-                  "type": "widget",
-                  "props": {
-                    "widget": "hours",
-                    "snapshot": {
-                      "location": "Longview",
-                      "department": null,
-                      "hours": [],
-                      "schedules": []
-                    }
-                  }
+                  "text": "Explore our regional service coverage and support locations.",
+                  "label": "View Locations",
+                  "url": "/location"
                 }
               ]
             },
             {
-              "id": "info-map",
-              "type": "column",
-              "props": {
-                "span": 6
-              },
-              "children": [
+              "panel": "card",
+              "title": "Hours Of Operation",
+              "text": "",
+              "blocks": [
                 {
-                  "id": "info-map-w",
-                  "type": "widget",
-                  "props": {
-                    "widget": "locations-map",
-                    "snapshot": {
-                      "locations": [
-                        {
-                          "id": "62",
-                          "name": "Longview",
-                          "subtitle": "",
-                          "slug": "main",
-                          "num": "01",
-                          "href": null,
-                          "streetAddress": "2934 State Highway 31 N",
-                          "city": "Longview",
-                          "region": null,
-                          "postalCode": null,
-                          "country": null,
-                          "latitude": null,
-                          "longitude": null,
-                          "phone": null,
-                          "phoneUrl": null,
-                          "mapUrl": "https://www.google.com/maps/search/?api=1&query=2934%20State%20Highway%2031%20N%2C%20Longview",
-                          "email": null,
-                          "brands": "",
-                          "services": "",
-                          "perks": "",
-                          "brandKeys": "",
-                          "perkKeys": "",
-                          "perk1": null,
-                          "perk2": null,
-                          "perk3": null,
-                          "departments": "",
-                          "hours": "",
-                          "phone2": null,
-                          "phone2Url": null,
-                          "phone3": null,
-                          "phone3Url": null,
-                          "group": null,
-                          "groupKey": null,
-                          "photo": {
-                            "src": "",
-                            "alt": ""
-                          },
-                          "banner": {
-                            "src": "",
-                            "alt": ""
-                          },
-                          "brandRows": [],
-                          "serviceRows": [],
-                          "perkRows": [],
-                          "departmentRows": [],
-                          "hoursRows": []
-                        }
-                      ],
-                      "brandFacets": [],
-                      "perkFacets": []
-                    },
-                    "config": {
-                      "mapProvider": "google"
-                    }
-                  }
+                  "sub": "Sales, Service & Parts",
+                  "text": "Monday – Friday: 7:30 AM – 5:00 PM"
+                },
+                {
+                  "sub": "Parts Department (Saturday)",
+                  "text": "Saturday: 8:00 AM – 12:00 PM"
+                },
+                {
+                  "sub": "After-Hours Support:",
+                  "text": "Parts call-outs are available upon request, with emergency breakdown assistance coordinated through our dedicated on-call team to keep your trucks moving around the clock."
+                },
+                {
+                  "text": "Learn how proactive maintenance planning reduces emergency repairs in our <a href=\"/blog/fleet-maintenance-strategies\">Fleet Maintenance Strategy Guide</a>",
+                  "label": "Explore Fleet Maintenance Strategies",
+                  "url": "/blog/fleet-maintenance-strategies"
                 }
               ]
             }
           ]
         }
-      ]
+      },
+      "children": []
     },
     {
-      "id": "form-band",
-      "type": "section",
+      "id": "help",
+      "type": "sharedSection",
       "props": {
-        "width": "boxed",
-        "background": "paper",
-        "paddingY": 0
-      },
-      "styles": {
-        "base": {
-          "paddingTop": 80,
-          "paddingBottom": 80
-        },
-        "mobile": {
-          "paddingTop": 40,
-          "paddingBottom": 40
-        }
-      },
-      "children": [
-        {
-          "id": "form-row",
-          "type": "row",
-          "props": {
-            "gap": 0,
-            "stackOn": "never"
-          },
-          "children": [
+        "sectionId": "pg-panels",
+        "values": {
+          "bg": "card",
+          "heading": "How Can We Help Your Operation",
+          "span": 6,
+          "titleLevel": "3",
+          "panels": [
             {
-              "id": "form-col",
-              "type": "column",
-              "props": {
-                "span": 12
-              },
-              "children": [
+              "panel": "none",
+              "title": "Commercial Truck Sales",
+              "text": "If you are expanding your haul capacity or upgrading aging equipment, our experienced truck sales consultants guide you toward the ideal asset for your specific operational application. We help fleet managers and owner-operators evaluate available on-lot inventory, recommend precision chassis and engine specifications, review commercial loan and lease options, and coordinate multi-unit purchases. Specifying the correct truck configuration from the start is vital for protecting uptime, lowering fuel consumption, and controlling long-term operating costs.",
+              "blocks": [
                 {
-                  "id": "form",
-                  "type": "form",
-                  "props": {
-                    "formId": "contact-us"
-                  }
+                  "text": "Browse available inventory on our <a href=\"/new-trucks\">New Trucks Page</a>",
+                  "label": "Browse New Truck Inventory",
+                  "url": "/new-trucks"
+                },
+                {
+                  "text": "Explore budget-conscious purchasing options through our <a href=\"/used-trucks\">Used Trucks Inventory</a>",
+                  "label": "Browse Used Trucks",
+                  "url": "/used-trucks"
+                },
+                {
+                  "text": "Learn more about commercial truck financing and leasing options.",
+                  "label": "Explore Truck Financing Options",
+                  "url": "/financing"
+                }
+              ]
+            },
+            {
+              "panel": "none",
+              "title": "Service & Repair",
+              "text": "When equipment issues arise, our service center delivers the speed and certified expertise required to minimize expensive operational delays. Operating out of a high-capacity facility, our technicians provide same-day diagnostic evaluations for vehicles arriving before noon, routine preventative maintenance, major engine overhauls, mobile roadside repairs, and structured fleet maintenance programs. Delivering accurate diagnostics and fast repair turnarounds is essential for protecting vehicle performance and sustaining fleet availability.",
+              "blocks": [
+                {
+                  "text": "Learn more about our repair capabilities in our <a href=\"/service\">Truck Service & Diagnostics Guide</a>",
+                  "label": "Explore Truck Service & Repair",
+                  "url": "/service"
+                },
+                {
+                  "text": "Learn how preventative maintenance planning improves uptime and reliability in our <a href=\"/blog/fleet-maintenance-strategies\">Fleet Maintenance Strategy Guide</a>",
+                  "label": "View Fleet Maintenance Guide",
+                  "url": "/blog/fleet-maintenance-strategies"
+                }
+              ]
+            },
+            {
+              "panel": "none",
+              "title": "Heavy-Duty Parts Department",
+              "text": "Our high-volume parts warehouse keeps thousands of high-demand OEM and premium aftermarket components on hand to support both scheduled fleet maintenance and sudden breakdown repairs. Our parts specialists assist with exact technical identification using your vehicle's VIN, verify stock availability, schedule same-day local pickup, or arrange express regional delivery directly to your shop. Keeping high-grade replacement parts flowing ensures your mechanics can resolve repairs quickly and restore full fleet utilization.",
+              "blocks": [
+                {
+                  "text": "See how we support fleet uptime in our <a href=\"/parts\">Truck Parts & Components Guide</a>",
+                  "label": "Explore Truck Parts Department",
+                  "url": "/parts"
+                },
+                {
+                  "text": "Learn how replacement component quality impacts long-term reliability in our <a href=\"/blog/oem-vs-aftermarket-parts-guide\">OEM vs Aftermarket Parts Guide</a>",
+                  "label": "Compare OEM vs Aftermarket Parts",
+                  "url": "/blog/oem-vs-aftermarket-parts-guide"
+                }
+              ]
+            },
+            {
+              "panel": "none",
+              "title": "Financing & Leasing Solutions",
+              "text": "Securing capital for a heavy-duty commercial asset requires flexible terms and fast turnarounds. Our in-house finance team works closely with Mack Financial Services and leading commercial lenders to deliver competitive retail loan structures, flexible operating leases, and custom fleet financing programs. Featuring same-day approvals for qualified applicants, we help owner-operators and fleet operators acquire the trucks they need while protecting operational cash flow.",
+              "blocks": [
+                {
+                  "text": "Learn more about financing and leasing options on our <a href=\"/financing\">Truck Financing Page</a>",
+                  "label": "Explore Truck Financing Options",
+                  "url": "/financing"
+                },
+                {
+                  "text": "Browse available truck inventory before applying.",
+                  "label": "Browse New Truck Inventory",
+                  "url": "/new-trucks"
                 }
               ]
             }
           ]
         }
-      ]
+      },
+      "children": []
+    },
+    {
+      "id": "message",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "pg-message",
+        "values": {
+          "bg": "paper",
+          "heading": "Send Us A Message",
+          "copy": [
+            {
+              "text": "Use our contact form to:",
+              "bullets": [
+                {
+                  "item": "Request information on trucks"
+                },
+                {
+                  "item": "Schedule service"
+                },
+                {
+                  "item": "Order parts"
+                },
+                {
+                  "item": "Ask about financing"
+                },
+                {
+                  "item": "Request fleet support information"
+                }
+              ]
+            },
+            {
+              "text": "Our team typically responds within one business day."
+            },
+            {
+              "text": "Quick communication helps reduce delays and improve operational efficiency for fleets and owner-operators."
+            },
+            {
+              "text": "Contact our team today for truck sales, service, parts, or financing support."
+            }
+          ],
+          "actions": [
+            {
+              "text": "",
+              "label": "Contact East Texas Mack",
+              "url": "#message"
+            }
+          ]
+        }
+      },
+      "children": [],
+      "anchor": "message"
+    },
+    {
+      "id": "assist",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "pg-media",
+        "values": {
+          "bg": "card",
+          "heading": "Need Immediate Assistance?",
+          "copy": [
+            {
+              "text": "For critical operational emergencies where every minute counts, reaching our team directly by phone guarantees the fastest response.",
+              "bullets": [
+                {
+                  "item": "Emergency truck breakdowns"
+                },
+                {
+                  "item": "Time-sensitive diagnostic or alignment repairs"
+                },
+                {
+                  "item": "Urgent parts call-outs or courier requests"
+                },
+                {
+                  "item": "Immediate mobile dispatch service"
+                }
+              ]
+            },
+            {
+              "text": "<strong>Call us directly at <a href=\"tel:+19037589994\">(903) 758-9994</a> for immediate service.</strong>"
+            },
+            {
+              "text": "Learn more about our truck repair and mobile service capabilities."
+            }
+          ],
+          "actions": [
+            {
+              "text": "",
+              "label": "View Truck Service Support",
+              "url": "/service"
+            }
+          ],
+          "image": {
+            "src": "/images/pages/used-banner.jpg",
+            "alt": "Black Mack truck hauling logs beside a tall stack of timber",
+            "width": 1600,
+            "height": 900
+          }
+        }
+      },
+      "children": []
+    },
+    {
+      "id": "resources",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "pg-cards",
+        "values": {
+          "bg": "paper",
+          "look": "start",
+          "heading": "Explore Our Truck Sales, Service & Fleet Resources",
+          "intro": "Understanding truck purchasing, maintenance planning, diagnostics, and replacement part strategies helps fleets improve uptime and reduce operating costs.",
+          "span": 4,
+          "cards": [
+            {
+              "title": "Truck Service & Diagnostics Guide",
+              "copy": [
+                {
+                  "text": "Explore preventative maintenance, engine repair, diagnostics, and mobile truck service support."
+                }
+              ],
+              "link1Label": "Explore Truck Service & Repair",
+              "link1Url": "/service"
+            },
+            {
+              "title": "Heavy-Duty Truck Parts Department",
+              "copy": [
+                {
+                  "text": "View OEM and aftermarket parts support, inventory availability, and delivery options."
+                }
+              ],
+              "link1Label": "View Truck Parts Department",
+              "link1Url": "/parts"
+            },
+            {
+              "title": "Truck Financing & Leasing Options",
+              "copy": [
+                {
+                  "text": "Learn about financing structures, leasing programs, and commercial truck approval options."
+                }
+              ],
+              "link1Label": "Explore Truck Financing",
+              "link1Url": "/financing"
+            },
+            {
+              "title": "Fleet Maintenance Strategy Guide",
+              "copy": [
+                {
+                  "text": "Learn how preventative maintenance planning improves reliability and reduces downtime."
+                }
+              ],
+              "link1Label": "View Fleet Maintenance Guide",
+              "link1Url": "/blog/fleet-maintenance-strategies"
+            },
+            {
+              "title": "New & Used Truck Inventory",
+              "copy": [
+                {
+                  "text": "Browse available commercial truck inventory for owner-operators and fleets."
+                }
+              ],
+              "link1Label": "Browse Truck Inventory",
+              "link1Url": "/new-trucks"
+            }
+          ]
+        }
+      },
+      "children": []
+    },
+    {
+      "id": "today",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "pg-panels",
+        "values": {
+          "bg": "card",
+          "span": 6,
+          "titleLevel": "2",
+          "panels": [
+            {
+              "panel": "card",
+              "title": "Contact East Texas Mack Today",
+              "lines": [
+                {
+                  "text": "(903) 758-9994",
+                  "url": "tel:+19037589994"
+                },
+                {
+                  "text": "Longview, TX",
+                  "url": "https://www.google.com/maps/search/?api=1&query=2934+State+Highway+31+N%2C+Longview%2C+TX"
+                }
+              ],
+              "text": "Whether you are looking to purchase a new Mack truck, schedule diagnostic service, order replacement parts, or secure fleet financing, our experienced Longview team is ready to deliver fast, knowledgeable support.",
+              "blocks": [
+                {
+                  "text": "Available support includes:",
+                  "bullets": [
+                    {
+                      "item": "New & pre-owned truck sales"
+                    },
+                    {
+                      "item": "Service and repair scheduling"
+                    },
+                    {
+                      "item": "Parts stock verification & delivery setup"
+                    },
+                    {
+                      "item": "Fleet maintenance program consulting"
+                    },
+                    {
+                      "item": "Commercial loan & lease applications"
+                    }
+                  ]
+                },
+                {
+                  "text": "Contact our team today for fast, knowledgeable support.",
+                  "label": "Contact East Texas Mack",
+                  "url": "#message"
+                }
+              ]
+            },
+            {
+              "panel": "card",
+              "title": "Serving Longview & East Texas",
+              "text": "Our dealership network actively supports commercial operations across a 150-mile regional radius, encompassing Longview, Tyler, Kilgore, Marshall, Sulphur Springs, Mt. Pleasant, Paris, and the surrounding East Texas region. We back local and regional fleets with mobile truck repair units, daily parts delivery routes, multi-unit sales programs, and specialized commercial financing.",
+              "blocks": [
+                {
+                  "text": "Explore our East Texas service coverage and support locations.",
+                  "label": "View Locations",
+                  "url": "/location"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "children": []
+    },
+    {
+      "id": "faq",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "pg-faq",
+        "values": {
+          "bg": "paper",
+          "eyebrow": " ",
+          "heading": "Frequently Asked Questions",
+          "items": [
+            {
+              "q": "What is the best way to contact East Texas Mack?",
+              "a": "Calling our main phone number, (903) 758-9994, is the fastest way to reach the correct department."
+            },
+            {
+              "q": "How quickly will I receive a response?",
+              "a": "Our team typically responds within one business day."
+            },
+            {
+              "q": "Do you offer after-hours support?",
+              "a": "Parts call-outs are available upon request, with emergency breakdown assistance coordinated through our dedicated on-call team."
+            },
+            {
+              "q": "Can I schedule service through this page?",
+              "a": "Yes. Send us a message with your truck details and preferred timing, or use our Service Appointments form to request a service visit."
+            },
+            {
+              "q": "Do you support fleet customers?",
+              "a": "Yes. We support commercial fleets, regional carriers, municipalities, and independent owner-operators with truck sales, service, parts, and financing."
+            }
+          ]
+        }
+      },
+      "children": []
     }
   ]
 }

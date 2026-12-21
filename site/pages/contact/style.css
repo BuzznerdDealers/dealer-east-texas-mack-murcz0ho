@@ -1,17 +1,17 @@
-/* Contact Us. The form band is styled site-wide (custom code); here it is a white card on a sand band. */
+/* Contact Us. Every band here is a shared component (text beside photo, panels, cards, FAQ); only the page's own touches live here. */
 .bz-sharedsection[data-bz-section="pg-form-head"] .bz-row[data-bz-node="pfh-row"] { max-width: none; }
 .bz-sharedsection[data-bz-section="pg-form-head"] .bz-block[data-bz-node="pfh-h"] h1 { margin-bottom: 0; }
-.bz-section[data-bz-node="info"] .bz-block { padding-block: 0; }
-.bz-section[data-bz-node="info"] .bz-headingblock h2 { font-size: 30px; margin: 0 0 24px; }
-.bz-section[data-bz-node="info"] .bz-block--text p { margin: 0 0 10px; font-size: 16px; line-height: 1.5; color: #2a2b2f; }
-.bz-section[data-bz-node="info"] .bz-block--text a { color: inherit; text-decoration: none; }
-.bz-section[data-bz-node="info"] .bz-col[data-bz-node="info-copy"] .bz-block--text:nth-of-type(5) p { margin-bottom: 32px; }
-.bz-section[data-bz-node="info"] .bz-block[data-bz-node="info-hours-h"] h3 { font-size: 18px; font-weight: 600; margin: 0 0 16px; }
-.bz-section[data-bz-node="info"] .bz-col[data-bz-node="info-map"] { min-height: 380px; }
-.bz-section[data-bz-node="form-band"] .bz-form { background: var(--card); box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06); }
-.bz-section[data-bz-node="form-band"] .bz-row[data-bz-node="form-row"] { max-width: none; }
-.bz-section[data-bz-node="form-band"] .bz-btn[type="submit"] { text-transform: uppercase; letter-spacing: 0.5px; }
-.bz-section[data-bz-node="form-band"] .bz-form__t { display: block; margin: 0 0 8px; font: 700 24px / 1.2 var(--font-heading); text-transform: uppercase; color: var(--ink); }
+/* The truck photo sits on the left of the introduction. */
+.bz-sharedsection[data-bz-node="intro"] .bz-col[data-bz-node="pm-media"] { order: -1; }
+/* Resource cards: centred, with the site's standard link style. */
+.bz-sharedsection[data-bz-node="resources"] .bz-col[data-bz-node="pc-head-col"], .bz-sharedsection[data-bz-node="resources"] .bz-col[data-bz-node^="pc-body"] { text-align: center; }
+.bz-sharedsection[data-bz-node="resources"] [data-bz-node="pc-intro"] p { margin-inline: auto; }
+.bz-sharedsection[data-bz-node="resources"] .bz-col[data-bz-node^="pc-links-col"] { justify-content: center; }
 
-/* Stacked, the 12 grid tracks plus their 32px gaps need 352px, wider than a 360px phone's container. */
-@media (max-width: 640px) { .bz-section[data-bz-node="info"] .bz-row[data-bz-node="info-row"] { column-gap: 0; } }
+.bz-sharedsection[data-bz-node="resources"] .bz-btns { display: flex; justify-content: center; }
+.bz-sharedsection[data-bz-node="resources"] .bz-block--buttons .bz-container { padding-inline: 0; }
+/* Five cards: three on the first line, the remaining two centred beneath. */
+@media (min-width: 1101px) {
+  .bz-sharedsection[data-bz-node="resources"] .bz-row[data-bz-node="pc-grid"] { display: flex; flex-wrap: wrap; justify-content: center; }
+  .bz-sharedsection[data-bz-node="resources"] .bz-row[data-bz-node="pc-grid"] > .bz-col { flex: 0 0 calc((100% - 48px) / 3); max-width: calc((100% - 48px) / 3); }
+}

@@ -1,0 +1,221 @@
+{
+  "version": 2,
+  "id": "pg-message",
+  "name": "Message band (text beside the Contact Us form)",
+  "description": "A band with a heading, paragraphs, a check list and a button on one side, and the Contact Us form on the other.",
+  "css": "[data-bz-section=\"pg-message\"] .bz-block { padding-block: 0; }\n[data-bz-section=\"pg-message\"] .bz-eyebrow { margin-bottom: 14px; }\n[data-bz-section=\"pg-message\"] .bz-headingblock h2 { margin-bottom: 20px; }\n[data-bz-section=\"pg-message\"] .bz-block .copy__p { margin: 0 0 18px; font-size: 16px; line-height: 1.7; color: var(--copy); max-width: 960px; }\n[data-bz-section=\"pg-message\"] .bz-block .copy__p--label { font-weight: 700; color: var(--ink); }\n[data-bz-section=\"pg-message\"] .bz-block .copy__p a { color: var(--accent); font-weight: 700; text-decoration: none; }\n[data-bz-section=\"pg-message\"] .bz-block .copy__p a:hover { text-decoration: underline; }\n[data-bz-section=\"pg-message\"] [data-bz-node^=\"ms-act\"] { margin-top: 8px; }\n[data-bz-section=\"pg-message\"] [data-bz-node^=\"ms-act\"] .copy__p { margin-bottom: 12px; }\n[data-bz-section=\"pg-message\"] [data-bz-node^=\"ms-act\"] .bz-btns { margin: 0; }\n[data-bz-section=\"pg-message\"] [data-bz-node^=\"ms-act-t\"]:not(:has(p)), [data-bz-section=\"pg-message\"] [data-bz-node^=\"ms-act-b\"]:not(:has(.bz-btn)) { display: none; }\n[data-bz-section=\"pg-message\"] .bz-figure { margin: 0; }\n[data-bz-section=\"pg-message\"] .bz-figure img { display: block; width: 100%; height: auto; }\n/* Check-mark lists (any bullet list in this band). */\n[data-bz-section=\"pg-message\"] .copy__ul { list-style: none; padding: 0; margin: 0 0 20px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; line-height: 1.5; color: var(--copy); }\n[data-bz-section=\"pg-message\"] .copy__ul li { position: relative; padding-left: 28px; }\n[data-bz-section=\"pg-message\"] .copy__ul li::before { content: \"\"; position: absolute; left: 0; top: 0.2em; width: 16px; height: 16px; background: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%2314285c' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E\") center / contain no-repeat; }\n\n[data-bz-section=\"pg-message\"] .bz-form .bz-btn[type=\"submit\"], [data-bz-section=\"pg-message\"] .bz-form button[type=\"submit\"] { flex: 0 0 auto; width: auto; min-width: 140px; }\n/* The form: no card, white fields on the band. */\n[data-bz-section=\"pg-message\"] .bz-col[data-bz-node=\"ms-media\"] .bz-form { background: transparent; box-shadow: none; border: 0; padding: 0; }\n[data-bz-section=\"pg-message\"] .bz-form__t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }\n",
+  "props": [
+    {
+      "key": "bg",
+      "type": "select",
+      "label": "Background",
+      "options": [
+        {
+          "value": "card",
+          "label": "White"
+        },
+        {
+          "value": "paper",
+          "label": "Sand"
+        }
+      ],
+      "default": "card"
+    },
+    {
+      "key": "eyebrow",
+      "type": "text",
+      "label": "Label above the heading"
+    },
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Heading"
+    },
+    {
+      "key": "copy",
+      "type": "list",
+      "label": "Paragraphs and check lists",
+      "fields": [
+        {
+          "key": "text",
+          "type": "textarea",
+          "label": "Paragraph"
+        },
+        {
+          "key": "label",
+          "type": "boolean",
+          "label": "Small bold lead-in"
+        },
+        {
+          "key": "note",
+          "type": "boolean",
+          "label": "Bold highlighted note"
+        },
+        {
+          "key": "bullets",
+          "type": "list",
+          "label": "Check list",
+          "fields": [
+            {
+              "key": "item",
+              "type": "text",
+              "label": "Item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "actions",
+      "type": "list",
+      "label": "Lines with a button under each",
+      "fields": [
+        {
+          "key": "text",
+          "type": "textarea",
+          "label": "Line (links allowed)"
+        },
+        {
+          "key": "label",
+          "type": "text",
+          "label": "Button text"
+        },
+        {
+          "key": "url",
+          "type": "url",
+          "label": "Button goes to"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "pm",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "background": "{{bg}}",
+        "paddingY": 0
+      },
+      "styles": {
+        "base": {
+          "paddingTop": 90,
+          "paddingBottom": 90
+        },
+        "mobile": {
+          "paddingTop": 56,
+          "paddingBottom": 56
+        }
+      },
+      "children": [
+        {
+          "id": "ms-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "align": "center",
+            "stackOn": "tablet"
+          },
+          "styles": {
+            "base": {
+              "gridColumns": "1fr 1fr",
+              "gap": 56,
+              "alignItems": "center"
+            },
+            "tablet": {
+              "gridColumns": "1fr",
+              "gap": 32
+            }
+          },
+          "children": [
+            {
+              "id": "ms-copy",
+              "type": "column",
+              "props": {
+                "span": 1
+              },
+              "children": [
+                {
+                  "id": "ms-h",
+                  "type": "heading",
+                  "props": {
+                    "eyebrow": "{{eyebrow}}",
+                    "text": "{{heading}}",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "ms-text",
+                  "type": "copy-block",
+                  "props": {
+                    "text": "{{text}}",
+                    "label": "{{label}}",
+                    "note": "{{note}}",
+                    "bullets": "{{bullets}}",
+                    "repeat": "copy"
+                  }
+                },
+                {
+                  "id": "ms-acts",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "never"
+                  },
+                  "children": [
+                    {
+                      "id": "ms-act",
+                      "type": "column",
+                      "props": {
+                        "span": 12,
+                        "repeat": "actions"
+                      },
+                      "children": [
+                        {
+                          "id": "ms-act-t",
+                          "type": "copy-block",
+                          "props": {
+                            "text": "{{text}}"
+                          }
+                        },
+                        {
+                          "id": "ms-act-b",
+                          "type": "buttons",
+                          "props": {
+                            "items": [
+                              {
+                                "label": "{{label}}",
+                                "url": "{{url}}",
+                                "style": "primary"
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ms-media",
+              "type": "column",
+              "props": {
+                "span": 1
+              },
+              "children": [
+                {
+                  "id": "ms-form",
+                  "type": "form",
+                  "props": {
+                    "formId": "contact-us"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
