@@ -101,7 +101,7 @@
                   "id": "info-address",
                   "type": "text",
                   "props": {
-                    "text": "2934 Hwy 31 N. Longview, TX 75603",
+                    "text": "<a href=\"https://www.google.com/maps/search/?api=1&query=2934+State+Highway+31+N+Longview+TX+75603\" target=\"_blank\" rel=\"noopener\">2934 Hwy 31 N. Longview, TX 75603</a>",
                     "width": "full"
                   }
                 },

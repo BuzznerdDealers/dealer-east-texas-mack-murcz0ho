@@ -68,6 +68,11 @@
                   "label": "Contact East Texas Mack",
                   "url": "/contact",
                   "style": "primary"
+                },
+                {
+                  "label": "Get Directions →",
+                  "url": "https://www.google.com/maps/search/?api=1&query=2934+State+Highway+31+N+Longview+TX+75603",
+                  "style": "secondary"
                 }
               ]
             },

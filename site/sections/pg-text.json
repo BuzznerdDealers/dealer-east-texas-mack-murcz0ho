@@ -283,7 +283,7 @@
                   "id": "pt-line-b",
                   "type": "text",
                   "props": {
-                    "text": "{{streetAddress}}, {{city}}, {{region}} {{postalCode}}",
+                    "text": "<a href=\"https://www.google.com/maps/search/?api=1&query={{streetAddress}}+{{city}}+{{region}}+{{postalCode}}\" target=\"_blank\" rel=\"noopener\">{{streetAddress}}, {{city}}, {{region}} {{postalCode}}</a>",
                     "width": "full",
                     "repeat": "addressLine"
                   }
