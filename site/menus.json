@@ -12,6 +12,7 @@
           "ref": "inventory",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "inv-showroom",
@@ -20,24 +21,27 @@
               "ref": "showrooms",
               "url": null,
               "newTab": false,
+              "icon": null,
               "children": []
             },
             {
               "id": "inv-new",
               "label": "New Inventory",
-              "type": "inventory",
-              "ref": "inventory?condition=new",
-              "url": null,
+              "type": "url",
+              "ref": null,
+              "url": "/store/inventory/truck?fvid=1429",
               "newTab": false,
+              "icon": null,
               "children": []
             },
             {
               "id": "inv-used",
               "label": "Pre-Owned Inventory",
-              "type": "inventory",
-              "ref": "inventory?condition=used",
-              "url": null,
+              "type": "url",
+              "ref": null,
+              "url": "/store/inventory/truck?fvid=1453",
               "newTab": false,
+              "icon": null,
               "children": []
             },
             {
@@ -47,6 +51,7 @@
               "ref": "financing",
               "url": null,
               "newTab": false,
+              "icon": null,
               "children": []
             },
             {
@@ -56,6 +61,7 @@
               "ref": "value-your-trade",
               "url": null,
               "newTab": false,
+              "icon": null,
               "children": []
             },
             {
@@ -65,6 +71,7 @@
               "ref": "schedule-a-test-ride",
               "url": null,
               "newTab": false,
+              "icon": null,
               "children": []
             },
             {
@@ -74,6 +81,7 @@
               "ref": "get-a-quote",
               "url": null,
               "newTab": false,
+              "icon": null,
               "children": []
             }
           ]
@@ -85,6 +93,7 @@
           "ref": "leasing-rentals-request",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "lease-request",
@@ -93,6 +102,7 @@
               "ref": "leasing-rentals-request",
               "url": null,
               "newTab": false,
+              "icon": null,
               "children": []
             },
             {
@@ -102,6 +112,7 @@
               "ref": "inventory",
               "url": null,
               "newTab": false,
+              "icon": null,
               "children": []
             }
           ]
@@ -113,6 +124,7 @@
           "ref": "parts",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "parts-main",
@@ -121,6 +133,7 @@
               "ref": "parts",
               "url": null,
               "newTab": false,
+              "icon": null,
               "children": []
             },
             {
@@ -130,6 +143,7 @@
               "ref": "parts-request",
               "url": null,
               "newTab": false,
+              "icon": null,
               "children": []
             }
           ]
@@ -141,6 +155,7 @@
           "ref": "service",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "svc-main",
@@ -149,6 +164,7 @@
               "ref": "service",
               "url": null,
               "newTab": false,
+              "icon": null,
               "children": []
             },
             {
@@ -158,6 +174,7 @@
               "ref": "service-appointments",
               "url": null,
               "newTab": false,
+              "icon": null,
               "children": []
             }
           ]
@@ -169,6 +186,7 @@
           "ref": "paint-bodyshop",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         },
         {
@@ -178,6 +196,7 @@
           "ref": "bc-body",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         },
         {
@@ -187,6 +206,7 @@
           "ref": "rigging-fabrication",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         },
         {
@@ -196,6 +216,7 @@
           "ref": "about-us",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "about-main",
@@ -204,6 +225,7 @@
               "ref": "about-us",
               "url": null,
               "newTab": false,
+              "icon": null,
               "children": []
             },
             {
@@ -213,6 +235,7 @@
               "ref": "meet-our-staff",
               "url": null,
               "newTab": false,
+              "icon": null,
               "children": []
             },
             {
@@ -222,6 +245,7 @@
               "ref": "location",
               "url": null,
               "newTab": false,
+              "icon": null,
               "children": []
             },
             {
@@ -231,6 +255,7 @@
               "ref": "careers",
               "url": null,
               "newTab": false,
+              "icon": null,
               "children": []
             },
             {
@@ -240,6 +265,7 @@
               "ref": "news-specials",
               "url": null,
               "newTab": false,
+              "icon": null,
               "children": []
             },
             {
@@ -249,6 +275,7 @@
               "ref": "contact",
               "url": null,
               "newTab": false,
+              "icon": null,
               "children": []
             }
           ]
@@ -260,6 +287,7 @@
           "ref": "search",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         }
       ]
@@ -275,6 +303,7 @@
           "ref": null,
           "url": "tel:+19037589994",
           "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "call-main",
@@ -283,6 +312,7 @@
               "ref": null,
               "url": "tel:+19037589994",
               "newTab": false,
+              "icon": null,
               "children": []
             },
             {
@@ -292,6 +322,7 @@
               "ref": null,
               "url": "tel:+18004418505",
               "newTab": false,
+              "icon": null,
               "children": []
             }
           ]
@@ -303,6 +334,7 @@
           "ref": "careers",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         },
         {
@@ -312,6 +344,7 @@
           "ref": "contact",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         }
       ]
@@ -327,6 +360,7 @@
           "ref": "inventory?condition=new",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         },
         {
@@ -336,6 +370,7 @@
           "ref": "inventory?condition=used",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         },
         {
@@ -345,6 +380,7 @@
           "ref": "leasing-rentals-request",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         },
         {
@@ -354,6 +390,7 @@
           "ref": "showrooms",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         }
       ]
@@ -369,6 +406,7 @@
           "ref": "about-us",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         },
         {
@@ -378,6 +416,7 @@
           "ref": "service",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         },
         {
@@ -387,6 +426,7 @@
           "ref": "financing",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         },
         {
@@ -396,6 +436,7 @@
           "ref": "rigging-fabrication",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         }
       ]
@@ -411,6 +452,7 @@
           "ref": "privacy-policy",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         },
         {
@@ -420,6 +462,7 @@
           "ref": "terms-of-service",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         },
         {
@@ -429,6 +472,7 @@
           "ref": "accessibility",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         }
       ]
@@ -444,6 +488,7 @@
           "ref": "location",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         },
         {
@@ -453,6 +498,7 @@
           "ref": "search",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         },
         {
@@ -462,6 +508,7 @@
           "ref": "account",
           "url": null,
           "newTab": false,
+          "icon": null,
           "children": []
         }
       ]
@@ -477,6 +524,7 @@
           "ref": null,
           "url": "https://www.buzznerd.com/",
           "newTab": true,
+          "icon": null,
           "children": []
         }
       ]
@@ -492,6 +540,7 @@
           "ref": null,
           "url": "https://www.facebook.com/pages/East-Texas-Mack-Sales-Inc/126365940752072",
           "newTab": true,
+          "icon": null,
           "children": []
         },
         {
@@ -501,6 +550,7 @@
           "ref": null,
           "url": "https://www.instagram.com/easttexasmack/",
           "newTab": true,
+          "icon": null,
           "children": []
         }
       ]
