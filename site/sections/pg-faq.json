@@ -7,22 +7,6 @@
   "js": "// FAQ accordion: native <details> (works without script, keyboard and screen-reader friendly). This only makes it open one answer at a time.\ndocument.querySelectorAll('[data-bz-section=\"pg-faq\"] .bz-faqs').forEach(function (list) {\n  var items = list.querySelectorAll('details.bz-faq');\n  items.forEach(function (item) {\n    item.addEventListener('toggle', function () {\n      if (!item.open) return;\n      items.forEach(function (other) { if (other !== item) other.open = false; });\n    });\n  });\n});",
   "props": [
     {
-      "key": "bg",
-      "type": "select",
-      "label": "Background",
-      "options": [
-        {
-          "value": "card",
-          "label": "White"
-        },
-        {
-          "value": "paper",
-          "label": "Sand"
-        }
-      ],
-      "default": "card"
-    },
-    {
       "key": "eyebrow",
       "type": "text",
       "label": "Label above the heading",
@@ -58,7 +42,7 @@
       "type": "section",
       "props": {
         "width": "boxed",
-        "background": "{{bg}}",
+        "background": "card",
         "paddingY": 0
       },
       "styles": {

@@ -15,96 +15,38 @@
       "children": []
     },
     {
-      "id": "intro",
+      "id": "hero-intro",
       "type": "sharedSection",
       "props": {
-        "sectionId": "pg-media",
+        "sectionId": "pg-intro",
         "values": {
-          "bg": "card",
           "eyebrow": "Contact Us",
-          "heading": "Sales, Service, Parts & Financing Support In Longview, TX",
-          "copy": [
-            {
-              "text": "Whether you need to acquire a new Class 8 rig, schedule shop service, order critical replacement components, or structure commercial fleet financing, the team at East Texas Mack is standing by to assist you. We proudly support commercial fleets, regional carriers, municipalities, and independent owner-operators across East Texas with rapid response times, knowledgeable technical support, and comprehensive heavy-duty truck expertise. Our full-service Longview dealership delivers complete commercial solutions under one roof, encompassing new and pre-owned sales, certified heavy-duty repairs, genuine OEM and aftermarket parts logistics, flexible capital options, and proactive fleet maintenance planning."
-            }
-          ],
-          "actions": [
-            {
-              "text": "Explore available truck inventory through our <a href=\"/new-trucks\">New Trucks Page</a>",
-              "label": "Browse New Mack Trucks",
-              "url": "/new-trucks"
-            },
-            {
-              "text": "Learn more about commercial truck repair and preventative maintenance support in our <a href=\"/service\">Truck Service & Diagnostics Guide</a>",
-              "label": "Explore Truck Service & Repair",
-              "url": "/service"
-            }
-          ],
+          "subhead": "Sales, Service, Parts & Financing Support In Longview, TX",
+          "body": "Whether you need to acquire a new Class 8 rig, schedule shop service, order critical replacement components, or structure commercial fleet financing, the team at East Texas Mack is standing by to assist you. We proudly support commercial fleets, regional carriers, municipalities, and independent owner-operators across East Texas with rapid response times, knowledgeable technical support, and comprehensive heavy-duty truck expertise. Our full-service Longview dealership delivers complete commercial solutions under one roof, encompassing new and pre-owned sales, certified heavy-duty repairs, genuine OEM and aftermarket parts logistics, flexible capital options, and proactive fleet maintenance planning.",
           "image": {
             "src": "/images/pages/news-engine-repair.png",
             "alt": "Blue Mack sleeper tractor with a chrome grille",
             "width": 1024,
             "height": 751
-          }
-        }
-      },
-      "children": []
-    },
-    {
-      "id": "visit",
-      "type": "sharedSection",
-      "props": {
-        "sectionId": "pg-panels",
-        "values": {
-          "bg": "paper",
-          "span": 6,
-          "titleLevel": "2",
-          "panels": [
+          },
+          "copy": [
             {
-              "panel": "card",
-              "title": "Visit Our Location",
-              "lines": [
-                {
-                  "text": "2934 State Highway 31 N, Longview, TX",
-                  "url": "https://www.google.com/maps/search/?api=1&query=2934+State+Highway+31+N%2C+Longview%2C+TX"
-                },
-                {
-                  "text": "(903) 758-9994",
-                  "url": "tel:+19037589994"
-                }
-              ],
-              "text": "Our flagship facility is centrally located to support truck sales, shop service, parts warehousing, financing, and regional fleet support across East Texas.",
-              "blocks": [
-                {
-                  "text": "Explore our regional service coverage and support locations.",
-                  "label": "View Locations",
-                  "url": "/location"
-                }
-              ]
+              "text": "Explore available truck inventory through our <a href=\"/new-trucks\">New Trucks Page</a>."
             },
             {
-              "panel": "card",
-              "title": "Hours Of Operation",
-              "text": "",
-              "blocks": [
-                {
-                  "sub": "Sales, Service & Parts",
-                  "text": "Monday – Friday: 7:30 AM – 5:00 PM"
-                },
-                {
-                  "sub": "Parts Department (Saturday)",
-                  "text": "Saturday: 8:00 AM – 12:00 PM"
-                },
-                {
-                  "sub": "After-Hours Support:",
-                  "text": "Parts call-outs are available upon request, with emergency breakdown assistance coordinated through our dedicated on-call team to keep your trucks moving around the clock."
-                },
-                {
-                  "text": "Learn how proactive maintenance planning reduces emergency repairs in our <a href=\"/blog/fleet-maintenance-strategies\">Fleet Maintenance Strategy Guide</a>",
-                  "label": "Explore Fleet Maintenance Strategies",
-                  "url": "/blog/fleet-maintenance-strategies"
-                }
-              ]
+              "text": "Learn more about commercial truck repair and preventative maintenance support in our <a href=\"/service\">Truck Service & Diagnostics Guide</a>."
+            }
+          ],
+          "links": [
+            {
+              "label": "Browse New Mack Trucks",
+              "url": "/new-trucks",
+              "style": "primary"
+            },
+            {
+              "label": "Explore Truck Service & Repair",
+              "url": "/service",
+              "style": "link"
             }
           ]
         }
@@ -112,88 +54,287 @@
       "children": []
     },
     {
+      "id": "info",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "background": "card",
+        "paddingY": 0
+      },
+      "styles": {
+        "base": {
+          "paddingTop": 70,
+          "paddingBottom": 70
+        },
+        "mobile": {
+          "paddingTop": 40,
+          "paddingBottom": 40
+        }
+      },
+      "children": [
+        {
+          "id": "info-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "align": "stretch",
+            "stackOn": "tablet"
+          },
+          "children": [
+            {
+              "id": "info-copy",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "info-h",
+                  "type": "heading",
+                  "props": {
+                    "eyebrow": "Get in Touch",
+                    "text": "Visit Our Location",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "info-address",
+                  "type": "text",
+                  "props": {
+                    "text": "2934 Hwy 31 N. Longview, TX 75603",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "info-phone",
+                  "type": "text",
+                  "props": {
+                    "text": "Phone: <a href=\"tel:+19037589994\">903-758-9994</a>",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "info-toll",
+                  "type": "text",
+                  "props": {
+                    "text": "Toll Free: <a href=\"tel:+18004418505\">800-441-8505</a>",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "info-fax",
+                  "type": "text",
+                  "props": {
+                    "text": "Fax: 903-758-0275",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "info-blurb",
+                  "type": "text",
+                  "props": {
+                    "text": "Our flagship facility is centrally located to support truck sales, shop service, parts warehousing, financing, and regional fleet support across East Texas. Explore our regional service coverage and support locations. <a href=\"/location\">View Locations</a>"
+                  }
+                },
+                {
+                  "id": "info-hours-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Hours Of Operation",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "info-hours",
+                  "type": "widget",
+                  "props": {
+                    "widget": "hours",
+                    "snapshot": {
+                      "location": "Longview",
+                      "department": null,
+                      "hours": [],
+                      "schedules": []
+                    }
+                  }
+                },
+                {
+                  "id": "info-after",
+                  "type": "text",
+                  "props": {
+                    "text": "<strong>After-Hours Support:</strong> Parts call-outs are available upon request, with emergency breakdown assistance coordinated through our dedicated on-call team to keep your trucks moving around the clock."
+                  }
+                },
+                {
+                  "id": "info-after-guide",
+                  "type": "text",
+                  "props": {
+                    "text": "Learn how proactive maintenance planning reduces emergency repairs in our <a href=\"/blog/fleet-maintenance-strategies\">Fleet Maintenance Strategy Guide</a>."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "info-map",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "info-map-w",
+                  "type": "widget",
+                  "props": {
+                    "widget": "locations-map",
+                    "snapshot": {
+                      "locations": [
+                        {
+                          "id": "62",
+                          "name": "Longview",
+                          "subtitle": "",
+                          "slug": "main",
+                          "num": "01",
+                          "href": null,
+                          "streetAddress": "2934 State Highway 31 N",
+                          "city": "Longview",
+                          "region": null,
+                          "postalCode": null,
+                          "country": null,
+                          "latitude": null,
+                          "longitude": null,
+                          "phone": null,
+                          "phoneUrl": null,
+                          "mapUrl": "https://www.google.com/maps/search/?api=1&query=2934%20State%20Highway%2031%20N%2C%20Longview",
+                          "email": null,
+                          "brands": "",
+                          "services": "",
+                          "perks": "",
+                          "brandKeys": "",
+                          "perkKeys": "",
+                          "perk1": null,
+                          "perk2": null,
+                          "perk3": null,
+                          "departments": "",
+                          "hours": "",
+                          "phone2": null,
+                          "phone2Url": null,
+                          "phone3": null,
+                          "phone3Url": null,
+                          "group": null,
+                          "groupKey": null,
+                          "photo": {
+                            "src": "",
+                            "alt": ""
+                          },
+                          "banner": {
+                            "src": "",
+                            "alt": ""
+                          },
+                          "brandRows": [],
+                          "serviceRows": [],
+                          "perkRows": [],
+                          "departmentRows": [],
+                          "hoursRows": []
+                        }
+                      ],
+                      "brandFacets": [],
+                      "perkFacets": []
+                    },
+                    "config": {
+                      "mapProvider": "google"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "help",
       "type": "sharedSection",
       "props": {
-        "sectionId": "pg-panels",
+        "sectionId": "pg-cards",
         "values": {
           "bg": "card",
-          "heading": "How Can We Help Your Operation",
           "span": 6,
-          "titleLevel": "3",
-          "panels": [
+          "heading": "How Can We Help Your Operation",
+          "eyebrow": "How We Help",
+          "cards": [
             {
-              "panel": "none",
               "title": "Commercial Truck Sales",
-              "text": "If you are expanding your haul capacity or upgrading aging equipment, our experienced truck sales consultants guide you toward the ideal asset for your specific operational application. We help fleet managers and owner-operators evaluate available on-lot inventory, recommend precision chassis and engine specifications, review commercial loan and lease options, and coordinate multi-unit purchases. Specifying the correct truck configuration from the start is vital for protecting uptime, lowering fuel consumption, and controlling long-term operating costs.",
-              "blocks": [
+              "copy": [
                 {
-                  "text": "Browse available inventory on our <a href=\"/new-trucks\">New Trucks Page</a>",
-                  "label": "Browse New Truck Inventory",
-                  "url": "/new-trucks"
+                  "text": "If you are expanding your haul capacity or upgrading aging equipment, our experienced truck sales consultants guide you toward the ideal asset for your specific operational application. We help fleet managers and owner-operators evaluate available on-lot inventory, recommend precision chassis and engine specifications, review commercial loan and lease options, and coordinate multi-unit purchases. Specifying the correct truck configuration from the start is vital for protecting uptime, lowering fuel consumption, and controlling long-term operating costs."
                 },
                 {
-                  "text": "Explore budget-conscious purchasing options through our <a href=\"/used-trucks\">Used Trucks Inventory</a>",
-                  "label": "Browse Used Trucks",
-                  "url": "/used-trucks"
+                  "text": "Browse available inventory on our <a href=\"/new-trucks\">New Trucks Page</a>."
                 },
                 {
-                  "text": "Learn more about commercial truck financing and leasing options.",
-                  "label": "Explore Truck Financing Options",
-                  "url": "/financing"
+                  "text": "Explore budget-conscious purchasing options through our <a href=\"/used-trucks\">Used Trucks Inventory</a>."
+                },
+                {
+                  "text": "Learn more about commercial truck financing and leasing options. <a href=\"/financing\">Explore Truck Financing Options</a>"
                 }
-              ]
+              ],
+              "link1Label": "Browse New Truck Inventory",
+              "link1Url": "/new-trucks",
+              "link2Label": "Browse Used Trucks",
+              "link2Url": "/used-trucks"
             },
             {
-              "panel": "none",
               "title": "Service & Repair",
-              "text": "When equipment issues arise, our service center delivers the speed and certified expertise required to minimize expensive operational delays. Operating out of a high-capacity facility, our technicians provide same-day diagnostic evaluations for vehicles arriving before noon, routine preventative maintenance, major engine overhauls, mobile roadside repairs, and structured fleet maintenance programs. Delivering accurate diagnostics and fast repair turnarounds is essential for protecting vehicle performance and sustaining fleet availability.",
-              "blocks": [
+              "copy": [
                 {
-                  "text": "Learn more about our repair capabilities in our <a href=\"/service\">Truck Service & Diagnostics Guide</a>",
-                  "label": "Explore Truck Service & Repair",
-                  "url": "/service"
+                  "text": "When equipment issues arise, our service center delivers the speed and certified expertise required to minimize expensive operational delays. Operating out of a high-capacity facility, our technicians provide same-day diagnostic evaluations for vehicles arriving before noon, routine preventative maintenance, major engine overhauls, mobile roadside repairs, and structured fleet maintenance programs. Delivering accurate diagnostics and fast repair turnarounds is essential for protecting vehicle performance and sustaining fleet availability."
                 },
                 {
-                  "text": "Learn how preventative maintenance planning improves uptime and reliability in our <a href=\"/blog/fleet-maintenance-strategies\">Fleet Maintenance Strategy Guide</a>",
-                  "label": "View Fleet Maintenance Guide",
-                  "url": "/blog/fleet-maintenance-strategies"
+                  "text": "Learn more about our repair capabilities in our <a href=\"/service\">Truck Service & Diagnostics Guide</a>."
+                },
+                {
+                  "text": "Learn how preventative maintenance planning improves uptime and reliability in our <a href=\"/blog/fleet-maintenance-strategies\">Fleet Maintenance Strategy Guide</a>."
                 }
-              ]
+              ],
+              "link1Label": "Explore Truck Service & Repair",
+              "link1Url": "/service",
+              "link2Label": "View Fleet Maintenance Guide",
+              "link2Url": "/blog/fleet-maintenance-strategies"
             },
             {
-              "panel": "none",
               "title": "Heavy-Duty Parts Department",
-              "text": "Our high-volume parts warehouse keeps thousands of high-demand OEM and premium aftermarket components on hand to support both scheduled fleet maintenance and sudden breakdown repairs. Our parts specialists assist with exact technical identification using your vehicle's VIN, verify stock availability, schedule same-day local pickup, or arrange express regional delivery directly to your shop. Keeping high-grade replacement parts flowing ensures your mechanics can resolve repairs quickly and restore full fleet utilization.",
-              "blocks": [
+              "copy": [
                 {
-                  "text": "See how we support fleet uptime in our <a href=\"/parts\">Truck Parts & Components Guide</a>",
-                  "label": "Explore Truck Parts Department",
-                  "url": "/parts"
+                  "text": "Our high-volume parts warehouse keeps thousands of high-demand OEM and premium aftermarket components on hand to support both scheduled fleet maintenance and sudden breakdown repairs. Our parts specialists assist with exact technical identification using your vehicle's VIN, verify stock availability, schedule same-day local pickup, or arrange express regional delivery directly to your shop. Keeping high-grade replacement parts flowing ensures your mechanics can resolve repairs quickly and restore full fleet utilization."
                 },
                 {
-                  "text": "Learn how replacement component quality impacts long-term reliability in our <a href=\"/blog/oem-vs-aftermarket-parts-guide\">OEM vs Aftermarket Parts Guide</a>",
-                  "label": "Compare OEM vs Aftermarket Parts",
-                  "url": "/blog/oem-vs-aftermarket-parts-guide"
+                  "text": "See how we support fleet uptime in our <a href=\"/parts\">Truck Parts & Components Guide</a>."
+                },
+                {
+                  "text": "Learn how replacement component quality impacts long-term reliability in our <a href=\"/blog/oem-vs-aftermarket-parts-guide\">OEM vs Aftermarket Parts Guide</a>."
                 }
-              ]
+              ],
+              "link1Label": "Explore Truck Parts Department",
+              "link1Url": "/parts",
+              "link2Label": "Compare OEM vs Aftermarket Parts",
+              "link2Url": "/blog/oem-vs-aftermarket-parts-guide"
             },
             {
-              "panel": "none",
               "title": "Financing & Leasing Solutions",
-              "text": "Securing capital for a heavy-duty commercial asset requires flexible terms and fast turnarounds. Our in-house finance team works closely with Mack Financial Services and leading commercial lenders to deliver competitive retail loan structures, flexible operating leases, and custom fleet financing programs. Featuring same-day approvals for qualified applicants, we help owner-operators and fleet operators acquire the trucks they need while protecting operational cash flow.",
-              "blocks": [
+              "copy": [
                 {
-                  "text": "Learn more about financing and leasing options on our <a href=\"/financing\">Truck Financing Page</a>",
-                  "label": "Explore Truck Financing Options",
-                  "url": "/financing"
+                  "text": "Securing capital for a heavy-duty commercial asset requires flexible terms and fast turnarounds. Our in-house finance team works closely with Mack Financial Services and leading commercial lenders to deliver competitive retail loan structures, flexible operating leases, and custom fleet financing programs. Featuring same-day approvals for qualified applicants, we help owner-operators and fleet operators acquire the trucks they need while protecting operational cash flow."
                 },
                 {
-                  "text": "Browse available truck inventory before applying.",
-                  "label": "Browse New Truck Inventory",
-                  "url": "/new-trucks"
+                  "text": "Learn more about financing and leasing options on our <a href=\"/financing\">Truck Financing Page</a>."
+                },
+                {
+                  "text": "Browse available truck inventory before applying."
                 }
-              ]
+              ],
+              "link1Label": "Explore Truck Financing Options",
+              "link1Url": "/financing",
+              "link2Label": "Browse New Truck Inventory",
+              "link2Url": "/new-trucks"
             }
           ]
         }
@@ -204,9 +345,10 @@
       "id": "message",
       "type": "sharedSection",
       "props": {
-        "sectionId": "pg-message",
+        "sectionId": "pg-text",
         "values": {
           "bg": "paper",
+          "eyebrow": "Contact Form",
           "heading": "Send Us A Message",
           "copy": [
             {
@@ -238,65 +380,114 @@
             {
               "text": "Contact our team today for truck sales, service, parts, or financing support."
             }
-          ],
-          "actions": [
-            {
-              "text": "",
-              "label": "Contact East Texas Mack",
-              "url": "#message"
-            }
           ]
         }
       },
-      "children": [],
-      "anchor": "message"
+      "children": []
+    },
+    {
+      "id": "form-band",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "background": "paper",
+        "paddingY": 0
+      },
+      "styles": {
+        "base": {
+          "paddingTop": 80,
+          "paddingBottom": 80
+        },
+        "mobile": {
+          "paddingTop": 40,
+          "paddingBottom": 40
+        }
+      },
+      "children": [
+        {
+          "id": "form-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "form-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "form",
+                  "type": "form",
+                  "props": {
+                    "formId": "contact-us"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "anchor": "form-band"
     },
     {
       "id": "assist",
       "type": "sharedSection",
       "props": {
-        "sectionId": "pg-media",
+        "sectionId": "pg-split",
         "values": {
           "bg": "card",
-          "heading": "Need Immediate Assistance?",
-          "copy": [
+          "span": 6,
+          "sides": [
             {
-              "text": "For critical operational emergencies where every minute counts, reaching our team directly by phone guarantees the fastest response.",
-              "bullets": [
+              "eyebrow": "Urgent Help",
+              "heading": "Need Immediate Assistance?",
+              "copy": [
                 {
-                  "item": "Emergency truck breakdowns"
+                  "text": "For critical operational emergencies where every minute counts, reaching our team directly by phone guarantees the fastest response.",
+                  "bullets": [
+                    {
+                      "item": "Emergency truck breakdowns"
+                    },
+                    {
+                      "item": "Time-sensitive diagnostic or alignment repairs"
+                    },
+                    {
+                      "item": "Urgent parts call-outs or courier requests"
+                    },
+                    {
+                      "item": "Immediate mobile dispatch service"
+                    }
+                  ]
                 },
                 {
-                  "item": "Time-sensitive diagnostic or alignment repairs"
+                  "text": "<strong>Call us directly at <a href=\"tel:+19037589994\">(903) 758-9994</a> for immediate service.</strong>"
                 },
                 {
-                  "item": "Urgent parts call-outs or courier requests"
-                },
+                  "text": "Learn more about our truck repair and mobile service capabilities."
+                }
+              ],
+              "links": [
                 {
-                  "item": "Immediate mobile dispatch service"
+                  "label": "View Truck Service Support",
+                  "url": "/service",
+                  "style": "primary"
                 }
               ]
             },
             {
-              "text": "<strong>Call us directly at <a href=\"tel:+19037589994\">(903) 758-9994</a> for immediate service.</strong>"
-            },
-            {
-              "text": "Learn more about our truck repair and mobile service capabilities."
+              "panel": "card",
+              "image": {
+                "src": "/images/pages/used-banner.jpg",
+                "alt": "Black Mack truck hauling logs beside a tall stack of timber",
+                "width": 1600,
+                "height": 900
+              }
             }
-          ],
-          "actions": [
-            {
-              "text": "",
-              "label": "View Truck Service Support",
-              "url": "/service"
-            }
-          ],
-          "image": {
-            "src": "/images/pages/used-banner.jpg",
-            "alt": "Black Mack truck hauling logs beside a tall stack of timber",
-            "width": 1600,
-            "height": 900
-          }
+          ]
         }
       },
       "children": []
@@ -308,7 +499,6 @@
         "sectionId": "pg-cards",
         "values": {
           "bg": "paper",
-          "look": "start",
           "heading": "Explore Our Truck Sales, Service & Fleet Resources",
           "intro": "Understanding truck purchasing, maintenance planning, diagnostics, and replacement part strategies helps fleets improve uptime and reduce operating costs.",
           "span": 4,
@@ -363,7 +553,8 @@
               "link1Label": "Browse Truck Inventory",
               "link1Url": "/new-trucks"
             }
-          ]
+          ],
+          "eyebrow": "Resources"
         }
       },
       "children": []
@@ -372,27 +563,22 @@
       "id": "today",
       "type": "sharedSection",
       "props": {
-        "sectionId": "pg-panels",
+        "sectionId": "pg-cards",
         "values": {
           "bg": "card",
           "span": 6,
-          "titleLevel": "2",
-          "panels": [
+          "eyebrow": " ",
+          "heading": "",
+          "cards": [
             {
-              "panel": "card",
               "title": "Contact East Texas Mack Today",
-              "lines": [
+              "copy": [
                 {
-                  "text": "(903) 758-9994",
-                  "url": "tel:+19037589994"
+                  "text": "<a href=\"tel:+19037589994\">(903) 758-9994</a> · Longview, TX"
                 },
                 {
-                  "text": "Longview, TX",
-                  "url": "https://www.google.com/maps/search/?api=1&query=2934+State+Highway+31+N%2C+Longview%2C+TX"
-                }
-              ],
-              "text": "Whether you are looking to purchase a new Mack truck, schedule diagnostic service, order replacement parts, or secure fleet financing, our experienced Longview team is ready to deliver fast, knowledgeable support.",
-              "blocks": [
+                  "text": "Whether you are looking to purchase a new Mack truck, schedule diagnostic service, order replacement parts, or secure fleet financing, our experienced Longview team is ready to deliver fast, knowledgeable support."
+                },
                 {
                   "text": "Available support includes:",
                   "bullets": [
@@ -414,23 +600,24 @@
                   ]
                 },
                 {
-                  "text": "Contact our team today for fast, knowledgeable support.",
-                  "label": "Contact East Texas Mack",
-                  "url": "#message"
+                  "text": "Contact our team today for fast, knowledgeable support."
                 }
-              ]
+              ],
+              "link1Label": "Contact East Texas Mack",
+              "link1Url": "#form-band"
             },
             {
-              "panel": "card",
               "title": "Serving Longview & East Texas",
-              "text": "Our dealership network actively supports commercial operations across a 150-mile regional radius, encompassing Longview, Tyler, Kilgore, Marshall, Sulphur Springs, Mt. Pleasant, Paris, and the surrounding East Texas region. We back local and regional fleets with mobile truck repair units, daily parts delivery routes, multi-unit sales programs, and specialized commercial financing.",
-              "blocks": [
+              "copy": [
                 {
-                  "text": "Explore our East Texas service coverage and support locations.",
-                  "label": "View Locations",
-                  "url": "/location"
+                  "text": "Our dealership network actively supports commercial operations across a 150-mile regional radius, encompassing Longview, Tyler, Kilgore, Marshall, Sulphur Springs, Mt. Pleasant, Paris, and the surrounding East Texas region. We back local and regional fleets with mobile truck repair units, daily parts delivery routes, multi-unit sales programs, and specialized commercial financing."
+                },
+                {
+                  "text": "Explore our East Texas service coverage and support locations."
                 }
-              ]
+              ],
+              "link1Label": "View Locations",
+              "link1Url": "/location"
             }
           ]
         }
@@ -443,8 +630,8 @@
       "props": {
         "sectionId": "pg-faq",
         "values": {
-          "bg": "paper",
-          "eyebrow": " ",
+          "bg": "card",
+          "eyebrow": "FAQ",
           "heading": "Frequently Asked Questions",
           "items": [
             {

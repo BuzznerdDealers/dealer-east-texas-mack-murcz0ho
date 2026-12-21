@@ -1,13 +1,2 @@
-/* Service — every band is a shared component; these rules only place the photos and close the gaps between stacked bands. */
-.bz-sharedsection[data-bz-node="hero-intro"] .bz-col[data-bz-node="pm-media"],
-.bz-sharedsection[data-bz-node="mobile"] .bz-col[data-bz-node="pm-media"] { order: -1; }
-.bz-sharedsection[data-bz-node="services"] .bz-section { padding-bottom: 20px; }
-.bz-sharedsection[data-bz-node="fabrication"] .bz-section { padding-top: 0; }
-.bz-sharedsection[data-bz-node="capabilities"] .bz-row { align-items: start; }
-/* Resources: centred heading and cards, as on the Contact page. */
-.bz-sharedsection[data-bz-node="resources"] .bz-col[data-bz-node="pc-head-col"], .bz-sharedsection[data-bz-node="resources"] .bz-col[data-bz-node^="pc-body"] { text-align: center; }
-.bz-sharedsection[data-bz-node="resources"] [data-bz-node="pc-intro"] p { margin-inline: auto; }
-.bz-sharedsection[data-bz-node="resources"] .bz-col[data-bz-node^="pc-links-col"] { justify-content: center; }
-/* Why and Process share one white band. */
-.bz-sharedsection[data-bz-node="why"] .bz-section { padding-bottom: 20px; }
-.bz-sharedsection[data-bz-node="process"] .bz-section { padding-top: 40px; }
+/* Service — everything on this page is a component. The guide links inside paragraphs only need to read as links. */
+.bz-sharedsection .copy__p a, .bz-sharedsection [data-bz-node^="pt-box-p"] p a { color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }

@@ -9,7 +9,7 @@
   "submitLabel": "Submit",
   "successMessage": "Thanks — we have your message and the right person on our team will be in touch.",
   "consent": {
-    "enabled": true,
+    "enabled": false,
     "required": false,
     "text": "Subscribe to Newsletter"
   },
@@ -32,15 +32,13 @@
       "id": "cu-email",
       "type": "email",
       "label": "Email",
-      "required": true,
-      "width": "half"
+      "required": true
     },
     {
       "id": "cu-phone",
       "type": "phone",
       "label": "Phone",
-      "required": false,
-      "width": "half"
+      "required": false
     },
     {
       "id": "cu-msg",
