@@ -4,7 +4,7 @@
 .bz-sharedsection[data-bz-section^="pg-"] .bz-btn--secondary { font-size: 14px; letter-spacing: 0.5px; text-transform: uppercase; padding: 14px 26px; }
 .bz-sharedsection[data-bz-section="pg-cta"] .bz-btn { text-transform: none; }
 .bz-sharedsection[data-bz-node="intro"] .bz-row[data-bz-node="pt-row"],
-.bz-sharedsection[data-bz-node="team"] .bz-row[data-bz-node="pt-row"] { max-width: 900px; }
+.bz-sharedsection[data-bz-node="team"] .bz-row[data-bz-node="pt-row"] { max-width: 900px; margin-inline: auto; }
 .bz-sharedsection[data-bz-node="intro"] .bz-block .copy__p,
 .bz-sharedsection[data-bz-node="team"] .bz-block .copy__p { font-size: 17px; line-height: 1.75; }
 .bz-sharedsection[data-bz-node="intro"] .bz-block--buttons { margin-top: 16px; }
@@ -22,6 +22,7 @@
 
 /* Meet Our Team is centred. */
 .bz-sharedsection[data-bz-node="team"] .bz-col[data-bz-node="pt-col"] { text-align: center; }
+.bz-sharedsection[data-bz-node="team"] .bz-block p { margin-inline: auto; }
 .bz-sharedsection[data-bz-node="team"] .bz-col[data-bz-node="pt-links-col"] { justify-content: center; }
 
 /* The award sits straight under Recognized Industry Leadership as one dark band. */
@@ -32,3 +33,4 @@
 .bz-sharedsection[data-bz-node="award"] .bz-block[data-bz-node^="pt-box-h"] h3 { font-size: 20px; font-weight: 600; text-transform: none; color: var(--card); }
 .bz-sharedsection[data-bz-node="award"] .bz-block[data-bz-node^="pt-box-p"] p { font-size: 15px; color: var(--copy-on-dark); }
 .bz-sharedsection[data-bz-node="award"] .bz-block[data-bz-node^="pt-box-p"] strong { color: var(--card); }
+.bz-sharedsection[data-bz-node="team"] .bz-row[data-bz-node="pt-links-row"] { margin-top: 28px; }
