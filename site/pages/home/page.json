@@ -486,7 +486,7 @@
             {
               "num": "01",
               "icon": {
-                "src": "https://d1uvrqrn2epoo1.cloudfront.net/efs/wp/domains/www.easttexasmack.com/wp-content/uploads/2026/05/Truck-1.png",
+                "src": "/icons/service-truck.svg",
                 "alt": ""
               },
               "title": "Trucks",
@@ -497,7 +497,7 @@
             {
               "num": "02",
               "icon": {
-                "src": "https://d1uvrqrn2epoo1.cloudfront.net/efs/wp/domains/www.easttexasmack.com/wp-content/uploads/2026/05/Group-1.png",
+                "src": "/icons/service-gear.svg",
                 "alt": ""
               },
               "title": "Service",
@@ -508,7 +508,7 @@
             {
               "num": "03",
               "icon": {
-                "src": "https://d1uvrqrn2epoo1.cloudfront.net/efs/wp/domains/www.easttexasmack.com/wp-content/uploads/2026/05/parts-1.png",
+                "src": "/icons/service-parts.svg",
                 "alt": ""
               },
               "title": "Parts",
@@ -519,7 +519,7 @@
             {
               "num": "04",
               "icon": {
-                "src": "https://d1uvrqrn2epoo1.cloudfront.net/efs/wp/domains/www.easttexasmack.com/wp-content/uploads/2026/05/Leasing-Rental.png",
+                "src": "/icons/service-briefcase.svg",
                 "alt": ""
               },
               "title": "Leasing & Rental",
