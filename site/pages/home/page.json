@@ -241,18 +241,6 @@
           "intro": "East Texas Mack sells and services Mack only. Pick a model to see what it is built for.",
           "models": [
             {
-              "slug": "anthem",
-              "name": "Mack Anthem®",
-              "kind": "On-Highway / Long-Haul",
-              "image": {
-                "src": "/images/pages/new-truck-anthem.jpg",
-                "alt": "Mack Anthem highway tractor",
-                "width": 1024,
-                "height": 751
-              },
-              "url": "/store/showrooms"
-            },
-            {
               "slug": "keystone",
               "name": "Mack Keystone™",
               "kind": "Vocational / On-Highway",
@@ -273,6 +261,18 @@
                 "alt": "Mack Granite severe-duty truck",
                 "width": 1024,
                 "height": 576
+              },
+              "url": "/store/showrooms"
+            },
+            {
+              "slug": "anthem",
+              "name": "Mack Anthem®",
+              "kind": "On-Highway / Long-Haul",
+              "image": {
+                "src": "/images/pages/new-truck-anthem.jpg",
+                "alt": "Mack Anthem highway tractor",
+                "width": 1024,
+                "height": 751
               },
               "url": "/store/showrooms"
             },
