@@ -303,7 +303,7 @@
                           "id": "ft-address",
                           "type": "text",
                           "props": {
-                            "text": "{{streetAddress}}<br>{{city}}, {{region}} {{postalCode}}"
+                            "text": "<a href=\"https://www.google.com/maps/search/?api=1&query={{streetAddress}}+{{city}}+{{region}}+{{postalCode}}\" target=\"_blank\" rel=\"noopener\">{{streetAddress}}<br>{{city}}, {{region}} {{postalCode}}</a>"
                           }
                         },
                         {

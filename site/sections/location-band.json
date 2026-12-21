@@ -146,7 +146,7 @@
                           "id": "loc-address",
                           "type": "text",
                           "props": {
-                            "text": "<strong>Address</strong>{{streetAddress}} {{city}}, {{region}} {{postalCode}}"
+                            "text": "<strong>Address</strong><a href=\"https://www.google.com/maps/search/?api=1&query={{streetAddress}}+{{city}}+{{region}}+{{postalCode}}\" target=\"_blank\" rel=\"noopener\">{{streetAddress}} {{city}}, {{region}} {{postalCode}}</a>"
                           }
                         },
                         {
