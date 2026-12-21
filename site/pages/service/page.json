@@ -95,104 +95,87 @@
       "id": "services",
       "type": "sharedSection",
       "props": {
-        "sectionId": "pg-panels",
+        "sectionId": "pg-cards",
         "values": {
           "bg": "card",
+          "look": "center",
           "span": 6,
-          "titleLevel": "2",
-          "panels": [
+          "eyebrow": "Our Services",
+          "heading": "What We Service",
+          "cards": [
             {
-              "panel": "none",
               "title": "Preventative Maintenance",
-              "text": "Structured preventative care is the most effective defense against unbudgeted roadside breakdowns and early component wear. Our comprehensive maintenance programs encompass routine oil and filter replacements, thorough brake and suspension geometry checks, precision wheel alignments, cooling system pressure testing, and advanced emissions monitoring. By shifting from reactive fixes to planned interval servicing, fleet managers can predictably control operating costs and extend the service life of their capital assets.",
-              "blocks": [
+              "copy": [
                 {
-                  "text": "Learn how preventative maintenance impacts uptime and cost control in our <a href=\"/blog/fleet-maintenance-strategies\">Fleet Maintenance Strategy Guide</a>.",
-                  "label": "Explore Preventative Maintenance Strategies",
-                  "url": "/blog/fleet-maintenance-strategies"
-                },
-                {
-                  "text": "Learn how preventative service reduces catastrophic engine failures in our <a href=\"/blog/mack-mp-engine-maintenance\">Mack MP Engine Maintenance & Failure Prevention Guide</a>.",
-                  "label": "Learn About Engine Failure Prevention",
-                  "url": "/blog/mack-mp-engine-maintenance"
+                  "text": "Structured preventative care is the most effective defense against unbudgeted roadside breakdowns and early component wear. Our comprehensive maintenance programs encompass routine oil and filter replacements, thorough brake and suspension geometry checks, precision wheel alignments, cooling system pressure testing, and advanced emissions monitoring."
                 }
-              ]
+              ],
+              "link1Label": "Explore Preventative Maintenance Strategies",
+              "link1Url": "/blog/fleet-maintenance-strategies"
             },
             {
-              "panel": "none",
               "title": "Diagnostics & Troubleshooting",
-              "text": "Identifying the true root cause of a fault code is essential for avoiding redundant repairs and recurring delays. When a vehicle arrives at our Longview shop before noon, our team initiates same-day diagnostic procedures utilizing factory-grade fault code analysis, advanced electronic diagnostics, and real-time system performance evaluation. Rather than swapping parts based on superficial symptoms, our technicians systematically analyze engine, transmission, and chassis control systems to deliver accurate, permanent fixes on the first visit.",
-              "blocks": [
+              "copy": [
                 {
-                  "text": "See how advanced diagnostics improve repair accuracy in our <a href=\"/blog/mack-mp-engine-maintenance\">Mack MP Engine Maintenance & Failure Prevention Guide</a>.",
-                  "label": "Explore Mack Engine Diagnostics",
-                  "url": "/blog/mack-engine-repair"
+                  "text": "When a vehicle arrives at our Longview shop before noon, our team initiates same-day diagnostic procedures utilizing factory-grade fault code analysis, advanced electronic diagnostics, and real-time system performance evaluation to deliver accurate, permanent fixes on the first visit."
                 }
-              ]
+              ],
+              "link1Label": "Explore Mack Engine Diagnostics",
+              "link1Url": "/blog/mack-engine-repair"
             },
             {
-              "panel": "none",
               "title": "Emissions System Service (DPF & SCR)",
-              "text": "Modern exhaust aftertreatment systems are closely tied to overall engine performance, making emissions maintenance vital for preventing severe engine derates and unexpected downtime. Our specialized emissions services include Diesel Particulate Filter (DPF) cleaning and forced regeneration, selective catalytic reduction (SCR) system diagnostics, Diesel Exhaust Fluid (DEF) quality testing, and sensor line repair. Maintaining optimal aftertreatment health ensures full engine output while protecting long-term fuel efficiency.",
-              "blocks": [
+              "copy": [
                 {
-                  "text": "Learn how emissions system maintenance impacts uptime and operating costs in our <a href=\"/blog/fleet-maintenance-strategies\">Fleet Maintenance Strategy Guide</a>.",
-                  "label": "Explore Fleet Uptime Strategies",
-                  "url": "/blog/fleet-maintenance-strategies"
-                },
-                {
-                  "text": "Understand how replacement component quality affects emissions system reliability in our <a href=\"/blog/oem-vs-aftermarket-parts-guide\">OEM vs Aftermarket Parts Guide</a>.",
-                  "label": "Compare OEM vs Aftermarket Parts",
-                  "url": "/blog/oem-vs-aftermarket-parts-guide"
+                  "text": "Our specialized emissions services include Diesel Particulate Filter (DPF) cleaning and forced regeneration, selective catalytic reduction (SCR) system diagnostics, Diesel Exhaust Fluid (DEF) quality testing, and sensor line repair, protecting full engine output and long-term fuel efficiency."
                 }
-              ]
+              ],
+              "link1Label": "Explore Fleet Uptime Strategies",
+              "link1Url": "/blog/fleet-maintenance-strategies"
             },
             {
-              "panel": "none",
               "title": "Engine Repair & Major Component Work",
-              "text": "When critical engine or drivetrain components fail, our shop provides the speed, technical precision, and shop capacity required for major system overhauls. We handle complete engine rebuilds, high-pressure fuel system servicing, turbocharger assembly replacements, cooling system overhauls, and aftertreatment rebuilds. With typical turnarounds as fast as 24 hours on qualifying repairs depending on scope and parts availability, we help your drivers resume revenue-generating routes as quickly as possible.",
-              "blocks": [
+              "copy": [
                 {
-                  "text": "Learn how parts selection impacts long-term reliability in our <a href=\"/blog/oem-vs-aftermarket-parts-guide\">OEM vs Aftermarket Parts Guide</a>.",
-                  "label": "Compare Truck Parts Strategies",
-                  "url": "/blog/oem-vs-aftermarket-parts-guide"
-                },
-                {
-                  "text": "Explore preventative engine maintenance strategies in our <a href=\"/blog/mack-mp-engine-maintenance\">Mack MP Engine Maintenance & Failure Prevention Guide</a>.",
-                  "label": "View Engine Maintenance Guide",
-                  "url": "/blog/mack-mp-engine-maintenance"
-                },
-                {
-                  "text": "Explore heavy-duty truck parts and replacement component support through our <a href=\"/parts\">Parts Department</a>.",
-                  "label": "View Truck Parts Department",
-                  "url": "/parts"
+                  "text": "We handle complete engine rebuilds, high-pressure fuel system servicing, turbocharger assembly replacements, cooling system overhauls, and aftertreatment rebuilds, with typical turnarounds as fast as 24 hours on qualifying repairs."
                 }
-              ]
+              ],
+              "link1Label": "Compare Truck Parts Strategies",
+              "link1Url": "/blog/oem-vs-aftermarket-parts-guide"
             }
           ]
         }
-      },
-      "children": []
+      }
     },
     {
       "id": "fabrication",
       "type": "sharedSection",
       "props": {
-        "sectionId": "pg-panels",
+        "sectionId": "pg-split",
         "values": {
-          "bg": "card",
-          "span": 12,
-          "titleLevel": "2",
-          "panels": [
+          "bg": "ink",
+          "sides": [
             {
-              "panel": "none",
-              "title": "Fabrication & Body Shop",
-              "text": "Beyond mechanical repairs, our Longview facility features a full-service commercial body shop built to manage severe structural and cosmetic repairs. Equipped with two full-size paint booths and dedicated fabrication bays, our body shop specialists handle everything from cab alignment and structural frame repair to custom metal fabrication. We also provide specialized mounting capabilities for any commercial truck body, including dump bodies, roll-off systems, and custom vocational equipment."
+              "eyebrow": "Fabrication",
+              "heading": "Fabrication & Body Shop",
+              "copy": [
+                {
+                  "text": "Beyond mechanical repairs, our Longview facility features a full-service commercial body shop built to manage severe structural and cosmetic repairs. Equipped with two full-size paint booths and dedicated fabrication bays, our body shop specialists handle everything from cab alignment and structural frame repair to custom metal fabrication. We also provide specialized mounting capabilities for any commercial truck body, including dump bodies, roll-off systems, and custom vocational equipment."
+                }
+              ]
+            },
+            {
+              "panel": "card",
+              "image": {
+                "src": "/images/pages/service-fabrication.jpg",
+                "alt": "Mack chassis cab truck",
+                "width": 800,
+                "height": 500
+              }
             }
           ]
         }
-      },
-      "children": []
+      }
     },
     {
       "id": "mobile",
@@ -216,10 +199,10 @@
             }
           ],
           "image": {
-            "src": "/images/pages/service-fabrication.jpg",
-            "alt": "Mack chassis cab truck",
-            "width": 800,
-            "height": 500
+            "src": "/images/pages/rigging-chassis.jpg",
+            "alt": "White Mack tractor parked on a service lot",
+            "width": 640,
+            "height": 480
           }
         }
       },
