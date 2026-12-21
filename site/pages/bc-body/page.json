@@ -57,6 +57,11 @@
           ]
         }
       },
+      "styles": {
+        "base": {
+          "fontSize": 16
+        }
+      },
       "children": []
     }
   ]
