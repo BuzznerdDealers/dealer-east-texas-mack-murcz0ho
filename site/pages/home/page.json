@@ -9,7 +9,7 @@
         "paddingY": 0,
         "backgroundVideo": {
           "src": "https://vendure.buzznerdrv.com/assets/source/c4/etmack.mp4",
-          "poster": "/images/hero-anthem.webp"
+          "poster": "https://vendure.buzznerdrv.com/assets/source/c4/cropped-mack-lineup.jpeg"
         }
       },
       "styles": {
