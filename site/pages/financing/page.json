@@ -39,6 +39,12 @@
             },
             {
               "text": "Choosing the right financing structure is an important part of managing long-term operating costs, fleet growth, and equipment reliability."
+            },
+            {
+              "text": "Learn how maintenance planning and operational strategy impact long-term fleet performance in our <strong>Fleet Maintenance Strategy Guide</strong>."
+            },
+            {
+              "text": "Explore available heavy-duty truck inventory and equipment options through our <strong>New Truck Inventory</strong>."
             }
           ],
           "links": [
@@ -165,6 +171,9 @@
                 }
               ],
               "bars": true
+            },
+            {
+              "text": "Contact our financing team to discuss customized capital solutions for your operation."
             }
           ],
           "links": [
@@ -491,6 +500,11 @@
               "url": "/location",
               "style": "link"
             }
+          ],
+          "copyAfter": [
+            {
+              "text": "Explore our regional service area and location details."
+            }
           ]
         },
         "data": {
@@ -568,6 +582,9 @@
             },
             {
               "label": "Commercial fleet capital programs"
+            },
+            {
+              "label": "Fleet financing programs"
             },
             {
               "label": "Rapid delivery on in-stock inventory"
