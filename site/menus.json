@@ -356,9 +356,9 @@
         {
           "id": "ft-new",
           "label": "New Inventory",
-          "type": "inventory",
-          "ref": "inventory?condition=new",
-          "url": null,
+          "type": "url",
+          "ref": null,
+          "url": "/store/inventory/truck?fvid=1429",
           "newTab": false,
           "icon": null,
           "children": []
@@ -366,9 +366,9 @@
         {
           "id": "ft-used",
           "label": "Pre-Owned Inventory",
-          "type": "inventory",
-          "ref": "inventory?condition=used",
-          "url": null,
+          "type": "url",
+          "ref": null,
+          "url": "/store/inventory/truck?fvid=1453",
           "newTab": false,
           "icon": null,
           "children": []
