@@ -1,0 +1,325 @@
+{
+  "version": 2,
+  "id": "pg-panels",
+  "name": "Panels (columns of text and buttons)",
+  "description": "An optional heading over two or more panels. Each panel has a title, contact lines (address, phone), a paragraph, sub-headed notes, check lists and line-plus-button pairs. Panels can be white cards on a sand band.",
+  "css": "[data-bz-section=\"pg-panels\"] .bz-block { padding-block: 0; }\n[data-bz-section=\"pg-panels\"] .bz-headingblock h2 { margin-bottom: 36px; }\n[data-bz-section=\"pg-panels\"] [data-bz-node=\"pn-intro\"] p { margin: -16px 0 36px; font-size: 16px; line-height: 1.7; color: var(--copy); max-width: 760px; }\n[data-bz-section=\"pg-panels\"] [data-bz-node=\"pn-intro\"]:not(:has(p)), [data-bz-section=\"pg-panels\"] .bz-row[data-bz-node=\"pn-head\"]:not(:has(h2)) { display: none; }\n[data-bz-section=\"pg-panels\"] .bz-col[data-bz-node^=\"pn-panel\"] { align-self: stretch; }\n[data-bz-section=\"pg-panels\"] .bz-col--bg-card { background: var(--card); padding: 36px; border-radius: var(--radius-card); box-shadow: 0 2px 14px rgba(20, 21, 26, 0.08); }\n[data-bz-section=\"pg-panels\"] .bz-section--bg-card .bz-col--bg-card { background: var(--card); box-shadow: 0 2px 14px rgba(20, 21, 26, 0.1); border: 1px solid var(--line); }\n[data-bz-section=\"pg-panels\"] [data-bz-node^=\"pn-title\"] h2, [data-bz-section=\"pg-panels\"] [data-bz-node^=\"pn-title\"] h3 { font-size: 28px; line-height: 1.2; margin: 0 0 20px; }\n[data-bz-section=\"pg-panels\"] [data-bz-node^=\"pn-line\"] p { margin: 0 0 12px; font-size: 15px; line-height: 1.5; color: var(--ink); }\n[data-bz-section=\"pg-panels\"] [data-bz-node^=\"pn-line\"] a { position: relative; display: inline-block; padding-left: 28px; color: var(--ink); text-decoration: none; }\n[data-bz-section=\"pg-panels\"] [data-bz-node^=\"pn-line\"] a:hover { color: var(--accent); text-decoration: underline; }\n[data-bz-section=\"pg-panels\"] [data-bz-node^=\"pn-line\"] a::before { content: \"\"; position: absolute; left: 0; top: 50%; margin-top: -10px; width: 20px; height: 20px; background: var(--bad); -webkit-mask: var(--etm-ico) center / contain no-repeat; mask: var(--etm-ico) center / contain no-repeat; }\n[data-bz-section=\"pg-panels\"] [data-bz-node^=\"pn-line\"] a[href^=\"tel:\"] { --etm-ico: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black'%3E%3Cpath d='M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z'/%3E%3C/svg%3E\"); }\n[data-bz-section=\"pg-panels\"] [data-bz-node^=\"pn-line\"] a:not([href^=\"tel:\"]) { --etm-ico: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black'%3E%3Cpath d='M12 2a7 7 0 00-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 119.5 9 2.5 2.5 0 0112 11.5z'/%3E%3C/svg%3E\"); }\n[data-bz-section=\"pg-panels\"] .bz-block .copy__p { margin: 0 0 16px; font-size: 15px; line-height: 1.7; color: var(--copy); }\n[data-bz-section=\"pg-panels\"] .bz-block .copy__p a { color: var(--ink); font-weight: 700; text-decoration: none; }\n[data-bz-section=\"pg-panels\"] .bz-block .copy__p a:hover { color: var(--accent); text-decoration: underline; }\n[data-bz-section=\"pg-panels\"] [data-bz-node^=\"pn-sub\"] h3 { margin: 4px 0 6px; font: 700 17px / 1.3 var(--font-heading); text-transform: none; color: var(--ink); }\n[data-bz-section=\"pg-panels\"] [data-bz-node^=\"pn-block\"] { margin-top: 4px; }\n[data-bz-section=\"pg-panels\"] [data-bz-node^=\"pn-block\"] .bz-btns { margin: 4px 0 20px; }\n[data-bz-section=\"pg-panels\"] [data-bz-node^=\"pn-sub\"]:not(:has(h3)), [data-bz-section=\"pg-panels\"] [data-bz-node^=\"pn-btn\"]:not(:has(.bz-btn)), [data-bz-section=\"pg-panels\"] [data-bz-node^=\"pn-btext\"]:not(:has(p, ul)) { display: none; }\n[data-bz-section=\"pg-panels\"] .bz-col[data-bz-node=\"pn-title-col\"]:empty { display: none; }\n@media (max-width: 640px) { [data-bz-section=\"pg-panels\"] .bz-col--bg-card { padding: 24px; } [data-bz-section=\"pg-panels\"] [data-bz-node^=\"pn-title\"] h2, [data-bz-section=\"pg-panels\"] [data-bz-node^=\"pn-title\"] h3 { font-size: 24px; } }\n/* Check-mark lists (any bullet list in this band). */\n[data-bz-section=\"pg-panels\"] .copy__ul { list-style: none; padding: 0; margin: 0 0 20px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; line-height: 1.5; color: var(--copy); }\n[data-bz-section=\"pg-panels\"] .copy__ul li { position: relative; padding-left: 28px; }\n[data-bz-section=\"pg-panels\"] .copy__ul li::before { content: \"\"; position: absolute; left: 0; top: 0.2em; width: 16px; height: 16px; background: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23b01110' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E\") center / contain no-repeat; }\n",
+  "props": [
+    {
+      "key": "bg",
+      "type": "select",
+      "label": "Background",
+      "options": [
+        {
+          "value": "card",
+          "label": "White"
+        },
+        {
+          "value": "paper",
+          "label": "Sand"
+        }
+      ],
+      "default": "card"
+    },
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Heading over the panels (optional)"
+    },
+    {
+      "key": "intro",
+      "type": "textarea",
+      "label": "Intro under the heading"
+    },
+    {
+      "key": "span",
+      "type": "number",
+      "label": "Panel width (6 = two across, 4 = three across)",
+      "default": 6
+    },
+    {
+      "key": "titleLevel",
+      "type": "select",
+      "label": "Panel title level (2 with no heading above, 3 under one)",
+      "options": [
+        {
+          "value": "2",
+          "label": "Heading 2"
+        },
+        {
+          "value": "3",
+          "label": "Heading 3"
+        }
+      ],
+      "default": "3"
+    },
+    {
+      "key": "panels",
+      "type": "list",
+      "label": "Panels",
+      "fields": [
+        {
+          "key": "panel",
+          "type": "select",
+          "label": "Look",
+          "options": [
+            {
+              "value": "none",
+              "label": "Plain"
+            },
+            {
+              "value": "card",
+              "label": "White card"
+            }
+          ]
+        },
+        {
+          "key": "title",
+          "type": "text",
+          "label": "Title"
+        },
+        {
+          "key": "lines",
+          "type": "list",
+          "label": "Contact lines (address, phone)",
+          "fields": [
+            {
+              "key": "text",
+              "type": "text",
+              "label": "Text"
+            },
+            {
+              "key": "url",
+              "type": "url",
+              "label": "Link (tel: or map)"
+            }
+          ]
+        },
+        {
+          "key": "text",
+          "type": "textarea",
+          "label": "Paragraph"
+        },
+        {
+          "key": "blocks",
+          "type": "list",
+          "label": "Notes and buttons",
+          "fields": [
+            {
+              "key": "sub",
+              "type": "text",
+              "label": "Small heading"
+            },
+            {
+              "key": "text",
+              "type": "textarea",
+              "label": "Text (links allowed)"
+            },
+            {
+              "key": "bullets",
+              "type": "list",
+              "label": "Check list",
+              "fields": [
+                {
+                  "key": "item",
+                  "type": "text",
+                  "label": "Item"
+                }
+              ]
+            },
+            {
+              "key": "label",
+              "type": "text",
+              "label": "Button text"
+            },
+            {
+              "key": "url",
+              "type": "url",
+              "label": "Button goes to"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "pn",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "background": "{{bg}}",
+        "paddingY": 0
+      },
+      "styles": {
+        "base": {
+          "paddingTop": 90,
+          "paddingBottom": 90
+        },
+        "mobile": {
+          "paddingTop": 56,
+          "paddingBottom": 56
+        }
+      },
+      "children": [
+        {
+          "id": "pn-head",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "pn-head-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "pn-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "{{heading}}",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pn-intro",
+                  "type": "text",
+                  "props": {
+                    "text": "{{intro}}",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pn-grid",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "stackOn": "tablet"
+          },
+          "styles": {
+            "base": {
+              "gap": 32,
+              "alignItems": "stretch"
+            },
+            "tablet": {
+              "gap": 24
+            }
+          },
+          "children": [
+            {
+              "id": "pn-panel",
+              "type": "column",
+              "props": {
+                "span": "{{span}}",
+                "background": "{{panel}}",
+                "repeat": "panels"
+              },
+              "children": [
+                {
+                  "id": "pn-title",
+                  "type": "heading",
+                  "props": {
+                    "text": "{{title}}",
+                    "headingLevel": "{{titleLevel}}"
+                  }
+                },
+                {
+                  "id": "pn-lines",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "never"
+                  },
+                  "children": [
+                    {
+                      "id": "pn-lines-col",
+                      "type": "column",
+                      "props": {
+                        "span": 12
+                      },
+                      "children": [
+                        {
+                          "id": "pn-line",
+                          "type": "text",
+                          "props": {
+                            "text": "<a href=\"{{url}}\">{{text}}</a>",
+                            "width": "full",
+                            "repeat": "lines"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "pn-text",
+                  "type": "copy-block",
+                  "props": {
+                    "text": "{{text}}"
+                  }
+                },
+                {
+                  "id": "pn-blocks",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "never"
+                  },
+                  "children": [
+                    {
+                      "id": "pn-block",
+                      "type": "column",
+                      "props": {
+                        "span": 12,
+                        "repeat": "blocks"
+                      },
+                      "children": [
+                        {
+                          "id": "pn-sub",
+                          "type": "heading",
+                          "props": {
+                            "text": "{{sub}}",
+                            "headingLevel": 3
+                          }
+                        },
+                        {
+                          "id": "pn-btext",
+                          "type": "copy-block",
+                          "props": {
+                            "text": "{{text}}",
+                            "bullets": "{{bullets}}"
+                          }
+                        },
+                        {
+                          "id": "pn-btn",
+                          "type": "buttons",
+                          "props": {
+                            "items": [
+                              {
+                                "label": "{{label}}",
+                                "url": "{{url}}",
+                                "style": "primary"
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
