@@ -16,7 +16,8 @@
             "height": 500
           }
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "hero-intro",
@@ -121,7 +122,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "serve",
@@ -166,7 +168,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "facility",
@@ -199,7 +202,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "stats",
@@ -224,7 +228,7 @@
             {
               "title": "Fabrication Bays",
               "copy": [],
-              "number": "6"
+              "number": "8"
             },
             {
               "title": "Technicians + Welder/Fabricators",
@@ -233,7 +237,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "expertise",
@@ -259,7 +264,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "team",
@@ -302,7 +308,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "recognition",
@@ -332,7 +339,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "award",
@@ -350,7 +358,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "faq",
@@ -386,7 +395,8 @@
             "items": []
           }
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "cta",
@@ -399,7 +409,8 @@
           "ctaLabel": "Contact Us",
           "ctaUrl": "/contact"
         }
-      }
+      },
+      "children": []
     }
   ]
 }
