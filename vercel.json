@@ -75,6 +75,11 @@
       "source": "/showroom{/}?",
       "destination": "/store/showrooms",
       "statusCode": 301
+    },
+    {
+      "source": "/inventory/new-inventory{/}?",
+      "destination": "/store/inventory/truck?fvid=1429",
+      "statusCode": 301
     }
   ]
 }

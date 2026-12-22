@@ -32,6 +32,11 @@
       "from": "/showroom",
       "to": "/store/showrooms",
       "statusCode": 301
+    },
+    {
+      "from": "/inventory/new-inventory",
+      "to": "/store/inventory/truck?fvid=1429",
+      "statusCode": 301
     }
   ]
 }
