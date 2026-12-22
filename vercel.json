@@ -44,5 +44,22 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/inventory/pre-owned-inventory{/}?",
+      "destination": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory{/}?",
+      "destination": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact-us{/}?",
+      "destination": "/contact",
+      "statusCode": 301
+    }
   ]
 }

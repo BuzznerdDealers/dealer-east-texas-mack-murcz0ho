@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "managedBy": "admin",
+  "useWildcards": false,
+  "redirects": [
+    {
+      "from": "/inventory/pre-owned-inventory",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/inventory",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/contact-us",
+      "to": "/contact",
+      "statusCode": 301
+    }
+  ]
+}
