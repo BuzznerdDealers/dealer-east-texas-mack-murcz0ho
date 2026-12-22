@@ -70,6 +70,11 @@
       "source": "/finance{/}?",
       "destination": "/financing",
       "statusCode": 301
+    },
+    {
+      "source": "/showroom{/}?",
+      "destination": "/store/showrooms",
+      "statusCode": 301
     }
   ]
 }

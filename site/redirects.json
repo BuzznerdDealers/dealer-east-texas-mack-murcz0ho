@@ -27,6 +27,11 @@
       "from": "/finance",
       "to": "/financing",
       "statusCode": 301
+    },
+    {
+      "from": "/showroom",
+      "to": "/store/showrooms",
+      "statusCode": 301
     }
   ]
 }
