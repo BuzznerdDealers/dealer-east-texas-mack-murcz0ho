@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "headStart": "",
+  "headStart": "<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-DXKQJEMZG6\"></script>\n <script>   window.dataLayer = window.dataLayer || [];   function gtag(){dataLayer.push(arguments);}   gtag('js', new Date());    gtag('config', 'G-DXKQJEMZG6'); </script>\n\n<meta name=\"google-site-verification\" content=\"LHwCWkm10kKHrH5FNGv0l7BXN1rNJQOYLOKswF_DhYY\" />",
   "headEnd": "",
   "bodyStart": "<a class=\"etm-skip\" href=\"#main-content\">Skip to main content</a>",
   "beforeFooter": "",
