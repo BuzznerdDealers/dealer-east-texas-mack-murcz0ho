@@ -997,6 +997,56 @@
       "from": "/welcome-to-our-new-website-powered-by-buzznerd-trucks",
       "to": "/blog/welcome",
       "statusCode": 301
+    },
+    {
+      "from": "/product/*",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/product-category/*",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/model/*",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/manufacturer/*",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/condition/*",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/bznrd-year/*",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/*",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_engine-type/*",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_engine-make/*",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_transmission/*",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
     }
   ]
 }
