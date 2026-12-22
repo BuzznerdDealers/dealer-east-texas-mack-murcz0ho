@@ -37,6 +37,11 @@
       "from": "/inventory/new-inventory",
       "to": "/store/inventory/truck?fvid=1429",
       "statusCode": 301
+    },
+    {
+      "from": "/finance-credit-application",
+      "to": "/financing",
+      "statusCode": 301
     }
   ]
 }
