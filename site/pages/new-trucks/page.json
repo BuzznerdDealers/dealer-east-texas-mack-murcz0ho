@@ -49,7 +49,7 @@
             },
             {
               "label": "Browse Used Truck Inventory",
-              "url": "/store/inventory?condition=used",
+              "url": "/store/inventory/truck?fvid=1453",
               "style": "link"
             }
           ]
@@ -274,7 +274,7 @@
             },
             {
               "label": "Browse Used Truck Inventory",
-              "url": "/store/inventory?condition=used",
+              "url": "/store/inventory/truck?fvid=1453",
               "style": "link"
             }
           ]
