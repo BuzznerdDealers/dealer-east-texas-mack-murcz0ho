@@ -47,6 +47,956 @@
       "from": "/parts-old/parts-request",
       "to": "/parts-request",
       "statusCode": 301
+    },
+    {
+      "from": "/banner-home",
+      "to": "/",
+      "statusCode": 301
+    },
+    {
+      "from": "/bznrd-year/2001",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/bznrd-year/2018",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/bznrd-year/2019",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/bznrd-year/2020",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/bznrd-year/2023",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/bznrd-year/2024",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/bznrd-year/2025",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/bznrd-year/2026",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/category/news",
+      "to": "/blog",
+      "statusCode": 301
+    },
+    {
+      "from": "/condition/new",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/condition/used",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/fe-forget-password",
+      "to": "/",
+      "statusCode": 301
+    },
+    {
+      "from": "/fe-login",
+      "to": "/",
+      "statusCode": 301
+    },
+    {
+      "from": "/fe-register",
+      "to": "/",
+      "statusCode": 301
+    },
+    {
+      "from": "/fleet-maintenance-strategies",
+      "to": "/blog/fleet-maintenance-strategies",
+      "statusCode": 301
+    },
+    {
+      "from": "/home-2",
+      "to": "/",
+      "statusCode": 301
+    },
+    {
+      "from": "/leasing-rental-inventory",
+      "to": "/leasing-rentals-request",
+      "statusCode": 301
+    },
+    {
+      "from": "/locations",
+      "to": "/location",
+      "statusCode": 301
+    },
+    {
+      "from": "/mack-mp-engine-maintenance",
+      "to": "/blog/mack-mp-engine-maintenance",
+      "statusCode": 301
+    },
+    {
+      "from": "/mack-truck-dealer-longview-tx",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/manufacturer/freightliner",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/manufacturer/mack",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/manufacturer/volvo",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/model/anthem",
+      "to": "/store/showrooms/showroom/p/21-mack-anthem",
+      "statusCode": 301
+    },
+    {
+      "from": "/model/ch613",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/model/columbia-120",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/model/granite-64br",
+      "to": "/store/showrooms/showroom/p/21-mack-granite",
+      "statusCode": 301
+    },
+    {
+      "from": "/model/granite-64fr",
+      "to": "/store/showrooms/showroom/p/21-mack-granite",
+      "statusCode": 301
+    },
+    {
+      "from": "/model/granite-gu713",
+      "to": "/store/showrooms/showroom/p/21-mack-granite",
+      "statusCode": 301
+    },
+    {
+      "from": "/model/lr-electric",
+      "to": "/store/showrooms/showroom/p/21-mack-lr-electric",
+      "statusCode": 301
+    },
+    {
+      "from": "/model/lr",
+      "to": "/store/showrooms/showroom/p/21-mack-lr-series-low-entry-refuse",
+      "statusCode": 301
+    },
+    {
+      "from": "/model/md-electric",
+      "to": "/store/showrooms/showroom/p/21-mack-md-electric",
+      "statusCode": 301
+    },
+    {
+      "from": "/model/md6",
+      "to": "/store/showrooms/showroom/p/21-mack-md-series-md6-md7",
+      "statusCode": 301
+    },
+    {
+      "from": "/model/md7",
+      "to": "/store/showrooms/showroom/p/21-mack-md-series-md6-md7",
+      "statusCode": 301
+    },
+    {
+      "from": "/model/pinnacle-64t",
+      "to": "/store/showrooms/showroom/p/21-mack-pinnacle",
+      "statusCode": 301
+    },
+    {
+      "from": "/model/terrapro",
+      "to": "/store/showrooms/showroom/p/21-mack-terrapro",
+      "statusCode": 301
+    },
+    {
+      "from": "/model/terrapro-64r",
+      "to": "/store/showrooms/showroom/p/21-mack-terrapro",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-day-cabs-inventory",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-dump-trucks-inventory",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-medium-duty-trucks-inventory",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/new-refuse-trucks-inventory",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/parts/parts-request",
+      "to": "/parts-request",
+      "statusCode": 301
+    },
+    {
+      "from": "/product-category/anthem",
+      "to": "/store/showrooms/showroom/p/21-mack-anthem",
+      "statusCode": 301
+    },
+    {
+      "from": "/product-category/heavy-duty-trucks-cab-chassis-trucks",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/product-category/heavy-duty-trucks-dump-trucks",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/product-category/heavy-duty-trucks-garbage-trucks-packer",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/product-category/heavy-duty-trucks-garbage-trucks-roll-off",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/product-category/heavy-duty-trucks-sleeper-trucks",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/product-category/heavy-duty-trucks-winch-oil-field-trucks",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/product-category/lr-electric",
+      "to": "/store/showrooms/showroom/p/21-mack-lr-electric",
+      "statusCode": 301
+    },
+    {
+      "from": "/product-category/md-series",
+      "to": "/store/showrooms/showroom/p/21-mack-md-series-md6-md7",
+      "statusCode": 301
+    },
+    {
+      "from": "/product-category/medium-duty-trucks-garbage-trucks-roll-off",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/product-category/terrapro",
+      "to": "/store/showrooms/showroom/p/21-mack-terrapro",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2001-mack-ch613",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2007-freightliner-columbia-120",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2018-mack-granite-gu713-2",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2018-mack-granite-gu713",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2018-mack-pinnacle-chu613",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2019-mack-granite-gu713",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2019-mack-pinnacle-64t-2",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2019-mack-pinnacle-64t",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2019-volvo-vhd64ft300",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2020-mack-anthem-64t",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2020-mack-terrapro-64r",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2021-mack-pinnacle-64t-3",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2021-mack-pinnacle-64t-4",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2021-mack-terrapro-64r",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2022-mack-pinnacle-64t-3",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2022-mack-pinnacle-64t-4",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2022-mack-pinnacle-64t-5",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2022-mack-pinnacle-64t-7",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2022-mack-terrapro-64r-2",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2022-mack-terrapro-64r",
+      "to": "/store/inventory/truck/p/21-2022-mack-terrapro-64r",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2023-mack-granite-64fr",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2023-mack-pinnacle-64t-2",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2023-mack-pinnacle-64t-3",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2023-mack-pinnacle-64t-4",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2023-mack-pinnacle-64t-5",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2023-mack-pinnacle-64t",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2024-mack-granite-64br-2",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2024-mack-granite-64br",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2024-mack-granite-64fr-2",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2024-mack-granite-64fr-6",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2024-mack-granite-64fr-8",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2024-mack-md7",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-10",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-11",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-12",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-13",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-14",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-15",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-16",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-17",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-18",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-19",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-2",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-20",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-21",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-22",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-23",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-24",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-3",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-4",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-5",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-6",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-7",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-8",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-granite-64fr-9",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-md7",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2025-mack-pinnacle-64t",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-granite-64br-10",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-granite-64br-11",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-granite-64br-12",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-granite-64br-2",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-granite-64br-3",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-granite-64br-4",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-granite-64br-5",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-granite-64br-6",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-granite-64br-7",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-granite-64br-8",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-granite-64br-9",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-granite-64br",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-granite-64fr-2",
+      "to": "/store/inventory/truck/p/21-2026-mack-granite-64fr-2",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-granite-64fr-4",
+      "to": "/store/inventory/truck/p/21-2026-mack-granite-64fr-4",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-granite-64fr",
+      "to": "/store/inventory/truck/p/21-2026-mack-granite-64fr",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-md6",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-md7-2",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-md7-3",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-md7-4",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-md7",
+      "to": "/store/inventory/truck/p/21-2026-mack-md7",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-pinnacle-64t-2",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-pinnacle-64t",
+      "to": "/store/inventory/truck/p/21-2026-mack-pinnacle-64t",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-pioneer-64t",
+      "to": "/store/inventory/truck/p/21-2026-mack-pioneer-64t",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2027-mack-granite-64br",
+      "to": "/new-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-anthem",
+      "to": "/store/showrooms/showroom/p/21-mack-anthem",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-keystone-2",
+      "to": "/store/showrooms/showroom/p/21-mack-keystone",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-keystone",
+      "to": "/store/showrooms/showroom/p/21-mack-keystone",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-legacy-granite",
+      "to": "/store/showrooms/showroom/p/21-mack-legacy-granite",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-lr-electric",
+      "to": "/store/showrooms/showroom/p/21-mack-lr-electric",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-lr",
+      "to": "/store/showrooms/showroom/p/21-mack-lr-series-low-entry-refuse",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-md-electric",
+      "to": "/store/showrooms/showroom/p/21-mack-md-electric",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-md-series",
+      "to": "/store/showrooms/showroom/p/21-mack-md-series-md6-md7",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-pioneer",
+      "to": "/store/showrooms/showroom/p/21-mack-pioneer",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-terrapro",
+      "to": "/store/showrooms/showroom/p/21-mack-terrapro",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-trucks-anthem",
+      "to": "/store/showrooms/showroom/p/21-mack-anthem",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-trucks-granite",
+      "to": "/store/showrooms/showroom/p/21-mack-granite",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-trucks-lr-series-low-entry-refuse",
+      "to": "/store/showrooms/showroom/p/21-mack-lr-series-low-entry-refuse",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-trucks-md-series-md6-md7",
+      "to": "/store/showrooms/showroom/p/21-mack-md-series-md6-md7",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-trucks-pinnacle",
+      "to": "/store/showrooms/showroom/p/21-mack-pinnacle",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-trucks-pioneer",
+      "to": "/store/showrooms/showroom/p/21-mack-pioneer",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-trucks-terrapro",
+      "to": "/store/showrooms/showroom/p/21-mack-terrapro",
+      "statusCode": 301
+    },
+    {
+      "from": "/products-compare",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/service-old/service-appointments",
+      "to": "/service-appointments",
+      "statusCode": 301
+    },
+    {
+      "from": "/service/service-appointments",
+      "to": "/service-appointments",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_engine-make/caterpillar",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_engine-make/cummins",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_engine-make/mack",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_engine-make/volvo",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_engine-type/c13",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_engine-type/d13",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_engine-type/mp7",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_engine-type/mp8-445",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_engine-type/mp8-445c",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_engine-type/mp8-505c",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_engine-type/mp8",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/0",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/12208",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/12400",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/17039",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/20361",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/23420",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/251460",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/251471-4",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/274708",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/317545",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/326889",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/349074",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/414695",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/434000",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/493828",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/6800",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_transmission/automatic",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-day-cabs-inventory",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-dump-trucks-inventory",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-medium-duty-trucks-inventory",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-sleepers-inventory",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-truck-dealer-longview-tx",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/used-truck-dealer-longview-tx1",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/welcome-to-our-new-website-powered-by-buzznerd-trucks",
+      "to": "/blog/welcome",
+      "statusCode": 301
     }
   ]
 }
