@@ -278,7 +278,7 @@
                 }
               ],
               "link1Label": "Browse New Truck Inventory",
-              "link1Url": "/new-trucks",
+              "link1Url": "/store/inventory/truck?fvid=1429",
               "link2Label": "Browse Used Trucks",
               "link2Url": "/used-trucks"
             },
@@ -334,7 +334,7 @@
               "link1Label": "Explore Truck Financing Options",
               "link1Url": "/financing",
               "link2Label": "Browse New Truck Inventory",
-              "link2Url": "/new-trucks"
+              "link2Url": "/store/inventory/truck?fvid=1429"
             }
           ]
         }

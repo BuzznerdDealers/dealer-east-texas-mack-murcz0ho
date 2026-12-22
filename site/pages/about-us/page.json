@@ -82,7 +82,7 @@
                 }
               ],
               "link1Label": "Browse New Truck Inventory",
-              "link1Url": "/store/inventory?condition=new",
+              "link1Url": "/store/inventory/truck?fvid=1429",
               "link2Label": "Browse Used Trucks",
               "link2Url": "/used-trucks"
             },

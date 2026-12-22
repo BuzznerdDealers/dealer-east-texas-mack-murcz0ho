@@ -76,7 +76,7 @@
               "links": [
                 {
                   "label": "Explore New Mack Trucks Inventory",
-                  "url": "/store/inventory?condition=new",
+                  "url": "/store/inventory/truck?fvid=1429",
                   "style": "link"
                 }
               ]
@@ -197,7 +197,7 @@
                 }
               ],
               "link1Label": "Browse New Mack Truck Inventory",
-              "link1Url": "/store/inventory?condition=new"
+              "link1Url": "/store/inventory/truck?fvid=1429"
             },
             {
               "title": "Option 2: Custom Factory Orders",
