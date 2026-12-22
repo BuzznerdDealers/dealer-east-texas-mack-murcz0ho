@@ -149,3 +149,11 @@
   [data-bz-node="brands-logos"] .bz-logo img { width: 140px; height: 70px; }
   [data-bz-node="featured-all"] .bz-btns { justify-content: flex-start; }
 }
+
+/* Leasing & Rental banner band. The banner is a very wide, short image: on a phone it is only ~50-65px tall, but its block is fixed at
+   200px and centred, which left ~70px of empty sand above it and ~110px below. On tablets and phones the block takes the image's own
+   height and the band gets an even, modest padding. Desktop keeps the fixed height. */
+@media (max-width: 900px) {
+  html .bz-section[data-bz-node="section"] { padding-top: 24px; padding-bottom: 24px; }
+  html [data-bz-node="section"] [data-bz-node="image"] { height: auto; }
+}
