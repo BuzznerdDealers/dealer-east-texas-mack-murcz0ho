@@ -22,6 +22,11 @@
       "from": "/about-us/locations",
       "to": "/location",
       "statusCode": 301
+    },
+    {
+      "from": "/finance",
+      "to": "/financing",
+      "statusCode": 301
     }
   ]
 }

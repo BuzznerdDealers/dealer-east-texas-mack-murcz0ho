@@ -65,6 +65,11 @@
       "source": "/about-us/locations{/}?",
       "destination": "/location",
       "statusCode": 301
+    },
+    {
+      "source": "/finance{/}?",
+      "destination": "/financing",
+      "statusCode": 301
     }
   ]
 }
