@@ -279,14 +279,18 @@
   {
     "slug": "meet-our-staff",
     "title": "Meet Our Staff",
-    "description": "Meet the East Texas Mack team in Longview, TX: leadership, truck sales, parts and service professionals ready to help your operation.",
+    "description": "Meet our staff at East Texas Mack. Our team of experts is here to provide exceptional service and support for all your trucking needs.",
     "path": "/meet-our-staff",
     "out": "meet-our-staff/index.html",
     "dir": "meet-our-staff",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Meet Our Staff | Truck Sales | Parts and Service Department",
+      "keywords": [
+        "Meet Our Staff"
+      ]
     },
     "templates": {
       "header": null,
