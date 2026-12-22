@@ -126,7 +126,7 @@
                 },
                 {
                   "label": "Browse New Truck Inventory",
-                  "url": "/store/inventory?condition=new",
+                  "url": "/store/inventory/truck?fvid=1429",
                   "style": "link"
                 }
               ]
@@ -238,7 +238,7 @@
           "links": [
             {
               "label": "Browse New Truck Inventory",
-              "url": "/store/inventory?condition=new",
+              "url": "/store/inventory/truck?fvid=1429",
               "style": "link"
             }
           ]

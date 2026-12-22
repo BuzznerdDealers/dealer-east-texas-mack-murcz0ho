@@ -157,7 +157,7 @@
               "links": [
                 {
                   "label": "Browse New Mack Trucks",
-                  "url": "/store/inventory?condition=new",
+                  "url": "/store/inventory/truck?fvid=1429",
                   "style": "link"
                 },
                 {
@@ -316,7 +316,7 @@
                 }
               ],
               "link1Label": "Browse New Mack Trucks",
-              "link1Url": "/store/inventory?condition=new"
+              "link1Url": "/store/inventory/truck?fvid=1429"
             },
             {
               "title": "Truck Service & Diagnostics",
