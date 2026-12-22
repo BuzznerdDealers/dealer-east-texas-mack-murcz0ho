@@ -76,9 +76,9 @@
       "targetType": "email",
       "roleId": "salesperson",
       "scopeMode": "dynamic",
-      "email": "Drew.Bankston@east-texas-mack.com",
+      "email": "Drew.Bankston@east-texas-mack.com,ash@buzznerd.com",
       "contactName": "Drew Bankston"
     }
   ],
-  "updatedAt": "2026-12-22T14:27:07.913Z"
+  "updatedAt": "2026-12-22T17:38:09.205Z"
 }
