@@ -2,14 +2,18 @@
   {
     "slug": "home",
     "title": "Home",
-    "description": "Three-time Mack Trucks National Dealer of the Year: new and pre-owned trucks, factory-certified service, 120,000+ parts and leasing in Longview, TX.",
+    "description": "Visit East Texas Mack, the leading truck dealership in longview. Check out our wide range of new & used trucks, expert service, & flexible financing options.",
     "path": "/",
     "out": "index.html",
     "dir": "home",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "East Texas Mack Truck Sales | Leasing | Parts and Service",
+      "keywords": [
+        "East Texas Mack"
+      ]
     },
     "templates": {
       "header": null,
