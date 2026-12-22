@@ -135,14 +135,18 @@
   {
     "slug": "parts",
     "title": "Heavy-Duty Truck Parts in Longview, TX",
-    "description": "OEM and aftermarket heavy-duty truck parts in Longview, TX: over $3 million in local inventory, a 95% fill rate and same-day delivery on orders before noon.",
+    "description": "Get the right truck parts fast with East Texas Mack in Longview, TX. We offer a 95% fill rate, $3M in inventory, same-day delivery, OEM Mack parts, and more!",
     "path": "/parts",
     "out": "parts/index.html",
     "dir": "parts",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Heavy-Duty Truck Parts | Longview, TX | East Texas Mack",
+      "keywords": [
+        "Parts"
+      ]
     },
     "templates": {
       "header": null,
