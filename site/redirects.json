@@ -17,6 +17,11 @@
       "from": "/contact-us",
       "to": "/contact",
       "statusCode": 301
+    },
+    {
+      "from": "/about-us/locations",
+      "to": "/location",
+      "statusCode": 301
     }
   ]
 }

@@ -60,6 +60,11 @@
       "source": "/contact-us{/}?",
       "destination": "/contact",
       "statusCode": 301
+    },
+    {
+      "source": "/about-us/locations{/}?",
+      "destination": "/location",
+      "statusCode": 301
     }
   ]
 }
