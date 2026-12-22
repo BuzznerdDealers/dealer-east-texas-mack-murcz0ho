@@ -84,9 +84,9 @@
                 }
               ],
               "link1Label": "View New Truck Inventory",
-              "link1Url": "/store/inventory?condition=new",
+              "link1Url": "/store/inventory/truck?fvid=1429",
               "link2Label": "Browse Used Truck Inventory",
-              "link2Url": "/store/inventory?condition=used"
+              "link2Url": "/store/inventory/truck?fvid=1453"
             },
             {
               "title": "Commercial Leasing Programs",
@@ -403,7 +403,7 @@
                 }
               ],
               "link1Label": "Browse Used Truck Inventory",
-              "link1Url": "/store/inventory?condition=used"
+              "link1Url": "/store/inventory/truck?fvid=1453"
             },
             {
               "title": "Truck Service & Diagnostics Guide",
