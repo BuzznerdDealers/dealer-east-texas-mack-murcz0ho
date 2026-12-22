@@ -241,7 +241,7 @@
         "base": {
           "backgroundSize": "cover",
           "paddingTop": 0,
-          "paddingBottom": 0
+          "paddingBottom": 40
         }
       },
       "children": [
