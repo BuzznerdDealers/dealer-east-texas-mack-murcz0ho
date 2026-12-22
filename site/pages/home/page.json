@@ -234,15 +234,14 @@
       "id": "section",
       "type": "section",
       "props": {
-        "width": "boxed",
+        "width": "full",
         "paddingY": 7
       },
       "styles": {
         "base": {
-          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/37/east_texas_mack_banner_option_2-1-2048x278.png",
-          "paddingBottom": 150,
-          "paddingTop": 100,
-          "backgroundSize": "cover"
+          "backgroundSize": "cover",
+          "paddingTop": 0,
+          "paddingBottom": 0
         }
       },
       "children": [
@@ -259,7 +258,28 @@
               "props": {
                 "span": 12
               },
-              "children": []
+              "children": [
+                {
+                  "id": "image",
+                  "type": "image",
+                  "props": {
+                    "width": "full",
+                    "image": {
+                      "src": "https://vendure.buzznerdrv.com/assets/source/37/east_texas_mack_banner_option_2-1-2048x278.png",
+                      "alt": "east_texas_mack_banner_option_2-1-2048x278.png",
+                      "width": 2048,
+                      "height": 278
+                    }
+                  },
+                  "styles": {
+                    "base": {
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "height": 160
+                    }
+                  }
+                }
+              ]
             }
           ]
         }
