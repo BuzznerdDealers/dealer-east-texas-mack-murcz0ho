@@ -42,6 +42,11 @@
       "from": "/finance-credit-application",
       "to": "/financing",
       "statusCode": 301
+    },
+    {
+      "from": "/parts-old/parts-request",
+      "to": "/parts-request",
+      "statusCode": 301
     }
   ]
 }
