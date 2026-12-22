@@ -86,10 +86,12 @@
       "name": "Default",
       "logic": "AND",
       "rules": [],
-      "targetType": "role",
+      "targetType": "email",
       "roleId": "salesperson",
-      "scopeMode": "dynamic"
+      "scopeMode": "dynamic",
+      "email": "Drew.Bankston@east-texas-mack.com",
+      "contactName": "Drew Bankston"
     }
   ],
-  "updatedAt": "2026-11-13T13:46:13.123Z"
+  "updatedAt": "2026-12-22T14:31:39.865Z"
 }
