@@ -276,7 +276,10 @@
                     "base": {
                       "paddingTop": 0,
                       "paddingBottom": 0,
-                      "height": 200
+                      "height": 200,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "display": "flex"
                     }
                   }
                 }
