@@ -225,14 +225,18 @@
   {
     "slug": "bc-body",
     "title": "B&C Body Company",
-    "description": "B&C Body Company, one of the largest Galbreath Hoist dealers in the nation, operates at East Texas Mack in Longview, TX. Call or visit us for a quote.",
+    "description": "Visit our dealership to see B & C Body Company, one of the largest Galbreath Hoist Dealers in the nation. Please get in touch with us.",
     "path": "/bc-body",
     "out": "bc-body/index.html",
     "dir": "bc-body",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "B & C Body Company | Largest Galbreath Hoist Dealers",
+      "keywords": [
+        "B&C Body"
+      ]
     },
     "templates": {
       "header": null,
