@@ -231,6 +231,41 @@
       ]
     },
     {
+      "id": "section",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 7
+      },
+      "styles": {
+        "base": {
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/37/east_texas_mack_banner_option_2-1-2048x278.png",
+          "paddingBottom": 150,
+          "paddingTop": 100,
+          "backgroundSize": "cover"
+        }
+      },
+      "children": [
+        {
+          "id": "row",
+          "type": "row",
+          "props": {
+            "gap": 6
+          },
+          "children": [
+            {
+              "id": "column",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "models",
       "type": "sharedSection",
       "props": {
