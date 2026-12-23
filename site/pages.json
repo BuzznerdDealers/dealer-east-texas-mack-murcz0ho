@@ -486,14 +486,18 @@
   {
     "slug": "terms-of-service",
     "title": "Terms of Service",
-    "description": "Read the terms that govern your use of the East Texas Mack website, including acceptable use, content and how to contact us with questions.",
+    "description": "Read the terms of service for using the East Texas Mack website.",
     "path": "/terms-of-service",
     "out": "terms-of-service/index.html",
     "dir": "terms-of-service",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Terms of Service | East Texas Mack",
+      "keywords": [
+        "Terms of Service"
+      ]
     },
     "templates": {
       "header": null,
