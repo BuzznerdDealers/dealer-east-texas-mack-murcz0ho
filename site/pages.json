@@ -570,14 +570,18 @@
   {
     "slug": "schedule-a-test-ride",
     "title": "Schedule a Test Ride",
-    "description": "Schedule a test ride in a Mack truck at East Texas Mack in Longview, TX. Pick a truck and a date, then send your request online.",
+    "description": "Schedule a test drive of a new or used Mack truck at East Texas Mack in Longview, TX. Pick a time and our sales team will have the truck ready for you.",
     "path": "/schedule-a-test-ride",
     "out": "schedule-a-test-ride/index.html",
     "dir": "schedule-a-test-ride",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Schedule a Mack Truck Test Drive | East Texas Mack",
+      "keywords": [
+        "mack truck test drive"
+      ]
     },
     "templates": {
       "header": null,
