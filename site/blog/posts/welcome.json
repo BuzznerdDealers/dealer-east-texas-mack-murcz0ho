@@ -165,6 +165,9 @@
   ],
   "seo": {
     "title": "Welcome to Our New Website",
-    "description": "East Texas Mack is a Mack Truck dealership in Longview, Texas with a factory-trained service department, a parts department and flexible financing."
+    "description": "East Texas Mack is a Mack Truck dealership in Longview, Texas with a factory-trained service department, a parts department and flexible financing.",
+    "keywords": [
+      "east texas mack"
+    ]
   }
 }
