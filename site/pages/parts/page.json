@@ -143,8 +143,6 @@
                   "text": "Learn how preventative maintenance planning improves emissions system reliability in our <strong>Fleet Maintenance Strategy Guide</strong>."
                 }
               ],
-              "link1Label": "Explore DPF & Emissions Guide",
-              "link1Url": "/dpf-emissions-guide",
               "link2Label": "View Fleet Maintenance Strategies",
               "link2Url": "/blog/fleet-maintenance-strategies"
             },
@@ -320,7 +318,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "why",
@@ -478,59 +477,7 @@
             }
           ]
         },
-        "snapshots": {},
-        "data": {
-          "addressLine": [
-            {
-              "id": "62",
-              "name": "Longview",
-              "subtitle": "",
-              "slug": "main",
-              "num": "01",
-              "href": null,
-              "streetAddress": "2934 State Highway 31 N",
-              "city": "Longview",
-              "region": "",
-              "postalCode": "",
-              "country": null,
-              "latitude": 32.4593674,
-              "longitude": -94.795299,
-              "phone": "",
-              "phoneUrl": null,
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=32.4593674,-94.795299",
-              "email": null,
-              "brands": "",
-              "services": "",
-              "perks": "",
-              "brandKeys": "",
-              "perkKeys": "",
-              "perk1": null,
-              "perk2": null,
-              "perk3": null,
-              "departments": "",
-              "hours": "",
-              "phone2": null,
-              "phone2Url": null,
-              "phone3": null,
-              "phone3Url": null,
-              "group": null,
-              "groupKey": null,
-              "photo": {
-                "src": "",
-                "alt": ""
-              },
-              "banner": {
-                "src": "",
-                "alt": ""
-              },
-              "brandRows": [],
-              "serviceRows": [],
-              "perkRows": [],
-              "departmentRows": [],
-              "hoursRows": []
-            }
-          ]
-        }
+        "snapshots": {}
       },
       "children": []
     },
@@ -563,59 +510,7 @@
           "ctaUrl": "/parts-request",
           "ctaLook": "primary"
         },
-        "snapshots": {},
-        "data": {
-          "phoneLine": [
-            {
-              "id": "62",
-              "name": "Longview",
-              "subtitle": "",
-              "slug": "main",
-              "num": "01",
-              "href": null,
-              "streetAddress": "2934 State Highway 31 N",
-              "city": "Longview",
-              "region": "",
-              "postalCode": "",
-              "country": null,
-              "latitude": 32.4593674,
-              "longitude": -94.795299,
-              "phone": "",
-              "phoneUrl": null,
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=32.4593674,-94.795299",
-              "email": null,
-              "brands": "",
-              "services": "",
-              "perks": "",
-              "brandKeys": "",
-              "perkKeys": "",
-              "perk1": null,
-              "perk2": null,
-              "perk3": null,
-              "departments": "",
-              "hours": "",
-              "phone2": null,
-              "phone2Url": null,
-              "phone3": null,
-              "phone3Url": null,
-              "group": null,
-              "groupKey": null,
-              "photo": {
-                "src": "",
-                "alt": ""
-              },
-              "banner": {
-                "src": "",
-                "alt": ""
-              },
-              "brandRows": [],
-              "serviceRows": [],
-              "perkRows": [],
-              "departmentRows": [],
-              "hoursRows": []
-            }
-          ]
-        }
+        "snapshots": {}
       },
       "children": []
     },
