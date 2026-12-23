@@ -105,14 +105,18 @@
   {
     "slug": "financing",
     "title": "Truck Financing in Longview, TX",
-    "description": "Commercial truck loans and leasing for new and used trucks in Longview, TX: same-day approvals for qualified buyers and all credit tiers considered.",
+    "description": "Get commercial truck financing at East Texas Mack in Longview, TX. Flexible loan and lease options for new and used Mack trucks. Apply online today.",
     "path": "/financing",
     "out": "financing/index.html",
     "dir": "financing",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Commercial Truck Financing in Longview, TX | East Texas Mack",
+      "keywords": [
+        "mack truck financing"
+      ]
     },
     "templates": {
       "header": null,
