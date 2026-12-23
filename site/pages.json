@@ -83,7 +83,7 @@
   {
     "slug": "used-commercial-trucks",
     "title": "Quality Pre-Owned Commercial Trucks in Longview, TX",
-    "description": "Thoroughly inspected pre-owned commercial trucks in Longview, TX: day cabs, sleepers and vocational trucks backed by factory-certified mechanics.",
+    "description": "Find used commercial trucks for sale in Longview, TX. East Texas Mack offers inspected pre-owned Mack and semi trucks with financing options available.",
     "path": "/used-commercial-trucks",
     "out": "used-commercial-trucks/index.html",
     "dir": "used-commercial-trucks",
@@ -91,7 +91,10 @@
     "seo": {
       "ogImage": null,
       "noindex": false,
-      "title": "Used Commercial Trucks in Longview, TX"
+      "title": "Used Commercial Trucks for Sale in Texas | East Texas Mack",
+      "keywords": [
+        "used commercial trucks for sale"
+      ]
     },
     "templates": {
       "header": null,
