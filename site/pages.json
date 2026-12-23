@@ -190,14 +190,18 @@
   {
     "slug": "service-appointments",
     "title": "Service Appointments",
-    "description": "Schedule heavy-duty truck service at East Texas Mack in Longview, TX — tell us about your truck and the problem and we will confirm your appointment.",
+    "description": "Book a truck service appointment at East Texas Mack in Longview, TX. Schedule maintenance, diagnostics or repairs for Mack and all-make heavy-duty trucks.",
     "path": "/service-appointments",
     "out": "service-appointments/index.html",
     "dir": "service-appointments",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Schedule Truck Service in Longview, TX | East Texas Mack",
+      "keywords": [
+        "mack truck service appointment"
+      ]
     },
     "templates": {
       "header": null,
