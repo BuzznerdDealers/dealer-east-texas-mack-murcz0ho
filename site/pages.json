@@ -526,14 +526,18 @@
   {
     "slug": "accessibility",
     "title": "Accessibility",
-    "description": "East Texas Mack's commitment to website accessibility, and how to report an accessibility issue or request help using our site.",
+    "description": "Learn about East Texas Mack's commitment to website accessibility and how to contact us if you need assistance using our site.",
     "path": "/accessibility",
     "out": "accessibility/index.html",
     "dir": "accessibility",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Accessibility Statement | East Texas Mack",
+      "keywords": [
+        "Accessibility Statement | East Texas Mack"
+      ]
     },
     "templates": {
       "header": null,
