@@ -270,14 +270,18 @@
   {
     "slug": "rigging-fabrication",
     "title": "Rigging & Fabrication",
-    "description": "Custom rigging and fabrication in Longview, TX: vacuum trucks, heavy haul winch trucks, gin pole trucks, wet-line kits and roll-off mounting.",
+    "description": "Custom truck rigging and fabrication at East Texas Mack in Longview, TX. We upfit dump, refuse and work trucks to your spec. Contact us for a quote.",
     "path": "/rigging-fabrication",
     "out": "rigging-fabrication/index.html",
     "dir": "rigging-fabrication",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Truck Rigging & Fabrication, Longview TX | East Texas Mack",
+      "keywords": [
+        "truck rigging and fabrication"
+      ]
     },
     "templates": {
       "header": null,
