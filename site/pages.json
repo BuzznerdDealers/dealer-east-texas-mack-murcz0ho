@@ -292,14 +292,18 @@
   {
     "slug": "leasing-rentals-request",
     "title": "Leasing & Rentals Request",
-    "description": "Request commercial truck leasing or rental from East Texas Mack in Longview, TX. Tell us what you need and send your request online.",
+    "description": "Lease or rent Mack trucks from East Texas Mack in Longview, TX, including roll-off and front-loader refuse trucks. Request leasing or rental info today.",
     "path": "/leasing-rentals-request",
     "out": "leasing-rentals-request/index.html",
     "dir": "leasing-rentals-request",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Mack Truck Leasing & Rentals, Longview TX | East Texas Mack",
+      "keywords": [
+        "mack truck leasing"
+      ]
     },
     "templates": {
       "header": null,
