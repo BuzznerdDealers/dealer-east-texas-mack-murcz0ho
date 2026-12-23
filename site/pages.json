@@ -168,14 +168,18 @@
   {
     "slug": "parts-request",
     "title": "Parts Request",
-    "description": "Request heavy-duty truck parts from East Texas Mack in Longview, TX — send your VIN, part number or description and our parts team will respond.",
+    "description": "Need heavy-duty truck parts? Send a parts request to East Texas Mack in Longview, TX and our parts team will check availability and get back to you fast.",
     "path": "/parts-request",
     "out": "parts-request/index.html",
     "dir": "parts-request",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Request Truck Parts Online | East Texas Mack",
+      "keywords": [
+        "truck parts request"
+      ]
     },
     "templates": {
       "header": null,
