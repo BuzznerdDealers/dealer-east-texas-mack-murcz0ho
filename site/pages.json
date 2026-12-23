@@ -43,14 +43,18 @@
   {
     "slug": "new-trucks",
     "title": "Mack Truck Dealer in Longview, TX",
-    "description": "East Texas Mack stocks one of the region's largest selections of new Mack trucks: Keystone, Anthem, Granite, LR and TerraPro, with custom factory ordering.",
+    "description": "Shop new Mack trucks for sale at East Texas Mack in Longview, TX. Browse in-stock Granite, Pinnacle, Anthem, MD and more, or order a truck built to spec.",
     "path": "/new-trucks",
     "out": "new-trucks/index.html",
     "dir": "new-trucks",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "New Mack Trucks for Sale in Longview, TX | East Texas Mack",
+      "keywords": [
+        "new mack trucks for sale"
+      ]
     },
     "templates": {
       "header": null,
