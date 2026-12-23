@@ -336,14 +336,18 @@
   {
     "slug": "careers",
     "title": "Careers",
-    "description": "Build a long-term career at East Texas Mack in Longview, TX: diesel technicians, parts specialists, service advisors, sales and administration.",
+    "description": "Join the East Texas Mack team in Longview, TX. View open jobs in truck sales, parts and service, including diesel technician roles, and apply online.",
     "path": "/careers",
     "out": "careers/index.html",
     "dir": "careers",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Careers at East Texas Mack in Longview, TX | East Texas Mack",
+      "keywords": [
+        "east texas mack careers"
+      ]
     },
     "templates": {
       "header": null,
