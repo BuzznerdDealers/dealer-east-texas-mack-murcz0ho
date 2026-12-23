@@ -1040,6 +1040,16 @@
       "source": "/welcome-to-our-new-website-powered-by-buzznerd-trucks{/}?",
       "destination": "/blog/welcome",
       "statusCode": 301
+    },
+    {
+      "source": "/dpf-emissions-guide{/}?",
+      "destination": "/blog/mack-engine-repair",
+      "statusCode": 301
+    },
+    {
+      "source": "/preventative-maintenance-planning{/}?",
+      "destination": "/blog/fleet-maintenance-strategies",
+      "statusCode": 301
     }
   ]
 }
