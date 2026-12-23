@@ -446,14 +446,18 @@
   {
     "slug": "news-specials",
     "title": "News & Specials",
-    "description": "News, specials and updates from East Texas Mack in Longview, TX: maintenance guides, parts advice and tips for fleet operators.",
+    "description": "See the latest news, truck specials and service offers from East Texas Mack in Longview, TX. Check back often for new deals on Mack trucks and parts.",
     "path": "/news-specials",
     "out": "news-specials/index.html",
     "dir": "news-specials",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Mack Truck News & Specials in Longview, TX | East Texas Mack",
+      "keywords": [
+        "mack truck specials"
+      ]
     },
     "templates": {
       "header": null,
