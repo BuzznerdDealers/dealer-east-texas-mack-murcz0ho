@@ -402,14 +402,18 @@
   {
     "slug": "newsletter-signup",
     "title": "Newsletter Signup",
-    "description": "Sign up for East Texas Mack news: new trucks, special deals and updates from our Longview, TX dealership delivered to your inbox.",
+    "description": "Sign up for the East Texas Mack newsletter to get truck specials, new inventory updates and service offers from our Longview, TX dealership.",
     "path": "/newsletter-signup",
     "out": "newsletter-signup/index.html",
     "dir": "newsletter-signup",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Newsletter Signup | East Texas Mack",
+      "keywords": [
+        "east texas mack newsletter"
+      ]
     },
     "templates": {
       "header": null,
