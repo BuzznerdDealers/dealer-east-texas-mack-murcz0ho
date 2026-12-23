@@ -424,14 +424,16 @@
   {
     "slug": "how-was-your-experience",
     "title": "How Was Your Experience",
-    "description": "Tell East Texas Mack how we did. Rate your experience with our Longview, TX dealership and leave feedback to help us improve.",
+    "description": "Tell us about your experience with East Texas Mack in Longview, TX. Your feedback on our sales, service and parts teams helps us serve you better.",
     "path": "/how-was-your-experience",
     "out": "how-was-your-experience/index.html",
     "dir": "how-was-your-experience",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Share Your Experience | East Texas Mack",
+      "keywords": []
     },
     "templates": {
       "header": null,
