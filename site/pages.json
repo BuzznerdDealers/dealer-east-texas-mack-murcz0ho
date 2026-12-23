@@ -548,14 +548,18 @@
   {
     "slug": "value-your-trade",
     "title": "Value Your Trade",
-    "description": "Get a trade-in value for your truck from East Texas Mack in Longview, TX. Tell us about your truck and send your request online.",
+    "description": "Find out what your truck is worth. Get a trade-in value for your semi or work truck from East Texas Mack in Longview, TX and put it toward your next truck.",
     "path": "/value-your-trade",
     "out": "value-your-trade/index.html",
     "dir": "value-your-trade",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Value Your Trade-In Truck | East Texas Mack",
+      "keywords": [
+        "truck trade in value"
+      ]
     },
     "templates": {
       "header": null,
