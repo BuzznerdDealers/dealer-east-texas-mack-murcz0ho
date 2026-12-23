@@ -380,14 +380,18 @@
   {
     "slug": "location",
     "title": "Location",
-    "description": "East Texas Mack is a full-service Mack truck dealership at 2934 State Highway 31 N, Longview, TX, serving East Texas and surrounding regions.",
+    "description": "Visit East Texas Mack at 2934 State Highway 31 N, Longview, TX. Find directions and hours for truck sales, service, parts and financing.",
     "path": "/location",
     "out": "location/index.html",
     "dir": "location",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Mack Truck Dealer Location in Longview, TX | East Texas Mack",
+      "keywords": [
+        "mack longview tx"
+      ]
     },
     "templates": {
       "header": null,
