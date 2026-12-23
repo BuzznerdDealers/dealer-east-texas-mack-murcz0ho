@@ -432,8 +432,10 @@
     "seo": {
       "ogImage": null,
       "noindex": false,
-      "title": "Share Your Experience | East Texas Mack",
-      "keywords": []
+      "keywords": [
+        "east texas mack reviews"
+      ],
+      "title": "Share Your Experience | East Texas Mack"
     },
     "templates": {
       "header": null,
