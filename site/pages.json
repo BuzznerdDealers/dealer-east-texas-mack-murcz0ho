@@ -358,14 +358,18 @@
   {
     "slug": "get-a-quote",
     "title": "Get a Quote",
-    "description": "Request a commercial truck quote from East Texas Mack in Longview, TX. Tell us which truck you are interested in and send your request online.",
+    "description": "Request a quote on a new or used Mack truck from East Texas Mack in Longview, TX. Tell us what you need and our sales team will get back to you quickly.",
     "path": "/get-a-quote",
     "out": "get-a-quote/index.html",
     "dir": "get-a-quote",
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Get a Quote on a Mack Truck | East Texas Mack",
+      "keywords": [
+        "mack truck quote"
+      ]
     },
     "templates": {
       "header": null,
