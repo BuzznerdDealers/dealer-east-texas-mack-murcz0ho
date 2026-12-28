@@ -1057,6 +1057,71 @@
       "from": "/preventative-maintenance-planning",
       "to": "/blog/fleet-maintenance-strategies",
       "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/15965",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/387088",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_mileage/363382",
+      "to": "/used-trucks",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/mack-pinnacle",
+      "to": "/store/showrooms/showroom/p/21-mack-pinnacle",
+      "statusCode": 301
+    },
+    {
+      "from": "/parts/er-longview-tx",
+      "to": "/parts",
+      "statusCode": 301
+    },
+    {
+      "from": "/oem-vs-aftermarket-mack-parts",
+      "to": "/blog/oem-vs-aftermarket-parts-guide",
+      "statusCode": 301
+    },
+    {
+      "from": "/fleet-maintenance-strategies-east-texas",
+      "to": "/blog/fleet-maintenance-strategies",
+      "statusCode": 301
+    },
+    {
+      "from": "/mack-mp-engine-maintenance-failure-prevention",
+      "to": "/blog/mack-mp-engine-maintenance",
+      "statusCode": 301
+    },
+    {
+      "from": "/mack-engine-repair",
+      "to": "/blog/mack-engine-repair",
+      "statusCode": 301
+    },
+    {
+      "from": "/diesel-aftertreatment-emissions-guide",
+      "to": "/blog/mack-engine-repair",
+      "statusCode": 301
+    },
+    {
+      "from": "/.diesel-aftertreatment-emissions-guide",
+      "to": "/blog/mack-engine-repair",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_driver-position/left-hand-drive",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
+    },
+    {
+      "from": "/truck_driver-position/*",
+      "to": "/store/inventory/truck",
+      "statusCode": 301
     }
   ]
 }
