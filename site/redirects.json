@@ -1122,6 +1122,21 @@
       "from": "/truck_driver-position/*",
       "to": "/store/inventory/truck",
       "statusCode": 301
+    },
+    {
+      "from": "/product/mack-granite",
+      "to": "/store/showrooms/showroom/p/21-mack-granite",
+      "statusCode": 301
+    },
+    {
+      "from": "/product/2026-mack-granite-64fr-3",
+      "to": "/store/inventory/truck/p/21-2026-mack-granite-64fr-3",
+      "statusCode": 301
+    },
+    {
+      "from": "/oem-vs-aftermarket-parts-guide",
+      "to": "/blog/oem-vs-aftermarket-parts-guide",
+      "statusCode": 301
     }
   ]
 }

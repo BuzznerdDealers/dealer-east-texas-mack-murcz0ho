@@ -1110,6 +1110,21 @@
       "source": "/truck_driver-position/left-hand-drive{/}?",
       "destination": "/store/inventory/truck",
       "statusCode": 301
+    },
+    {
+      "source": "/product/mack-granite{/}?",
+      "destination": "/store/showrooms/showroom/p/21-mack-granite",
+      "statusCode": 301
+    },
+    {
+      "source": "/product/2026-mack-granite-64fr-3{/}?",
+      "destination": "/store/inventory/truck/p/21-2026-mack-granite-64fr-3",
+      "statusCode": 301
+    },
+    {
+      "source": "/oem-vs-aftermarket-parts-guide{/}?",
+      "destination": "/blog/oem-vs-aftermarket-parts-guide",
+      "statusCode": 301
     }
   ]
 }
